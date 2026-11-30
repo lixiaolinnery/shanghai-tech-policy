@@ -1,8 +1,15 @@
 {
  "source": "sipa",
  "channel": "通知公告",
- "count": 888,
+ "count": 889,
  "items": [
+  {
+   "title": "关于全国知识产权系统先进集体和先进个人上海市拟推荐对象的公示",
+   "date": "2026-11-19",
+   "url": "https://sipa.sh.gov.cn/tzgg/20261119/258300ace2074b24abfc9b0d70c5b5a6.html",
+   "source": "sipa",
+   "channel": "通知公告"
+  },
   {
    "title": "2026年度上海市专利代理机构高质量发展项目专项资金拨付名单公示",
    "date": "2026-11-16",
