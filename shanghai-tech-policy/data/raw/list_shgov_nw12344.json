@@ -1,8 +1,22 @@
 {
  "source": "shgov",
  "channel": "市政府文件",
- "count": 4215,
+ "count": 4217,
  "items": [
+  {
+   "title": "上海市人民政府办公厅印发《关于加快发展上海市保障性租赁住房的实施意见》的通知",
+   "date": "2026-12-01",
+   "url": "https://www.shanghai.gov.cn/nw12344/20261201/0e9e929aece2483bac26b40033b56c27.html",
+   "source": "shgov",
+   "channel": "市政府文件"
+  },
+  {
+   "title": "上海市人民政府关于禁止在黄浦江挡潮闸工程建设范围内新增建设项目和迁入人口的通告",
+   "date": "2026-12-01",
+   "url": "https://www.shanghai.gov.cn/nw12344/20261201/2eebb969741046ec83b2b0ab35176585.html",
+   "source": "shgov",
+   "channel": "市政府文件"
+  },
   {
    "title": "上海市发展和改革委员会关于车用汽、柴油价格的通知（2026年11月26日）",
    "date": "2026-11-26",
