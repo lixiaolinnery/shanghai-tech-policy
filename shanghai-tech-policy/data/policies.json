@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-01 13:21",
-  "total": 3175,
+  "generatedAt": "2026-12-01 13:51",
+  "total": 3177,
   "years": [
    "2015",
    "2016",
@@ -86,12 +86,93 @@
    "静安区人民政府/科委",
    "黄浦区人民政府/科委"
   ],
-  "deepCount": 1007,
-  "pdfCount": 1858,
-  "docNoCount": 1165,
+  "deepCount": 1008,
+  "pdfCount": 1859,
+  "docNoCount": 1166,
   "missingDetail": 0
  },
  "policies": [
+  {
+   "id": "0bffef385e819196",
+   "title": "关于印发《上海市加快细胞与基因治疗科技创新与产业发展行动方案》的通知",
+   "docNo": "沪科合〔2026〕21号",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-12-01",
+   "year": "2026",
+   "category": "其他科技政策",
+   "noticeType": "政策红头文件",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/ghjh/20261201/dd37de179fd74bcbaa5401b560eec25f.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/00/00bceae92f334eb0b3f301f3f23e564c/cf80f84b97a3f0942724d7c67ea5180a.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "规划计划",
+   "summary": "关于印发《上海市加快细胞与基因治疗科技创新与产业发展行动方案》的通知",
+   "conditions": [],
+   "benefits": [
+    "涉及金额：产业规模达300亿元"
+   ],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-16"
+   ],
+   "moneyHints": [
+    "产业规模达300亿元"
+   ],
+   "keywords": [],
+   "textChars": 4076,
+   "depth": "full",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "5c091830642b5adf",
+   "title": "【地方性法规】上海市促进科技成果转化条例",
+   "docNo": "",
+   "issuer": "上海市人民代表大会常务委员会",
+   "publishDate": "2026-12-01",
+   "year": "2026",
+   "category": "科技成果转化",
+   "noticeType": "其他",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/kjzc/zcwj/flfg/20261201/9bb77aa52d114b8297beff9091e74d25.html",
+   "pdfUrls": [],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "政策文件",
+   "summary": "【地方性法规】上海市促进科技成果转化条例",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-20",
+    "2026-12-01",
+    "2017-04-20"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "成果转化",
+    "科技成果转化"
+   ],
+   "textChars": 6832,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
   {
    "id": "9f247d3453360217",
    "title": "关于进一步完善上海市科技计划项目（课题）经费审计相关工作的通知",

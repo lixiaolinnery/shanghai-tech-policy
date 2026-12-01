@@ -2829,6 +2829,44 @@
   ],
   "hasRichInfo": false
  },
+ "https://stcsm.sh.gov.cn/zwgk/ghjh/20261201/dd37de179fd74bcbaa5401b560eec25f.html": {
+  "conditions": [],
+  "benefits": [
+   "涉及金额：产业规模达300亿元"
+  ],
+  "materials": [],
+  "timeline": [],
+  "timeHints": [
+   "2026-11-16"
+  ],
+  "moneyHints": [
+   "产业规模达300亿元"
+  ],
+  "summary": "关于印发《上海市加快细胞与基因治疗科技创新与产业发展行动方案》的通知",
+  "sections": [
+   "工作目标",
+   "主要任务",
+   "培育重点产品",
+   "强化重点产品导向的基础研究",
+   "加强共性技术攻关和设备原材料研制",
+   "推动上市应用",
+   "健全规范高效的伦理审查机制",
+   "提升临床研究能力",
+   "提升审评审批效能",
+   "促进临床转化应用",
+   "构筑产业集群",
+   "增强细胞资源库功能",
+   "提升概念验证与中试平台能力",
+   "加快高成长企业培育",
+   "大力吸引外商投资",
+   "优化园区专业服务",
+   "优化产业生态",
+   "激发医疗机构临床研究和转化活力",
+   "释放高质量临床数据资产价值",
+   "完善多元支付体系"
+  ],
+  "hasRichInfo": true
+ },
  "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20251028/902ccbec7d0f4577bfb7d02687735995.html": {
   "conditions": [],
   "benefits": [],
@@ -23868,6 +23906,28 @@
   "moneyHints": [],
   "summary": "市级文创资讯-上海市文化创意产业",
   "sections": [],
+  "hasRichInfo": false
+ },
+ "https://stcsm.sh.gov.cn/zwgk/kjzc/zcwj/flfg/20261201/9bb77aa52d114b8297beff9091e74d25.html": {
+  "conditions": [],
+  "benefits": [],
+  "materials": [],
+  "timeline": [],
+  "timeHints": [
+   "2026-11-20",
+   "2026-12-01",
+   "2017-04-20"
+  ],
+  "moneyHints": [],
+  "summary": "【地方性法规】上海市促进科技成果转化条例",
+  "sections": [
+   "自行投资实施转化；",
+   "向他人转让该科技成果；",
+   "许可他人使用该科技成果；",
+   "以该科技成果作为合作条件，与他人共同实施转化；",
+   "以该科技成果作价投资，折算股份或者出资比例；",
+   "其他协商确定的方式。"
+  ],
   "hasRichInfo": false
  },
  "https://www.shanghai.gov.cn/nw12344/20210610/166f71bbd8fb42dd82a8dfe8b569de9c.html": {
