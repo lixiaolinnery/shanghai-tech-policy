@@ -1,8 +1,29 @@
 {
  "source": "shgov",
  "channel": "发改委最新政策",
- "count": 3078,
+ "count": 3081,
  "items": [
+  {
+   "title": "2026年上海市新型电力系统调节能力拟拨付奖励资金公示",
+   "date": "2026-12-02",
+   "url": "https://fgw.sh.gov.cn/fgw_gsgg/20261202/f7cda7da89f14740b70367ddf5185758.html",
+   "source": "shgov",
+   "channel": "发改委最新政策"
+  },
+  {
+   "title": "2026年上海市煤电机组升级改造扶持资金公示",
+   "date": "2026-12-02",
+   "url": "https://fgw.sh.gov.cn/fgw_gsgg/20261202/047ba84c0d78484191dcf465d5b81fc3.html",
+   "source": "shgov",
+   "channel": "发改委最新政策"
+  },
+  {
+   "title": "上海市人民政府办公厅印发《关于优化上海市信用修复制度的实施方案》的通知",
+   "date": "2026-12-02",
+   "url": "https://www.shanghai.gov.cn/zhengce/detail?businessId=76c12b579f2d4ebfb9dcdccb2f20673a&siteId=0001",
+   "source": "shgov",
+   "channel": "发改委最新政策"
+  },
   {
    "title": "长三角区域信用体系专题组第43次例会在上海召开",
    "date": "2026-11-30",
