@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-02 09:31",
-  "total": 3177,
+  "generatedAt": "2026-12-02 10:01",
+  "total": 3178,
   "years": [
    "2015",
    "2016",
@@ -87,11 +87,51 @@
    "黄浦区人民政府/科委"
   ],
   "deepCount": 1008,
-  "pdfCount": 1859,
+  "pdfCount": 1860,
   "docNoCount": 1166,
   "missingDetail": 0
  },
  "policies": [
+  {
+   "id": "d5f8b40407409c9c",
+   "title": "关于公布承接上海市科技计划项目（课题）经费审计服务会计师事务所备案名单的通知",
+   "docNo": "",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-12-02",
+   "year": "2026",
+   "category": "科技计划项目",
+   "noticeType": "名单公布",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261202/aad7f0dafa0f47ab8eb3b5e4036ff323.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/c1/c13dac359c214a01b3633ab92393f7a6/e13740d9af6feefcc11806eed7630859.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于公布承接上海市科技计划项目（课题）经费审计服务会计师事务所备案名单的通知",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-30"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "科技计划",
+    "科技计划项目"
+   ],
+   "textChars": 918,
+   "depth": "basic",
+   "isFunding": true,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
   {
    "id": "0bffef385e819196",
    "title": "关于印发《上海市加快细胞与基因治疗科技创新与产业发展行动方案》的通知",
