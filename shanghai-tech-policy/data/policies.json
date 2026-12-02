@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-02 13:01",
-  "total": 3178,
+  "generatedAt": "2026-12-02 13:31",
+  "total": 3180,
   "years": [
    "2015",
    "2016",
@@ -86,9 +86,9 @@
    "静安区人民政府/科委",
    "黄浦区人民政府/科委"
   ],
-  "deepCount": 1008,
-  "pdfCount": 1860,
-  "docNoCount": 1166,
+  "deepCount": 1010,
+  "pdfCount": 1862,
+  "docNoCount": 1168,
   "missingDetail": 0
  },
  "policies": [
@@ -128,6 +128,96 @@
    "textChars": 918,
    "depth": "basic",
    "isFunding": true,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "58fd880a98c42175",
+   "title": "关于上海市2026年度关键技术研发计划“新能源技术攻关”项目立项的通知",
+   "docNo": "沪科〔2026〕377号",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-12-02",
+   "year": "2026",
+   "category": "重大产业攻关",
+   "noticeType": "立项与评价通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/bsgsgg/kjjhxmjggb/20261202/1e3539a8884b4c06b4262758e7d38a4e.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/5f/5f6e2fdcf3ff49f592a5e951971cb357/511231b9ccaa4d8b67d116a0d3a755b9.pdf",
+    "https://stcsm.sh.gov.cn/cmsres/12/12f32a4b4c4c433ab7e3e12ea037d4aa/5dfa9e4801252d26be4a71fd077e98fb.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于上海市2026年度关键技术研发计划“新能源技术攻关”项目立项的通知",
+   "conditions": [],
+   "benefits": [
+    "涉及金额：市科委资助6500万元；其中2026年拨款2600万元"
+   ],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-01"
+   ],
+   "moneyHints": [
+    "市科委资助6500万元",
+    "其中2026年拨款2600万元"
+   ],
+   "keywords": [
+    "重大产业攻关"
+   ],
+   "textChars": 425,
+   "depth": "full",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "cb277a154e0b8090",
+   "title": "关于上海市2026年度关键技术研发计划“先进核能技术攻关”项目立项的通知",
+   "docNo": "沪科〔2026〕370号",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-12-02",
+   "year": "2026",
+   "category": "重大产业攻关",
+   "noticeType": "立项与评价通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/bsgsgg/kjjhxmjggb/20261202/20cf5953e04d4c52a31806ee09495f5d.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/cd/cda16981aeae4aa4b87f98a37f1c00ec/133ba64e8dbe0a090a4712a1f1242e66.pdf",
+    "https://stcsm.sh.gov.cn/cmsres/a3/a310e7ad5d6649f19f21956b25e71922/f68910202213a906f9659eff95052f94.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于上海市2026年度关键技术研发计划“先进核能技术攻关”项目立项的通知",
+   "conditions": [],
+   "benefits": [
+    "涉及金额：市科委资助5200万元；其中2026年拨款2080万元"
+   ],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-02"
+   ],
+   "moneyHints": [
+    "市科委资助5200万元",
+    "其中2026年拨款2080万元"
+   ],
+   "keywords": [
+    "重大产业攻关"
+   ],
+   "textChars": 422,
+   "depth": "full",
+   "isFunding": false,
    "linkOk": true,
    "linkNote": "",
    "pdfOk": true
