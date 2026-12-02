@@ -1,8 +1,15 @@
 {
  "source": "stcsm",
  "channel": "通知告示",
- "count": 3461,
+ "count": 3462,
  "items": [
+  {
+   "title": "关于对上海高仙自动化科技发展股份有限公司等企业拟认定高新技术企业的公示",
+   "date": "2026-12-02",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261202/a23b20ac41be43e4aa2ce1570d3e267d.html",
+   "source": "stcsm",
+   "channel": "通知告示"
+  },
   {
    "title": "关于上海市2026年度关键技术研发计划“新能源技术攻关”项目立项的通知",
    "date": "2026-12-02",

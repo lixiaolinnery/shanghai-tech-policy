@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-02 20:41",
-  "total": 3180,
+  "generatedAt": "2026-12-02 21:11",
+  "total": 3181,
   "years": [
    "2015",
    "2016",
@@ -87,11 +87,51 @@
    "黄浦区人民政府/科委"
   ],
   "deepCount": 1010,
-  "pdfCount": 1862,
+  "pdfCount": 1863,
   "docNoCount": 1168,
   "missingDetail": 0
  },
  "policies": [
+  {
+   "id": "87a8b63e6a04aa47",
+   "title": "关于对上海高仙自动化科技发展股份有限公司等企业拟认定高新技术企业的公示",
+   "docNo": "",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-12-02",
+   "year": "2026",
+   "category": "高新技术企业",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261202/a23b20ac41be43e4aa2ce1570d3e267d.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/db/dbf57f33bde944eea3ebaa4e48efa4aa/f6c310a95aaf52285d34441cdc861f5a.pdf",
+    "https://stcsm.sh.gov.cn/cmsres/94/94025d3bb84847a98771830d89aa8251/218a523539f4e6e7a0398d17f8f6df55.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于对上海高仙自动化科技发展股份有限公司等企业拟认定高新技术企业的公示",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-02"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "高新技术企业"
+   ],
+   "textChars": 544,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
   {
    "id": "d5f8b40407409c9c",
    "title": "关于公布承接上海市科技计划项目（课题）经费审计服务会计师事务所备案名单的通知",
