@@ -1,8 +1,15 @@
 {
  "source": "shgov",
  "channel": "发改委最新政策",
- "count": 3081,
+ "count": 3082,
  "items": [
+  {
+   "title": "11月下旬，我市主副食品价格低位震荡",
+   "date": "2026-12-01",
+   "url": "https://fgw.sh.gov.cn/fgw_gzdt/20261202/8bf7f356c7084d96826d0bf41010522a.html",
+   "source": "shgov",
+   "channel": "发改委最新政策"
+  },
   {
    "title": "2026年上海市新型电力系统调节能力拟拨付奖励资金公示",
    "date": "2026-12-02",
