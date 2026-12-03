@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-03 19:11",
-  "total": 3181,
+  "generatedAt": "2026-12-03 19:41",
+  "total": 3182,
   "years": [
    "2015",
    "2016",
@@ -86,12 +86,57 @@
    "静安区人民政府/科委",
    "黄浦区人民政府/科委"
   ],
-  "deepCount": 1010,
-  "pdfCount": 1863,
+  "deepCount": 1011,
+  "pdfCount": 1864,
   "docNoCount": 1168,
   "missingDetail": 0
  },
  "policies": [
+  {
+   "id": "b6862dda7510c4ea",
+   "title": "上海市人民政府办公厅关于印发《上海市强化跨部门协同管理 推进知识产权全链条高质量发展行动方案》的通知",
+   "docNo": "",
+   "issuer": "上海市人民政府办公厅",
+   "publishDate": "2026-12-03",
+   "year": "2026",
+   "category": "知识产权",
+   "noticeType": "政策红头文件",
+   "level": "市级",
+   "district": "",
+   "url": "https://www.shanghai.gov.cn/nw12344/20261203/9d817fcc439a4a14bfdcbcd5a0c687aa.html",
+   "pdfUrls": [
+    "https://www.shanghai.gov.cn/cmsres/bf/bf99b953f6144d828ce950e3af3d4546/c0b6fb9e37e3768223daa61819572be4.pdf"
+   ],
+   "attachments": [],
+   "source": "shgov",
+   "sourceName": "上海市人民政府",
+   "sourceShort": "市政府",
+   "channel": "市政府文件",
+   "summary": "上海市人民政府办公厅关于印发《上海市强化跨部门协同管理 推进知识产权全链条高质量发展行动方案》的通知",
+   "conditions": [],
+   "benefits": [
+    "涉及金额：知识产权质押融资贷款余额超过500亿元；知识产权技术合同年交易额超过2700亿元"
+   ],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-29",
+    "2028-12-31"
+   ],
+   "moneyHints": [
+    "知识产权质押融资贷款余额超过500亿元",
+    "知识产权技术合同年交易额超过2700亿元"
+   ],
+   "keywords": [
+    "知识产权"
+   ],
+   "textChars": 4753,
+   "depth": "full",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
   {
    "id": "87a8b63e6a04aa47",
    "title": "关于对上海高仙自动化科技发展股份有限公司等企业拟认定高新技术企业的公示",
