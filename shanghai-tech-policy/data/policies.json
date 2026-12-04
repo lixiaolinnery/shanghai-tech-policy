@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-04 15:01",
-  "total": 3183,
+  "generatedAt": "2026-12-04 15:31",
+  "total": 3184,
   "years": [
    "2015",
    "2016",
@@ -516,6 +516,48 @@
    "keywords": [],
    "textChars": 5108,
    "depth": "full",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "b2d05f4422f8bd4b",
+   "title": "2026年度上海市知识产权国际竞争力提升项目入围名单公示",
+   "docNo": "",
+   "issuer": "",
+   "publishDate": "2026-11-30",
+   "year": "2026",
+   "category": "知识产权",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://sipa.sh.gov.cn/tzgg/20261130/8e576873eadd460aa9f313300c7a8d17.html",
+   "pdfUrls": [],
+   "attachments": [
+    {
+     "name": "附件：2026年度上海市知识产权国际竞争力提升项目拟入围名单.docx",
+     "url": "https://sipa.sh.gov.cn/cmsres/18/18bae008fb28449fbb12eb57659e059a/f5f8d67d3894dcfab144eba9207dde73.docx"
+    }
+   ],
+   "source": "sipa",
+   "sourceName": "上海市知识产权局",
+   "sourceShort": "市知识产权局",
+   "channel": "通知公告",
+   "summary": "2026年度上海市知识产权国际竞争力提升项目入围名单公示",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-30"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "知识产权"
+   ],
+   "textChars": 392,
+   "depth": "basic",
    "isFunding": false,
    "linkOk": true,
    "linkNote": "",

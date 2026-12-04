@@ -1,13 +1,13 @@
 {
- "checked": 5689,
- "total": 5703,
+ "checked": 5690,
+ "total": 5704,
  "byCode": {
-  "200": 5659,
+  "200": 5660,
   "000": 6,
   "403": 22,
   "404": 2
  },
- "okPages": 3158,
+ "okPages": 3159,
  "okPdf": 1861,
  "pdfPolicies": 1865,
  "sslUnverified": [
@@ -308,6 +308,20 @@
   }
  ],
  "results": {
+  "https://www.sheitc.sh.gov.cn/cyfz/20261204/8105ba3670ef4fdfbe8cf8b147472bb9.html": {
+   "code": "200",
+   "err": "",
+   "kind": "page",
+   "sslUnverified": false,
+   "verdict": "ok"
+  },
+  "https://www.sheitc.sh.gov.cn/cmsres/47/478fe5846abf4fc38676f41f63629132/d47dc5614a1f843197e1742475d12586.pdf": {
+   "code": "200",
+   "err": "",
+   "kind": "pdf",
+   "sslUnverified": false,
+   "verdict": "ok"
+  },
   "https://www.shanghai.gov.cn/nw12344/20261203/9d817fcc439a4a14bfdcbcd5a0c687aa.html": {
    "code": "200",
    "err": "",
@@ -40117,17 +40131,10 @@
    "sslUnverified": false,
    "verdict": "ok"
   },
-  "https://www.sheitc.sh.gov.cn/cyfz/20261204/8105ba3670ef4fdfbe8cf8b147472bb9.html": {
+  "https://sipa.sh.gov.cn/tzgg/20261130/8e576873eadd460aa9f313300c7a8d17.html": {
    "code": "200",
    "err": "",
    "kind": "page",
-   "sslUnverified": false,
-   "verdict": "ok"
-  },
-  "https://www.sheitc.sh.gov.cn/cmsres/47/478fe5846abf4fc38676f41f63629132/d47dc5614a1f843197e1742475d12586.pdf": {
-   "code": "200",
-   "err": "",
-   "kind": "pdf",
    "sslUnverified": false,
    "verdict": "ok"
   }
