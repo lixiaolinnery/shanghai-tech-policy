@@ -1,8 +1,15 @@
 {
  "source": "shgov",
  "channel": "发改委最新政策",
- "count": 3082,
+ "count": 3083,
  "items": [
+  {
+   "title": "2026年上海市充电设施公共数据采集与监测市级平台补贴公示",
+   "date": "2026-12-02",
+   "url": "https://fgw.sh.gov.cn/fgw_gsgg/20261202/f9615c777f6642f48db4d51057905872.html",
+   "source": "shgov",
+   "channel": "发改委最新政策"
+  },
   {
    "title": "11月下旬，我市主副食品价格低位震荡",
    "date": "2026-12-01",
