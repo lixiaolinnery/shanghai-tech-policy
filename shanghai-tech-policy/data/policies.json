@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-04 21:21",
-  "total": 3184,
+  "generatedAt": "2026-12-04 21:51",
+  "total": 3186,
   "years": [
    "2015",
    "2016",
@@ -87,11 +87,95 @@
    "黄浦区人民政府/科委"
   ],
   "deepCount": 1011,
-  "pdfCount": 1865,
+  "pdfCount": 1867,
   "docNoCount": 1168,
   "missingDetail": 0
  },
  "policies": [
+  {
+   "id": "937c3a5d0fad5497",
+   "title": "关于上海市重点实验室（信息领域）评估结果的公示",
+   "docNo": "",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-12-04",
+   "year": "2026",
+   "category": "研发机构与实验室",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261204/a73e1b15595347088b2ed66a3faad862.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/78/78ed4e91467f4bdaba1c76653fa59058/63192b95c5b952245599460e91b15314.pdf",
+    "https://stcsm.sh.gov.cn/cmsres/df/dfed0cbcbf804e44b3514c41cceef339/e6bbe66db075613eaeeadc4ee1425477.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于上海市重点实验室（信息领域）评估结果的公示",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-05",
+    "2026-12-11",
+    "2026-12-04"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "研发机构与实验室",
+    "重点实验室"
+   ],
+   "textChars": 504,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "e48ac26a7c75416a",
+   "title": "关于2026年度上海市科技创新创业载体绩效评价结果的公示",
+   "docNo": "",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-12-04",
+   "year": "2026",
+   "category": "创新载体与孵化器",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261204/24e61bb6c80144f2bdf7e281d7e4dd07.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/e7/e75f9fdc29144faebd91eea81a382599/8f747582282b858e2b410b5fdbabd260.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于2026年度上海市科技创新创业载体绩效评价结果的公示",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-05",
+    "2026-12-11",
+    "2026-12-04"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "创新载体与孵化器"
+   ],
+   "textChars": 506,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
   {
    "id": "c42869c4d1ebd6e6",
    "title": "上海市经济和信息化委员会关于发布《2026年上海市网络安全产业创新攻关成果目录》的通知",
