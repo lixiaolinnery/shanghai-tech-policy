@@ -1,15 +1,15 @@
 {
- "checked": 5687,
- "total": 5701,
+ "checked": 5689,
+ "total": 5703,
  "byCode": {
-  "200": 5657,
+  "200": 5659,
   "000": 6,
   "403": 22,
   "404": 2
  },
- "okPages": 3157,
- "okPdf": 1860,
- "pdfPolicies": 1864,
+ "okPages": 3158,
+ "okPdf": 1861,
+ "pdfPolicies": 1865,
  "sslUnverified": [
   "https://jingwei.jiading.cn/publicity/fdzdgknr/gg/zwgg/175757",
   "https://jingwei.jiading.cn/publicity/fdzdgknr/gg/zwgg/178411",
@@ -40114,6 +40114,20 @@
    "code": "200",
    "err": "",
    "kind": "page",
+   "sslUnverified": false,
+   "verdict": "ok"
+  },
+  "https://www.sheitc.sh.gov.cn/cyfz/20261204/8105ba3670ef4fdfbe8cf8b147472bb9.html": {
+   "code": "200",
+   "err": "",
+   "kind": "page",
+   "sslUnverified": false,
+   "verdict": "ok"
+  },
+  "https://www.sheitc.sh.gov.cn/cmsres/47/478fe5846abf4fc38676f41f63629132/d47dc5614a1f843197e1742475d12586.pdf": {
+   "code": "200",
+   "err": "",
+   "kind": "pdf",
    "sslUnverified": false,
    "verdict": "ok"
   }

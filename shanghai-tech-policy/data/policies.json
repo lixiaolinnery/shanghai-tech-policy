@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-04 14:31",
-  "total": 3182,
+  "generatedAt": "2026-12-04 15:01",
+  "total": 3183,
   "years": [
    "2015",
    "2016",
@@ -87,11 +87,54 @@
    "黄浦区人民政府/科委"
   ],
   "deepCount": 1011,
-  "pdfCount": 1864,
+  "pdfCount": 1865,
   "docNoCount": 1168,
   "missingDetail": 0
  },
  "policies": [
+  {
+   "id": "c42869c4d1ebd6e6",
+   "title": "上海市经济和信息化委员会关于发布《2026年上海市网络安全产业创新攻关成果目录》的通知",
+   "docNo": "",
+   "issuer": "上海市经济和信息化委员会",
+   "publishDate": "2026-12-04",
+   "year": "2026",
+   "category": "其他科技政策",
+   "noticeType": "申报通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://www.sheitc.sh.gov.cn/cyfz/20261204/8105ba3670ef4fdfbe8cf8b147472bb9.html",
+   "pdfUrls": [
+    "https://www.sheitc.sh.gov.cn/cmsres/47/478fe5846abf4fc38676f41f63629132/d47dc5614a1f843197e1742475d12586.pdf"
+   ],
+   "attachments": [
+    {
+     "name": "附件：2026年上海市网络安全产业创新攻关成果目录.doc",
+     "url": "https://www.sheitc.sh.gov.cn/cmsres/9b/9b0610b50b8b4418bffca883309ca3b8/772553e957183a23c392d3fcae7dc1f7.doc"
+    }
+   ],
+   "source": "sheitc",
+   "sourceName": "上海市经济和信息化委员会",
+   "sourceShort": "市经信委",
+   "channel": "cyfz",
+   "summary": "60805934 Fax:60801429",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-28",
+    "2017-12-25"
+   ],
+   "moneyHints": [],
+   "keywords": [],
+   "textChars": 858,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
   {
    "id": "b6862dda7510c4ea",
    "title": "上海市人民政府办公厅关于印发《上海市强化跨部门协同管理 推进知识产权全链条高质量发展行动方案》的通知",
