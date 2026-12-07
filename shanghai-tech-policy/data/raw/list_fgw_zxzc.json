@@ -1,8 +1,15 @@
 {
  "source": "shgov",
  "channel": "发改委最新政策",
- "count": 3084,
+ "count": 3085,
  "items": [
+  {
+   "title": "市发展改革委组织开展“双月法治论坛”暨宪法专题培训",
+   "date": "2026-12-07",
+   "url": "https://fgw.sh.gov.cn/fgw_gzdt/20261207/01cf7d5fa7ca430b84d5c20923600c70.html",
+   "source": "shgov",
+   "channel": "发改委最新政策"
+  },
   {
    "title": "关于做好重点区域第二批改革试点经验全市复制推广工作的通知",
    "date": "2026-12-04",
