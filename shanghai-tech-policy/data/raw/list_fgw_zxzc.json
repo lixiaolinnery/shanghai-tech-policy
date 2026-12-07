@@ -1,8 +1,15 @@
 {
  "source": "shgov",
  "channel": "发改委最新政策",
- "count": 3083,
+ "count": 3084,
  "items": [
+  {
+   "title": "关于做好重点区域第二批改革试点经验全市复制推广工作的通知",
+   "date": "2026-12-04",
+   "url": "https://fgw.sh.gov.cn/fgw_zhgg/20261204/b82c7d1b49ec49aebdaa00b61bc75f9e.html",
+   "source": "shgov",
+   "channel": "发改委最新政策"
+  },
   {
    "title": "2026年上海市充电设施公共数据采集与监测市级平台补贴公示",
    "date": "2026-12-02",
