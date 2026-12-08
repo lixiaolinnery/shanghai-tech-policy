@@ -1,8 +1,15 @@
 {
  "source": "shgov",
  "channel": "发改委最新政策",
- "count": 3086,
+ "count": 3087,
  "items": [
+  {
+   "title": "关于公布2026年度上海市新型电力系统调节能力新型储能奖励项目目录的通知",
+   "date": "2026-12-08",
+   "url": "https://fgw.sh.gov.cn/fgw_ny/20261208/ed82f409237f4778919a9c9fcb757b8b.html",
+   "source": "shgov",
+   "channel": "发改委最新政策"
+  },
   {
    "title": "长三角区域合作办公室主任会议在上海召开",
    "date": "2026-12-07",
