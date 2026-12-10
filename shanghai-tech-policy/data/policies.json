@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-10 10:51",
-  "total": 3186,
+  "generatedAt": "2026-12-10 11:21",
+  "total": 3187,
   "years": [
    "2015",
    "2016",
@@ -86,7 +86,7 @@
    "静安区人民政府/科委",
    "黄浦区人民政府/科委"
   ],
-  "deepCount": 1011,
+  "deepCount": 1012,
   "pdfCount": 1867,
   "docNoCount": 1168,
   "missingDetail": 0
@@ -214,6 +214,53 @@
    "keywords": [],
    "textChars": 858,
    "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "92886768a1d58451",
+   "title": "上海市知识产权局外聘法律顾问选聘公告",
+   "docNo": "",
+   "issuer": "上海市知识产权局",
+   "publishDate": "2026-12-04",
+   "year": "2026",
+   "category": "知识产权",
+   "noticeType": "名单公布",
+   "level": "市级",
+   "district": "",
+   "url": "https://sipa.sh.gov.cn/tzgg/20261204/f7538f501aba4e1aabe5016cb993648d.html",
+   "pdfUrls": [],
+   "attachments": [
+    {
+     "name": "附件-上海市知识产权局外聘法律顾问报名表.wps",
+     "url": "https://sipa.sh.gov.cn/cmsres/bc/bcc36e5293804a02a456aeca0c93a5a6/d0a48b327999cd2273f06bea8be7ffa3.wps"
+    }
+   ],
+   "source": "sipa",
+   "sourceName": "上海市知识产权局",
+   "sourceShort": "市知识产权局",
+   "channel": "通知公告",
+   "summary": "为充分发挥外聘法律顾问在法治政府建设中的重要作用，根据《上海市人民政府关于推行政府法律顾问制度的指导意见》等有关规定，上海市知识产权局决定向社会公开选拔聘任外聘法律顾问，现就有关事项公告如下：",
+   "conditions": [
+    "1.政治素质高，拥护党的理论和路线方针政策，拥护中华人民共和国宪法和法律，具有良好职业道德和社会责任感",
+    "2.严格遵纪守法，未受过刑事处罚，未受过党纪政务处分，未受过司法行政部门的行政处罚或者律师协会的行业处分",
+    "3.工作能力强，具有较高法律素养，在知识产权、行政法、民商法等专业领域具有较丰富的法律服务工作经验"
+   ],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-04",
+    "2026-12-18"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "知识产权"
+   ],
+   "textChars": 1441,
+   "depth": "full",
    "isFunding": false,
    "linkOk": true,
    "linkNote": "",
