@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-11 14:41",
-  "total": 3188,
+  "generatedAt": "2026-12-11 15:11",
+  "total": 3189,
   "years": [
    "2015",
    "2016",
@@ -92,6 +92,44 @@
   "missingDetail": 0
  },
  "policies": [
+  {
+   "id": "2cc835704cd29017",
+   "title": "2026年上海市制造业单项冠军企业名单公示",
+   "docNo": "",
+   "issuer": "上海市经济和信息化委员会",
+   "publishDate": "2026-12-11",
+   "year": "2026",
+   "category": "制造业单项冠军",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://www.sheitc.sh.gov.cn/gg/20261211/f1889f69ec7c4a5d894d83079ebabc6f.html",
+   "pdfUrls": [],
+   "attachments": [],
+   "source": "sheitc",
+   "sourceName": "上海市经济和信息化委员会",
+   "sourceShort": "市经信委",
+   "channel": "gg",
+   "summary": "60805934 Fax:60801429",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-11",
+    "2017-12-25"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "制造业单项冠军"
+   ],
+   "textChars": 3167,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
   {
    "id": "37aa91308a1e69b9",
    "title": "关于开展2026年知识产权远程教育活动的通知",
