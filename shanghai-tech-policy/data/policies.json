@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-11 18:41",
-  "total": 3189,
+  "generatedAt": "2026-12-11 19:11",
+  "total": 3190,
   "years": [
    "2015",
    "2016",
@@ -92,6 +92,45 @@
   "missingDetail": 0
  },
  "policies": [
+  {
+   "id": "ed26f68f4e6cb8e6",
+   "title": "2026年度上海市科学技术奖复评结果公示",
+   "docNo": "",
+   "issuer": "上海市科学技术奖励管理办公室",
+   "publishDate": "2026-12-11",
+   "year": "2026",
+   "category": "科技奖励",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261211/69cc401ea0684cce926a09f09ba1a76e.html",
+   "pdfUrls": [],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "2026年度上海市科学技术奖复评结果公示",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-26",
+    "2026-12-10"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "科学技术奖",
+    "科技奖励"
+   ],
+   "textChars": 615,
+   "depth": "basic",
+   "isFunding": true,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
   {
    "id": "2cc835704cd29017",
    "title": "2026年上海市制造业单项冠军企业名单公示",

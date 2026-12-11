@@ -1,13 +1,13 @@
 {
- "checked": 5699,
- "total": 5713,
+ "checked": 5700,
+ "total": 5714,
  "byCode": {
-  "200": 5669,
+  "200": 5670,
   "000": 6,
   "403": 22,
   "404": 2
  },
- "okPages": 3164,
+ "okPages": 3165,
  "okPdf": 1864,
  "pdfPolicies": 1868,
  "sslUnverified": [
@@ -40195,6 +40195,13 @@
    "verdict": "ok"
   },
   "https://www.lingang.gov.cn/html/website/lg/index/government/file/1481569416345120770.html": {
+   "code": "200",
+   "err": "",
+   "kind": "page",
+   "sslUnverified": false,
+   "verdict": "ok"
+  },
+  "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261211/69cc401ea0684cce926a09f09ba1a76e.html": {
    "code": "200",
    "err": "",
    "kind": "page",
