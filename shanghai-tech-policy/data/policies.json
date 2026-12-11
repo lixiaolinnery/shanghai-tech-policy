@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-11 10:41",
-  "total": 3187,
+  "generatedAt": "2026-12-11 11:11",
+  "total": 3188,
   "years": [
    "2015",
    "2016",
@@ -87,11 +87,57 @@
    "黄浦区人民政府/科委"
   ],
   "deepCount": 1012,
-  "pdfCount": 1867,
+  "pdfCount": 1868,
   "docNoCount": 1168,
   "missingDetail": 0
  },
  "policies": [
+  {
+   "id": "37aa91308a1e69b9",
+   "title": "关于开展2026年知识产权远程教育活动的通知",
+   "docNo": "",
+   "issuer": "上海市知识产权局",
+   "publishDate": "2026-12-10",
+   "year": "2026",
+   "category": "知识产权",
+   "noticeType": "申报通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://sipa.sh.gov.cn/tzgg/20261210/14b7757bb83242e49931a264f52022b5.html",
+   "pdfUrls": [
+    "https://sipa.sh.gov.cn/cmsres/c5/c57f2c193f1444af9349ebc6b228f2d5/c05ebc854e055e19c433c90aaa5d4562.pdf"
+   ],
+   "attachments": [
+    {
+     "name": "附件-2026年知识产权远程教育项目操作指南.docx",
+     "url": "https://sipa.sh.gov.cn/cmsres/1d/1d027d6ed9d546fab2d8d1dd32d773fc/d56cf996fdcc28a1ba501563a4c32264.docx"
+    }
+   ],
+   "source": "sipa",
+   "sourceName": "上海市知识产权局",
+   "sourceShort": "市知识产权局",
+   "channel": "通知公告",
+   "summary": "关于开展2026年知识产权远程教育活动的通知",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-15",
+    "2027-01-20",
+    "2026-12-09"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "知识产权"
+   ],
+   "textChars": 1008,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
   {
    "id": "937c3a5d0fad5497",
    "title": "关于上海市重点实验室（信息领域）评估结果的公示",
