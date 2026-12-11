@@ -1,8 +1,15 @@
 {
  "source": "shgov",
  "channel": "发改委最新政策",
- "count": 3087,
+ "count": 3088,
  "items": [
+  {
+   "title": "关于下达本市2026年节能降碳减排专项资金和超长期特别国债资金安排计划（第二十一批）的通知",
+   "date": "2026-12-08",
+   "url": "https://fgw.sh.gov.cn/fgw_zyjyhhjbh/20261208/5a3000b14eb949e58e9365ec9c7599ad.html",
+   "source": "shgov",
+   "channel": "发改委最新政策"
+  },
   {
    "title": "关于公布2026年度上海市新型电力系统调节能力新型储能奖励项目目录的通知",
    "date": "2026-12-08",

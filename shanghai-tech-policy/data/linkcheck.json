@@ -308,6 +308,13 @@
   }
  ],
  "results": {
+  "https://www.sheitc.sh.gov.cn/gg/20261211/f1889f69ec7c4a5d894d83079ebabc6f.html": {
+   "code": "200",
+   "err": "",
+   "kind": "page",
+   "sslUnverified": false,
+   "verdict": "ok"
+  },
   "https://sipa.sh.gov.cn/tzgg/20261210/14b7757bb83242e49931a264f52022b5.html": {
    "code": "200",
    "err": "",
@@ -40188,13 +40195,6 @@
    "verdict": "ok"
   },
   "https://www.lingang.gov.cn/html/website/lg/index/government/file/1481569416345120770.html": {
-   "code": "200",
-   "err": "",
-   "kind": "page",
-   "sslUnverified": false,
-   "verdict": "ok"
-  },
-  "https://www.sheitc.sh.gov.cn/gg/20261211/f1889f69ec7c4a5d894d83079ebabc6f.html": {
    "code": "200",
    "err": "",
    "kind": "page",
