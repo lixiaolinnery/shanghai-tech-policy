@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-14 19:52",
-  "total": 3192,
+  "generatedAt": "2026-12-14 20:21",
+  "total": 3193,
   "years": [
    "2015",
    "2016",
@@ -87,7 +87,7 @@
    "黄浦区人民政府/科委"
   ],
   "deepCount": 1013,
-  "pdfCount": 1869,
+  "pdfCount": 1870,
   "docNoCount": 1169,
   "missingDetail": 0
  },
@@ -130,6 +130,43 @@
    "keywords": [],
    "textChars": 484,
    "depth": "full",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "c7ec0d8b2d909a79",
+   "title": "关于2026年上海市拟认定技术先进型服务企业名单的公示",
+   "docNo": "",
+   "issuer": "上海市技术先进型服务企业认定办公室",
+   "publishDate": "2026-12-14",
+   "year": "2026",
+   "category": "其他科技政策",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261214/dbdfa03531ea4bb3b2985c6c21237615.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/b3/b370cd171dae424093173e6ecde06df1/96a2ea5a71a4fabf4e0ff088dc7bf9f8.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于2026年上海市拟认定技术先进型服务企业名单的公示",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-14"
+   ],
+   "moneyHints": [],
+   "keywords": [],
+   "textChars": 590,
+   "depth": "basic",
    "isFunding": false,
    "linkOk": true,
    "linkNote": "",

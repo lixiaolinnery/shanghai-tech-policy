@@ -1,15 +1,15 @@
 {
- "checked": 5704,
- "total": 5718,
+ "checked": 5706,
+ "total": 5720,
  "byCode": {
-  "200": 5674,
+  "200": 5676,
   "000": 6,
   "403": 22,
   "404": 2
  },
- "okPages": 3167,
- "okPdf": 1865,
- "pdfPolicies": 1869,
+ "okPages": 3168,
+ "okPdf": 1866,
+ "pdfPolicies": 1870,
  "sslUnverified": [
   "https://jingwei.jiading.cn/publicity/fdzdgknr/gg/zwgg/175757",
   "https://jingwei.jiading.cn/publicity/fdzdgknr/gg/zwgg/178411",
@@ -40230,6 +40230,20 @@
    "verdict": "ok"
   },
   "https://www.lingang.gov.cn/html/website/lg/index/government/file/1481569416345120770.html": {
+   "code": "200",
+   "err": "",
+   "kind": "page",
+   "sslUnverified": false,
+   "verdict": "ok"
+  },
+  "https://stcsm.sh.gov.cn/cmsres/b3/b370cd171dae424093173e6ecde06df1/96a2ea5a71a4fabf4e0ff088dc7bf9f8.pdf": {
+   "code": "200",
+   "err": "",
+   "kind": "pdf",
+   "sslUnverified": false,
+   "verdict": "ok"
+  },
+  "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261214/dbdfa03531ea4bb3b2985c6c21237615.html": {
    "code": "200",
    "err": "",
    "kind": "page",
