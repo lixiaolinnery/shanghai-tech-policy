@@ -1,8 +1,15 @@
 {
  "source": "shgov",
  "channel": "市政府文件",
- "count": 4225,
+ "count": 4226,
  "items": [
+  {
+   "title": "上海市人民政府办公厅关于印发《上海市新型能源体系建设“十五五”规划》的通知",
+   "date": "2026-12-15",
+   "url": "https://www.shanghai.gov.cn/nw12344/20261215/a218e8cbcad34006ae184e38d1e731dd.html",
+   "source": "shgov",
+   "channel": "市政府文件"
+  },
   {
    "title": "中共上海市委 上海市人民政府印发《上海国际金融中心建设“十五五”规划》的通知",
    "date": "2026-12-11",
