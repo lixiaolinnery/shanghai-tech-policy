@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-15 09:21",
-  "total": 3193,
+  "generatedAt": "2026-12-15 09:51",
+  "total": 3194,
   "years": [
    "2015",
    "2016",
@@ -86,12 +86,56 @@
    "静安区人民政府/科委",
    "黄浦区人民政府/科委"
   ],
-  "deepCount": 1013,
-  "pdfCount": 1870,
-  "docNoCount": 1169,
+  "deepCount": 1014,
+  "pdfCount": 1871,
+  "docNoCount": 1170,
   "missingDetail": 0
  },
  "policies": [
+  {
+   "id": "db37b50d66c97aad",
+   "title": "关于下达2026年度第二批科技金融保费补贴经费的通知",
+   "docNo": "沪科〔2026〕376号",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-12-15",
+   "year": "2026",
+   "category": "科技金融",
+   "noticeType": "领补贴通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261215/7b38c8b08488452e82e2dfeeb5213f1f.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/f8/f8391cc89c854807b0f0629beeb3f81c/096e4982b20e057dd1fea075220a752a.pdf",
+    "https://stcsm.sh.gov.cn/cmsres/04/04b8e269e4eb4829989d1f087a6feddd/d2d2b8830352fcab44657b8325654f61.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于下达2026年度第二批科技金融保费补贴经费的通知",
+   "conditions": [],
+   "benefits": [
+    "涉及金额：经费总额1714.5193万元"
+   ],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-01"
+   ],
+   "moneyHints": [
+    "经费总额1714.5193万元"
+   ],
+   "keywords": [
+    "科技金融"
+   ],
+   "textChars": 388,
+   "depth": "full",
+   "isFunding": true,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
   {
    "id": "0145d21637ba1dfa",
    "title": "关于上海市2026年度科技产业高质量发展计划“创新药械产品应用示范”项目立项的通知",
