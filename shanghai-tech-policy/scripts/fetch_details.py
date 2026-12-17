@@ -26,6 +26,10 @@ DEADLINE_HINTS = ["截止", "前完成", "前报送", "前提交", "前登录", 
                   "申请时间", "公示期", "报送时间", "受理截止", "截止时间"]
 # 站点名后缀：标题里要剥掉
 TITLE_TAIL = re.compile(r'[_\-—|].{0,40}$')
+# 这类标题是把网站栏目名/站点名当成了标题（多见 JS 渲染站的 <title>）
+BAD_SITE_TITLE = re.compile(
+    r'-(上海市文化创意产业|上海市文化和旅游局|上海市人民政府|上海市科学技术委员会|'
+    r'上海市经济和信息化委员会|上海市知识产权局|上海市商务委员会|上海市财政局)$')
 
 
 def clean_title(t):
@@ -100,16 +104,31 @@ def extract_attachments(htmltext, base):
 def strip_nav(text, title):
     """去掉正文开头的导航面包屑与标题行，保留真正的正文。"""
     lines = text.split('\n')
-    # 找到正文起始：跳过导航行，直到出现标题行之后再往下
+    t = (title or '').strip()
     start = 0
-    for i, l in enumerate(lines[:40]):
-        if '当前位置' in l or re.match(r'^首页\s*[>＞]', l) or l in ('政务公开>', '通知告示>'):
-            start = i + 1
-    # 跳过标题行/发布日期行/文号行
+    found = False
+    # 先按标题本身定位（标题在正文第一屏里，前面是导航/无障碍链接）
+    if t:
+        for i, l in enumerate(lines[:80]):
+            ls = l.strip()
+            if ls == t or (len(t) >= 8 and ls.startswith(t[:16])):
+                start = i + 1
+                found = True
+                break
+    if not found:
+        for i, l in enumerate(lines[:40]):
+            if '当前位置' in l or re.match(r'^首页\s*[>＞]', l) or l in ('政务公开>', '通知告示>'):
+                start = i + 1
+    # 跳过标题后的日期/来源/字号/打印等元信息行
     for i in range(start, min(start + 12, len(lines))):
-        l = lines[i]
-        if (l == title or l.startswith(title[:20]) or l.startswith('发布日期')
-                or l.startswith('文号') or l.startswith('来源') or l.startswith('发布时间')):
+        l = lines[i].strip()
+        if (not l or l.startswith('发布日期') or l.startswith('发布时间') or l.startswith('文号')
+                or l.startswith('来源') or l.startswith('字号') or l.startswith('打印')
+                or l.startswith('分享') or l.startswith('【字体') or l.startswith('扫一扫')
+                or l.startswith('无障碍') or l.startswith('跳转到') or l == '/'
+                or re.match(r'^20\d{2}[-/年]\d{1,2}', l)
+                or (t and len(t) >= 8 and l.startswith(t[:16]))
+                or ('来源：' in l and len(l) < 30)):
             start = i + 1
         else:
             break
@@ -139,12 +158,26 @@ def parse_detail(url, htmltext):
         m = re.search(r'<title>(.*?)</title>', htmltext, re.S)
     if m:
         title = clean_title(strip_tags(m.group(1)))
+    # 标题是站点/栏目名时，从正文「…/ 稿件」下一行取回真实稿件标题
+    if (not title) or BAD_SITE_TITLE.search(title):
+        lines = [l.strip() for l in raw_text.split('\n') if l.strip()]
+        for i, l in enumerate(lines[:20]):
+            if l.endswith('稿件') or l == '稿件':
+                if i + 1 < len(lines):
+                    cand = clean_title(lines[i + 1])
+                    if cand and not BAD_SITE_TITLE.search(cand):
+                        title = cand
+                break
     text = drop_nav_junk(strip_nav(raw_text, title))
     date = ""
     m = re.search(r'id="ivs_date"[^>]*>[^0-9]*(20\d{2}-\d{2}-\d{2})', htmltext)
     if not m:
-        m = re.search(r'(20\d{2}-\d{2}-\d{2})', htmltext)
-    if m:
+        m2 = re.search(r'发布时间[:：]\s*(20\d{2})\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日', raw_text)
+        if m2:
+            date = f"{m2.group(1)}-{int(m2.group(2)):02d}-{int(m2.group(3)):02d}"
+        else:
+            m = re.search(r'(20\d{2}-\d{2}-\d{2})', htmltext)
+    if not date and m:
         date = m.group(1)
     # 文号：①「文号：」显式标注 ②正文开头独立成行的发文字号 ③留空
     docno = ""

@@ -38,11 +38,14 @@ SOURCE_NAME = {
     "sipa": "上海市知识产权局",
     "wenchuang": "上海市文化创意产业推进领导小组办公室",
     "shgov": "上海市人民政府",
+    "whlyj": "上海市文化和旅游局",
+    "shyp": "杨浦区人民政府",
     "district": "区级政府",
 }
 SOURCE_SHORT = {
     "stcsm": "市科委", "sheitc": "市经信委", "ssme": "企业服务云",
     "shgov": "市政府", "sipa": "市知识产权局", "wenchuang": "市文创办", "district": "区级",
+    "whlyj": "市文旅局", "shyp": "杨浦区",
 }
 
 FUNDING_KW = ["资金", "经费", "补贴", "资助", "奖励", "拨付", "下达", "兑现", "贴息",
@@ -54,6 +57,28 @@ DISTRICT_NAMES = ["浦东新区", "黄浦区", "徐汇区", "长宁区", "静安
 # 详情页标题抽取失败时常见的侧栏/导航文字
 GENERIC_TITLES = {"相关文章", "正文", "通知公告", "首页", "信息公开", "相关附件",
                   "相关信息", "打印", "关闭", "分享"}
+# 把站点名/栏目名当标题的脏数据（如 cms.odb.sh.cn 详情页）
+BAD_TITLE_RE = re.compile(
+    r'-(上海市文化创意产业|上海市文化和旅游局|上海市人民政府|上海市科学技术委员会|'
+    r'上海市经济和信息化委员会|上海市知识产权局|上海市商务委员会|上海市财政局)$')
+
+
+def title_ok(t):
+    t = (t or '').strip()
+    if len(t) < 8 or t in GENERIC_TITLES:
+        return False
+    if BAD_TITLE_RE.search(t):
+        return False
+    if t in ('市级文创资讯', '信息公开', '文创园区动态', '各区文创工作', '公告通知'):
+        return False
+    return True
+
+
+def _clean_title(t):
+    t = re.sub(r'\s+', ' ', (t or '')).strip()
+    # 个别站点标题里「产业发展 专项」多一个空格，统一一下便于搜索
+    t = t.replace('产业发展 专项', '产业发展专项')
+    return t.strip().rstrip('.。 ')
 
 
 def page_id(url):
@@ -197,9 +222,9 @@ def main():
         ex = extract.get(url, {})
         title = (d or {}).get("title") or c["title"]
         title = re.sub(r'\s+', ' ', title).strip()
-        # 详情页标题抽取失败时（侧栏文字等），回退到列表页标题
-        if len(title) < 8 or title in GENERIC_TITLES:
-            title = re.sub(r'\s+', ' ', c["title"]).strip()
+        # 详情页标题抽取失败时（侧栏文字、站点名等），回退到列表页标题
+        if not title_ok(title):
+            title = _clean_title(c["title"])
         docno = (d or {}).get("docNo", "") or ""
         issuer = (d or {}).get("issuer", "") or ""
         pdfs = (d or {}).get("pdfUrls", []) or []
@@ -240,6 +265,22 @@ def main():
         rec["isFunding"] = (c["noticeType"] == "领补贴通知") or any(k in blob for k in FUNDING_KW)
         policies.append(rec)
 
+    # 同一份年度指南市文旅局与市文创办同日各发一份时，保留市文旅局的官方版本
+    def _nt(t):
+        return re.sub(r'[\s\W_]+', '', t or '')
+    _wh = {(_nt(p["title"]), p["publishDate"]) for p in policies if p.get("source") == "whlyj"}
+    if _wh:
+        policies = [p for p in policies
+                    if not (p.get("source") == "wenchuang"
+                            and (_nt(p["title"]), p["publishDate"]) in _wh)]
+    # 同一份年度指南市文旅局与市文创办同日各发一份时，保留市文旅局的官方版本
+    def _nt(t):
+        return re.sub(r'[\s\W_]+', '', t or '')
+    _wh = {(_nt(p["title"]), p["publishDate"]) for p in policies if p.get("source") == "whlyj"}
+    if _wh:
+        policies = [p for p in policies
+                    if not (p.get("source") == "wenchuang"
+                            and (_nt(p["title"]), p["publishDate"]) in _wh)]
     policies.sort(key=lambda x: (x["publishDate"], x["title"]), reverse=True)
 
     # ---- 合并区级记录 ----
@@ -301,7 +342,6 @@ def main():
         policies.append(rec)
         added += 1
     if added:
-        policies.sort(key=lambda x: (x["publishDate"], x["title"]), reverse=True)
         print(f"并入区级记录 {added} 条")
 
     # ---- 合并链接验活结果 ----
