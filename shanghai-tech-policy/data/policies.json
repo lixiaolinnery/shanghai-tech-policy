@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-17 11:15",
-  "total": 3216,
+  "generatedAt": "2026-12-17 11:37",
+  "total": 3199,
   "years": [
    "2015",
    "2016",
@@ -64,7 +64,6 @@
   ],
   "sources": [
    "上海市人民政府",
-   "上海市文化创意产业推进领导小组办公室",
    "上海市文化和旅游局",
    "上海市知识产权局",
    "上海市科学技术委员会",
@@ -89,12 +88,1875 @@
    "静安区人民政府/科委",
    "黄浦区人民政府/科委"
   ],
-  "deepCount": 1025,
-  "pdfCount": 1847,
-  "docNoCount": 1159,
+  "deepCount": 1019,
+  "pdfCount": 1875,
+  "docNoCount": 1170,
   "missingDetail": 0
  },
  "policies": [
+  {
+   "id": "db37b50d66c97aad",
+   "title": "关于下达2026年度第二批科技金融保费补贴经费的通知",
+   "docNo": "沪科〔2026〕376号",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-12-15",
+   "year": "2026",
+   "category": "科技金融",
+   "noticeType": "领补贴通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261215/7b38c8b08488452e82e2dfeeb5213f1f.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/f8/f8391cc89c854807b0f0629beeb3f81c/096e4982b20e057dd1fea075220a752a.pdf",
+    "https://stcsm.sh.gov.cn/cmsres/04/04b8e269e4eb4829989d1f087a6feddd/d2d2b8830352fcab44657b8325654f61.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于下达2026年度第二批科技金融保费补贴经费的通知",
+   "conditions": [],
+   "benefits": [
+    "涉及金额：经费总额1714.5193万元"
+   ],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-01"
+   ],
+   "moneyHints": [
+    "经费总额1714.5193万元"
+   ],
+   "keywords": [
+    "科技金融"
+   ],
+   "textChars": 388,
+   "depth": "full",
+   "isFunding": true,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "0145d21637ba1dfa",
+   "title": "关于上海市2026年度科技产业高质量发展计划“创新药械产品应用示范”项目立项的通知",
+   "docNo": "沪科〔2026〕400号",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-12-14",
+   "year": "2026",
+   "category": "其他科技政策",
+   "noticeType": "立项与评价通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/bsgsgg/kjjhxmjggb/20261214/29653a09761945d7b658a3422a5e3333.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/ff/ff7b3a5cb4ea4e93a18422126ba0a16b/83b7358ac28a68e57cf53865c8208db3.pdf",
+    "https://stcsm.sh.gov.cn/cmsres/80/8061d6fd00f246dfa317b7ebee7f62a1/0ffdba65b13dd82b16348623b1a41f10.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于上海市2026年度科技产业高质量发展计划“创新药械产品应用示范”项目立项的通知",
+   "conditions": [],
+   "benefits": [
+    "涉及金额：市科委资助3900万元；其中2026年拨款1950万元"
+   ],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-11"
+   ],
+   "moneyHints": [
+    "市科委资助3900万元",
+    "其中2026年拨款1950万元"
+   ],
+   "keywords": [],
+   "textChars": 484,
+   "depth": "full",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "c7ec0d8b2d909a79",
+   "title": "关于2026年上海市拟认定技术先进型服务企业名单的公示",
+   "docNo": "",
+   "issuer": "上海市技术先进型服务企业认定办公室",
+   "publishDate": "2026-12-14",
+   "year": "2026",
+   "category": "其他科技政策",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261214/dbdfa03531ea4bb3b2985c6c21237615.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/b3/b370cd171dae424093173e6ecde06df1/96a2ea5a71a4fabf4e0ff088dc7bf9f8.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于2026年上海市拟认定技术先进型服务企业名单的公示",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-14"
+   ],
+   "moneyHints": [],
+   "keywords": [],
+   "textChars": 590,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "0984fb0e4b4b2f7b",
+   "title": "2026年上海市专精特新中小企业名单（第三批）公示",
+   "docNo": "",
+   "issuer": "上海市经济和信息化委员会",
+   "publishDate": "2026-12-14",
+   "year": "2026",
+   "category": "专精特新中小企业",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://www.sheitc.sh.gov.cn/gg/20261214/c7e61bfcd77a43d5a4ce813ce0ccfd5f.html",
+   "pdfUrls": [],
+   "attachments": [
+    {
+     "name": "附件：2026年上海市专精特新中小企业（第三批）公示名单.doc",
+     "url": "https://www.sheitc.sh.gov.cn/cmsres/f3/f3e9a5143648409a8dd4adce3e3392b7/6ba8d9c8d1f4aba8cb3c5643963e634b.doc"
+    }
+   ],
+   "source": "sheitc",
+   "sourceName": "上海市经济和信息化委员会",
+   "sourceShort": "市经信委",
+   "channel": "gg",
+   "summary": "60805934 Fax:60801429",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-14",
+    "2026-12-18",
+    "2017-12-25"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "专精特新",
+    "专精特新中小企业"
+   ],
+   "textChars": 862,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "ed26f68f4e6cb8e6",
+   "title": "2026年度上海市科学技术奖复评结果公示",
+   "docNo": "",
+   "issuer": "上海市科学技术奖励管理办公室",
+   "publishDate": "2026-12-11",
+   "year": "2026",
+   "category": "科技奖励",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261211/69cc401ea0684cce926a09f09ba1a76e.html",
+   "pdfUrls": [],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "2026年度上海市科学技术奖复评结果公示",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-26",
+    "2026-12-10"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "科学技术奖",
+    "科技奖励"
+   ],
+   "textChars": 615,
+   "depth": "basic",
+   "isFunding": true,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "2cc835704cd29017",
+   "title": "2026年上海市制造业单项冠军企业名单公示",
+   "docNo": "",
+   "issuer": "上海市经济和信息化委员会",
+   "publishDate": "2026-12-11",
+   "year": "2026",
+   "category": "制造业单项冠军",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://www.sheitc.sh.gov.cn/gg/20261211/f1889f69ec7c4a5d894d83079ebabc6f.html",
+   "pdfUrls": [],
+   "attachments": [],
+   "source": "sheitc",
+   "sourceName": "上海市经济和信息化委员会",
+   "sourceShort": "市经信委",
+   "channel": "gg",
+   "summary": "60805934 Fax:60801429",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-11",
+    "2017-12-25"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "制造业单项冠军"
+   ],
+   "textChars": 3167,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "37aa91308a1e69b9",
+   "title": "关于开展2026年知识产权远程教育活动的通知",
+   "docNo": "",
+   "issuer": "上海市知识产权局",
+   "publishDate": "2026-12-10",
+   "year": "2026",
+   "category": "知识产权",
+   "noticeType": "申报通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://sipa.sh.gov.cn/tzgg/20261210/14b7757bb83242e49931a264f52022b5.html",
+   "pdfUrls": [
+    "https://sipa.sh.gov.cn/cmsres/c5/c57f2c193f1444af9349ebc6b228f2d5/c05ebc854e055e19c433c90aaa5d4562.pdf"
+   ],
+   "attachments": [
+    {
+     "name": "附件-2026年知识产权远程教育项目操作指南.docx",
+     "url": "https://sipa.sh.gov.cn/cmsres/1d/1d027d6ed9d546fab2d8d1dd32d773fc/d56cf996fdcc28a1ba501563a4c32264.docx"
+    }
+   ],
+   "source": "sipa",
+   "sourceName": "上海市知识产权局",
+   "sourceShort": "市知识产权局",
+   "channel": "通知公告",
+   "summary": "关于开展2026年知识产权远程教育活动的通知",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-15",
+    "2027-01-20",
+    "2026-12-09"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "知识产权"
+   ],
+   "textChars": 1008,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "937c3a5d0fad5497",
+   "title": "关于上海市重点实验室（信息领域）评估结果的公示",
+   "docNo": "",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-12-04",
+   "year": "2026",
+   "category": "研发机构与实验室",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261204/a73e1b15595347088b2ed66a3faad862.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/78/78ed4e91467f4bdaba1c76653fa59058/63192b95c5b952245599460e91b15314.pdf",
+    "https://stcsm.sh.gov.cn/cmsres/df/dfed0cbcbf804e44b3514c41cceef339/e6bbe66db075613eaeeadc4ee1425477.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于上海市重点实验室（信息领域）评估结果的公示",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-05",
+    "2026-12-11",
+    "2026-12-04"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "研发机构与实验室",
+    "重点实验室"
+   ],
+   "textChars": 504,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "e48ac26a7c75416a",
+   "title": "关于2026年度上海市科技创新创业载体绩效评价结果的公示",
+   "docNo": "",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-12-04",
+   "year": "2026",
+   "category": "创新载体与孵化器",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261204/24e61bb6c80144f2bdf7e281d7e4dd07.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/e7/e75f9fdc29144faebd91eea81a382599/8f747582282b858e2b410b5fdbabd260.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于2026年度上海市科技创新创业载体绩效评价结果的公示",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-05",
+    "2026-12-11",
+    "2026-12-04"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "创新载体与孵化器"
+   ],
+   "textChars": 506,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "c42869c4d1ebd6e6",
+   "title": "上海市经济和信息化委员会关于发布《2026年上海市网络安全产业创新攻关成果目录》的通知",
+   "docNo": "",
+   "issuer": "上海市经济和信息化委员会",
+   "publishDate": "2026-12-04",
+   "year": "2026",
+   "category": "其他科技政策",
+   "noticeType": "申报通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://www.sheitc.sh.gov.cn/cyfz/20261204/8105ba3670ef4fdfbe8cf8b147472bb9.html",
+   "pdfUrls": [
+    "https://www.sheitc.sh.gov.cn/cmsres/47/478fe5846abf4fc38676f41f63629132/d47dc5614a1f843197e1742475d12586.pdf"
+   ],
+   "attachments": [
+    {
+     "name": "附件：2026年上海市网络安全产业创新攻关成果目录.doc",
+     "url": "https://www.sheitc.sh.gov.cn/cmsres/9b/9b0610b50b8b4418bffca883309ca3b8/772553e957183a23c392d3fcae7dc1f7.doc"
+    }
+   ],
+   "source": "sheitc",
+   "sourceName": "上海市经济和信息化委员会",
+   "sourceShort": "市经信委",
+   "channel": "cyfz",
+   "summary": "60805934 Fax:60801429",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-28",
+    "2017-12-25"
+   ],
+   "moneyHints": [],
+   "keywords": [],
+   "textChars": 858,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "92886768a1d58451",
+   "title": "上海市知识产权局外聘法律顾问选聘公告",
+   "docNo": "",
+   "issuer": "上海市知识产权局",
+   "publishDate": "2026-12-04",
+   "year": "2026",
+   "category": "知识产权",
+   "noticeType": "名单公布",
+   "level": "市级",
+   "district": "",
+   "url": "https://sipa.sh.gov.cn/tzgg/20261204/f7538f501aba4e1aabe5016cb993648d.html",
+   "pdfUrls": [],
+   "attachments": [
+    {
+     "name": "附件-上海市知识产权局外聘法律顾问报名表.wps",
+     "url": "https://sipa.sh.gov.cn/cmsres/bc/bcc36e5293804a02a456aeca0c93a5a6/d0a48b327999cd2273f06bea8be7ffa3.wps"
+    }
+   ],
+   "source": "sipa",
+   "sourceName": "上海市知识产权局",
+   "sourceShort": "市知识产权局",
+   "channel": "通知公告",
+   "summary": "为充分发挥外聘法律顾问在法治政府建设中的重要作用，根据《上海市人民政府关于推行政府法律顾问制度的指导意见》等有关规定，上海市知识产权局决定向社会公开选拔聘任外聘法律顾问，现就有关事项公告如下：",
+   "conditions": [
+    "1.政治素质高，拥护党的理论和路线方针政策，拥护中华人民共和国宪法和法律，具有良好职业道德和社会责任感",
+    "2.严格遵纪守法，未受过刑事处罚，未受过党纪政务处分，未受过司法行政部门的行政处罚或者律师协会的行业处分",
+    "3.工作能力强，具有较高法律素养，在知识产权、行政法、民商法等专业领域具有较丰富的法律服务工作经验"
+   ],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-04",
+    "2026-12-18"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "知识产权"
+   ],
+   "textChars": 1441,
+   "depth": "full",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "b6862dda7510c4ea",
+   "title": "上海市人民政府办公厅关于印发《上海市强化跨部门协同管理 推进知识产权全链条高质量发展行动方案》的通知",
+   "docNo": "",
+   "issuer": "上海市人民政府办公厅",
+   "publishDate": "2026-12-03",
+   "year": "2026",
+   "category": "知识产权",
+   "noticeType": "政策红头文件",
+   "level": "市级",
+   "district": "",
+   "url": "https://www.shanghai.gov.cn/nw12344/20261203/9d817fcc439a4a14bfdcbcd5a0c687aa.html",
+   "pdfUrls": [
+    "https://www.shanghai.gov.cn/cmsres/bf/bf99b953f6144d828ce950e3af3d4546/c0b6fb9e37e3768223daa61819572be4.pdf"
+   ],
+   "attachments": [],
+   "source": "shgov",
+   "sourceName": "上海市人民政府",
+   "sourceShort": "市政府",
+   "channel": "市政府文件",
+   "summary": "上海市人民政府办公厅关于印发《上海市强化跨部门协同管理 推进知识产权全链条高质量发展行动方案》的通知",
+   "conditions": [],
+   "benefits": [
+    "涉及金额：知识产权质押融资贷款余额超过500亿元；知识产权技术合同年交易额超过2700亿元"
+   ],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-29",
+    "2028-12-31"
+   ],
+   "moneyHints": [
+    "知识产权质押融资贷款余额超过500亿元",
+    "知识产权技术合同年交易额超过2700亿元"
+   ],
+   "keywords": [
+    "知识产权"
+   ],
+   "textChars": 4753,
+   "depth": "full",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "87a8b63e6a04aa47",
+   "title": "关于对上海高仙自动化科技发展股份有限公司等企业拟认定高新技术企业的公示",
+   "docNo": "",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-12-02",
+   "year": "2026",
+   "category": "高新技术企业",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261202/a23b20ac41be43e4aa2ce1570d3e267d.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/db/dbf57f33bde944eea3ebaa4e48efa4aa/f6c310a95aaf52285d34441cdc861f5a.pdf",
+    "https://stcsm.sh.gov.cn/cmsres/94/94025d3bb84847a98771830d89aa8251/218a523539f4e6e7a0398d17f8f6df55.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于对上海高仙自动化科技发展股份有限公司等企业拟认定高新技术企业的公示",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-02"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "高新技术企业"
+   ],
+   "textChars": 544,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "d5f8b40407409c9c",
+   "title": "关于公布承接上海市科技计划项目（课题）经费审计服务会计师事务所备案名单的通知",
+   "docNo": "",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-12-02",
+   "year": "2026",
+   "category": "科技计划项目",
+   "noticeType": "名单公布",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261202/aad7f0dafa0f47ab8eb3b5e4036ff323.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/c1/c13dac359c214a01b3633ab92393f7a6/e13740d9af6feefcc11806eed7630859.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于公布承接上海市科技计划项目（课题）经费审计服务会计师事务所备案名单的通知",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-30"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "科技计划",
+    "科技计划项目"
+   ],
+   "textChars": 918,
+   "depth": "basic",
+   "isFunding": true,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "58fd880a98c42175",
+   "title": "关于上海市2026年度关键技术研发计划“新能源技术攻关”项目立项的通知",
+   "docNo": "沪科〔2026〕377号",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-12-02",
+   "year": "2026",
+   "category": "重大产业攻关",
+   "noticeType": "立项与评价通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/bsgsgg/kjjhxmjggb/20261202/1e3539a8884b4c06b4262758e7d38a4e.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/5f/5f6e2fdcf3ff49f592a5e951971cb357/511231b9ccaa4d8b67d116a0d3a755b9.pdf",
+    "https://stcsm.sh.gov.cn/cmsres/12/12f32a4b4c4c433ab7e3e12ea037d4aa/5dfa9e4801252d26be4a71fd077e98fb.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于上海市2026年度关键技术研发计划“新能源技术攻关”项目立项的通知",
+   "conditions": [],
+   "benefits": [
+    "涉及金额：市科委资助6500万元；其中2026年拨款2600万元"
+   ],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-01"
+   ],
+   "moneyHints": [
+    "市科委资助6500万元",
+    "其中2026年拨款2600万元"
+   ],
+   "keywords": [
+    "重大产业攻关"
+   ],
+   "textChars": 425,
+   "depth": "full",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "cb277a154e0b8090",
+   "title": "关于上海市2026年度关键技术研发计划“先进核能技术攻关”项目立项的通知",
+   "docNo": "沪科〔2026〕370号",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-12-02",
+   "year": "2026",
+   "category": "重大产业攻关",
+   "noticeType": "立项与评价通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/bsgsgg/kjjhxmjggb/20261202/20cf5953e04d4c52a31806ee09495f5d.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/cd/cda16981aeae4aa4b87f98a37f1c00ec/133ba64e8dbe0a090a4712a1f1242e66.pdf",
+    "https://stcsm.sh.gov.cn/cmsres/a3/a310e7ad5d6649f19f21956b25e71922/f68910202213a906f9659eff95052f94.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于上海市2026年度关键技术研发计划“先进核能技术攻关”项目立项的通知",
+   "conditions": [],
+   "benefits": [
+    "涉及金额：市科委资助5200万元；其中2026年拨款2080万元"
+   ],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-02"
+   ],
+   "moneyHints": [
+    "市科委资助5200万元",
+    "其中2026年拨款2080万元"
+   ],
+   "keywords": [
+    "重大产业攻关"
+   ],
+   "textChars": 422,
+   "depth": "full",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "0bffef385e819196",
+   "title": "关于印发《上海市加快细胞与基因治疗科技创新与产业发展行动方案》的通知",
+   "docNo": "沪科合〔2026〕21号",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-12-01",
+   "year": "2026",
+   "category": "其他科技政策",
+   "noticeType": "政策红头文件",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/ghjh/20261201/dd37de179fd74bcbaa5401b560eec25f.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/00/00bceae92f334eb0b3f301f3f23e564c/cf80f84b97a3f0942724d7c67ea5180a.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "规划计划",
+   "summary": "关于印发《上海市加快细胞与基因治疗科技创新与产业发展行动方案》的通知",
+   "conditions": [],
+   "benefits": [
+    "涉及金额：产业规模达300亿元"
+   ],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-16"
+   ],
+   "moneyHints": [
+    "产业规模达300亿元"
+   ],
+   "keywords": [],
+   "textChars": 4076,
+   "depth": "full",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "5c091830642b5adf",
+   "title": "【地方性法规】上海市促进科技成果转化条例",
+   "docNo": "",
+   "issuer": "上海市人民代表大会常务委员会",
+   "publishDate": "2026-12-01",
+   "year": "2026",
+   "category": "科技成果转化",
+   "noticeType": "其他",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/kjzc/zcwj/flfg/20261201/9bb77aa52d114b8297beff9091e74d25.html",
+   "pdfUrls": [],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "政策文件",
+   "summary": "【地方性法规】上海市促进科技成果转化条例",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-20",
+    "2026-12-01",
+    "2017-04-20"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "成果转化",
+    "科技成果转化"
+   ],
+   "textChars": 6832,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "9f247d3453360217",
+   "title": "关于进一步完善上海市科技计划项目（课题）经费审计相关工作的通知",
+   "docNo": "沪科〔2026〕368号",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-11-30",
+   "year": "2026",
+   "category": "科技计划项目",
+   "noticeType": "申报通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/zhtz/20261130/7eaba90796de4c4fb3e68dfa0ffd043d.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/c6/c672947f09ea49af98820fba12fa62ab/d25100acdc29904a237e1b0e86c761f1.pdf",
+    "https://stcsm.sh.gov.cn/cmsres/16/1623b4d5d077430a9eb3c7279fab925a/9fe554d209a05cc102537421ba7169c4.pdf"
+   ],
+   "attachments": [
+    {
+     "name": "1.承接上海市科技计划项目（课题）经费审计业务备案材料清单.doc",
+     "url": "https://stcsm.sh.gov.cn/cmsres/ea/eab8510dd453486387646a428f7d1de8/c7abefdf6ae18e75439a09f40ad87fca.doc"
+    }
+   ],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于进一步完善上海市科技计划项目（课题）经费审计相关工作的通知.pdf",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-26"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "科技计划",
+    "科技计划项目"
+   ],
+   "textChars": 1938,
+   "depth": "basic",
+   "isFunding": true,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "8ffe4862b1fe704c",
+   "title": "上海市经济和信息化委员会关于开展第16批《上海市创新产品推荐目录》编制申报工作的通知",
+   "docNo": "",
+   "issuer": "上海市经济和信息化委员会",
+   "publishDate": "2026-11-30",
+   "year": "2026",
+   "category": "其他科技政策",
+   "noticeType": "申报通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://www.sheitc.sh.gov.cn/cyfz/20261130/ea4353384fd34aaaac40d462cdbda248.html",
+   "pdfUrls": [
+    "https://www.sheitc.sh.gov.cn/cmsres/b9/b9d7d8ed16564b2e8b5a6d3cf3763b85/be81325d7fc77fc33eb84a44b264b673.pdf"
+   ],
+   "attachments": [],
+   "source": "sheitc",
+   "sourceName": "上海市经济和信息化委员会",
+   "sourceShort": "市经信委",
+   "channel": "cyfz",
+   "summary": "60805934 Fax:60801429",
+   "conditions": [
+    "申请列入《推荐目录》的产品，应当同时符合以下条件："
+   ],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2023-11-30",
+    "2026-11-30",
+    "2021-11-30",
+    "2026-12-01",
+    "2026-12-21",
+    "2017-12-25"
+   ],
+   "moneyHints": [],
+   "keywords": [],
+   "textChars": 5108,
+   "depth": "full",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "b2d05f4422f8bd4b",
+   "title": "2026年度上海市知识产权国际竞争力提升项目入围名单公示",
+   "docNo": "",
+   "issuer": "",
+   "publishDate": "2026-11-30",
+   "year": "2026",
+   "category": "知识产权",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://sipa.sh.gov.cn/tzgg/20261130/8e576873eadd460aa9f313300c7a8d17.html",
+   "pdfUrls": [],
+   "attachments": [
+    {
+     "name": "附件：2026年度上海市知识产权国际竞争力提升项目拟入围名单.docx",
+     "url": "https://sipa.sh.gov.cn/cmsres/18/18bae008fb28449fbb12eb57659e059a/f5f8d67d3894dcfab144eba9207dde73.docx"
+    }
+   ],
+   "source": "sipa",
+   "sourceName": "上海市知识产权局",
+   "sourceShort": "市知识产权局",
+   "channel": "通知公告",
+   "summary": "2026年度上海市知识产权国际竞争力提升项目入围名单公示",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-30"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "知识产权"
+   ],
+   "textChars": 392,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "860cc180e9d1e066",
+   "title": "2026年度上海市专利运营支撑服务平台项目拟承担单位公示",
+   "docNo": "",
+   "issuer": "上海市知识产权局",
+   "publishDate": "2026-11-30",
+   "year": "2026",
+   "category": "知识产权",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://sipa.sh.gov.cn/tzgg/20261130/1e37f641f8da4503a69d5329b1767390.html",
+   "pdfUrls": [],
+   "attachments": [],
+   "source": "sipa",
+   "sourceName": "上海市知识产权局",
+   "sourceShort": "市知识产权局",
+   "channel": "通知公告",
+   "summary": "2026年度上海市专利运营支撑服务平台项目拟承担单位公示",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-30"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "知识产权"
+   ],
+   "textChars": 352,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "5c94ef308516a713",
+   "title": "关于上海市2026年第九批入库科技型中小企业的公告",
+   "docNo": "",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-11-27",
+   "year": "2026",
+   "category": "科技型中小企业",
+   "noticeType": "名单公布",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261127/9ee17f28aa5c474691d6cc791d4591c4.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/2a/2ac21b64e9534bc895669d2c99d9f05f/94e13cbe89512d1a8e6946089f85ded0.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于上海市2026年第九批入库科技型中小企业的公告",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-19"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "科技型中小企业"
+   ],
+   "textChars": 355,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "c16dc3d32e10f99f",
+   "title": "关于2026年度关键技术研发计划“空天海洋”项目立项的通知",
+   "docNo": "沪科〔2026〕360号",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-11-27",
+   "year": "2026",
+   "category": "其他科技政策",
+   "noticeType": "立项与评价通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/bsgsgg/kjjhxmjggb/20261127/94ae752d72bf46598f93a8cadcd03236.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/63/639c626e981a4d93986b0e4386f2fc6a/35b120b6209c7d2809a38b453b95c8cb.pdf",
+    "https://stcsm.sh.gov.cn/cmsres/82/8209df2d37f943de9fdd71221bf25f65/8d1e9d7cc42b5a9b5dca849669a7aefe.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于2026年度关键技术研发计划“空天海洋”项目立项的通知",
+   "conditions": [],
+   "benefits": [
+    "涉及金额：市科委资助5300万元；其中2026年拨款2120万元"
+   ],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-25"
+   ],
+   "moneyHints": [
+    "市科委资助5300万元",
+    "其中2026年拨款2120万元"
+   ],
+   "keywords": [],
+   "textChars": 397,
+   "depth": "full",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "10ca0f8b802e3e68",
+   "title": "上海市服务业发展引导资金2026年第二批拟支持项目公示",
+   "docNo": "",
+   "issuer": "",
+   "publishDate": "2026-11-26",
+   "year": "2026",
+   "category": "服务业引导资金",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://fgw.sh.gov.cn/fgw_gsgg/20261126/841cca82a192404b9f257865bc193cd9.html",
+   "pdfUrls": [],
+   "attachments": [
+    {
+     "name": "上海市服务业发展引导资金2026年度第二批拟支持项目情况表.xlsx",
+     "url": "https://fgw.sh.gov.cn/cmsres/ff/ff571f3932274acd993394a18d9a9a3e/6a0026234edc7250f70ab74a20fc6051.xlsx"
+    }
+   ],
+   "source": "shgov",
+   "sourceName": "上海市人民政府",
+   "sourceShort": "市政府",
+   "channel": "发改委最新政策",
+   "summary": "上海市服务业发展引导资金2026年第二批拟支持项目公示",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-26",
+    "2026-11-25"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "服务业引导资金"
+   ],
+   "textChars": 474,
+   "depth": "basic",
+   "isFunding": true,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "48d7fc4e4ae6718e",
+   "title": "关于设立上海碳纤维复合材料研发及应用中试基地等第二批24家新材料中试基地的通知",
+   "docNo": "",
+   "issuer": "上海市经济和信息化委员会",
+   "publishDate": "2026-11-25",
+   "year": "2026",
+   "category": "创新载体与孵化器",
+   "noticeType": "申报通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://www.sheitc.sh.gov.cn/cyfz/20261125/7a6210f78d9641d8a5444375818b3790.html",
+   "pdfUrls": [
+    "https://www.sheitc.sh.gov.cn/cmsres/c9/c9afae1bc485463b81db7029ebb6fbc5/8fb74fc8ba69e4abf54685e0a1a2b2ab.pdf"
+   ],
+   "attachments": [
+    {
+     "name": "附件：上海市新材料中试基地名单（第二批）.doc",
+     "url": "https://www.sheitc.sh.gov.cn/cmsres/83/83a2a3b87e5c45d7b83fc823ed38d9d1/c2ffe73f2429dfb83ad0f2af17e504ec.doc"
+    }
+   ],
+   "source": "sheitc",
+   "sourceName": "上海市经济和信息化委员会",
+   "sourceShort": "市经信委",
+   "channel": "cyfz",
+   "summary": "60805934 Fax:60801429",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-23",
+    "2017-12-25"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "创新载体与孵化器"
+   ],
+   "textChars": 1000,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "9d7bd1f61a696471",
+   "title": "关于印发《关于进一步加强上海市高质量概念验证平台建设的行动方案》的通知",
+   "docNo": "沪科合〔2026〕22号",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-11-24",
+   "year": "2026",
+   "category": "创新载体与孵化器",
+   "noticeType": "政策红头文件",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/ghjh/20261124/844c21d41be443d4b29921293bbdb65f.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/0c/0cedc4ee701a4578860b72ee063007e1/49851c0457af5060cd2666b16d0f740c.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "规划计划",
+   "summary": "关于印发《关于进一步加强上海市高质量概念验证平台建设的行动方案》的通知",
+   "conditions": [],
+   "benefits": [
+    "涉及金额：给予最长3年、最高可达2000万元"
+   ],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-17"
+   ],
+   "moneyHints": [
+    "给予最长3年、最高可达2000万元"
+   ],
+   "keywords": [
+    "创新载体与孵化器"
+   ],
+   "textChars": 3250,
+   "depth": "full",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "0278520d1e3f6b4c",
+   "title": "关于印发《上海市概念验证平台建设与服务指引》的通知",
+   "docNo": "沪科规〔2026〕14号",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-11-24",
+   "year": "2026",
+   "category": "创新载体与孵化器",
+   "noticeType": "政策红头文件",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/kjzc/zcwj/kwzcxwj/20261124/9f8f71f30cab41c08ede3ce52632d568.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/3b/3bf9cea2843c4183a112cdd1aa773cff/1d8837b8142e0d222b8aeb07908afefc.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "政策文件",
+   "summary": "关于印发《上海市概念验证平台建设与服务指引》的通知",
+   "conditions": [
+    "第九条 根据国家和本市重点发展战略和未来产业需求，采取“自上而下”与“自下而上”相结合方式，按照转化导向、注重能力、梯度布局、形成体系的原则，有计划、有重点地遴选建设",
+    "面向未来产业，结合张江高新区、未来产业集聚区等建设，超前布局，发挥未来产业基金作用，吸引社会资本参与",
+    "具备项目成果挖掘能力，对接高校院所或拥有产业链上下游需求资源，稳定获取早期科技成果",
+    "（三）专业人员",
+    "平台运营负责人须具备从事技术转移或产业孵化等领域工作经验",
+    "拥有专业化的验证服务与管理运营团队，技术经理人或项目经理人数量不少于5人"
+   ],
+   "benefits": [
+    "（四）评价不合格的，不予资金支持，给予不超过6个月的限期整改"
+   ],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-17",
+    "2026-12-23",
+    "2031-12-22"
+   ],
+   "moneyHints": [
+    "市区两级财政支持额原则上最高可达2000万元",
+    "市区两级财政支持额最高可达300万元"
+   ],
+   "keywords": [
+    "创新载体与孵化器"
+   ],
+   "textChars": 4472,
+   "depth": "full",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "4f707d836abc54a6",
+   "title": "关于公示朗根拜梅德科技（上海）有限公司等企业拟认定高新技术企业的通知",
+   "docNo": "",
+   "issuer": "上海市高新技术企业认定办公室",
+   "publishDate": "2026-11-19",
+   "year": "2026",
+   "category": "高新技术企业",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261119/3ef78b09082149d2a47cfcf23096b76d.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/5e/5e32d911f516417e9420557a20d2d002/f6c310a95aaf52285d34441cdc861f5a.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于公示朗根拜梅德科技（上海）有限公司等企业拟认定高新技术企业的通知",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-19"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "高新技术企业"
+   ],
+   "textChars": 553,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "72aabe422139de22",
+   "title": "关于公示上海市2026年第五批拟更名高新技术企业名单的通知",
+   "docNo": "",
+   "issuer": "上海市高新技术企业认定办公室",
+   "publishDate": "2026-11-19",
+   "year": "2026",
+   "category": "高新技术企业",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261119/c9c73f8f02dd4292b3ca82e4876b6845.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/0b/0b83b8438a3644c193f285a375f68104/6d5783c962696316c6b87f3d952e8ef5.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于公示上海市2026年第五批拟更名高新技术企业名单的通知",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-19"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "高新技术企业"
+   ],
+   "textChars": 516,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "db26c3a473a881a7",
+   "title": "关于全国知识产权系统先进集体和先进个人上海市拟推荐对象的公示",
+   "docNo": "",
+   "issuer": "上海市徐汇区知识产权局",
+   "publishDate": "2026-11-19",
+   "year": "2026",
+   "category": "知识产权",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://sipa.sh.gov.cn/tzgg/20261119/258300ace2074b24abfc9b0d70c5b5a6.html",
+   "pdfUrls": [],
+   "attachments": [],
+   "source": "sipa",
+   "sourceName": "上海市知识产权局",
+   "sourceShort": "市知识产权局",
+   "channel": "通知公告",
+   "summary": "关于全国知识产权系统先进集体和先进个人上海市拟推荐对象的公示",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-19",
+    "2026-11-25"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "知识产权"
+   ],
+   "textChars": 826,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "c5324afe5c93f365",
+   "title": "关于2026年度第二批科技金融保费拟补贴结果的公示",
+   "docNo": "",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-11-19",
+   "year": "2026",
+   "category": "科技金融",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261119/13898bfc269346e0870d905f3438f246.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/d5/d5cd03397bd34426bb2817814758030f/dbf91a8d79c16cba24700167a5dc1e6e.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于2026年度第二批科技金融保费拟补贴结果的公示",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-19",
+    "2026-11-25"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "科技金融"
+   ],
+   "textChars": 556,
+   "depth": "basic",
+   "isFunding": true,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "88719f75b1782111",
+   "title": "上海市经济信息化委关于公布2026年度市级和储备级中试平台名单的通知",
+   "docNo": "",
+   "issuer": "上海市经济和信息化委员会",
+   "publishDate": "2026-11-19",
+   "year": "2026",
+   "category": "其他科技政策",
+   "noticeType": "名单公布",
+   "level": "市级",
+   "district": "",
+   "url": "https://www.sheitc.sh.gov.cn/cyfz/20261119/cfa4c63bac28421a815e95969992b008.html",
+   "pdfUrls": [
+    "https://www.sheitc.sh.gov.cn/cmsres/13/132fc33639ef45f98ceb99b0d71e8a62/fa8e28fb21635b4d74e7bb8299b87564.pdf"
+   ],
+   "attachments": [
+    {
+     "name": "附件：2026年市级中试平台名单.doc",
+     "url": "https://www.sheitc.sh.gov.cn/cmsres/27/27efd15e83a6498e9a249716e2d35fd1/dd9d166e1e2c6cf4d182152f73cf0e17.doc"
+    },
+    {
+     "name": "附件：2026年储备级中试平台名单.doc",
+     "url": "https://www.sheitc.sh.gov.cn/cmsres/64/64f63a9887a44ce998d9072895bc9fa9/1d9dbdd3757cdbf9cc1064b7554add8e.doc"
+    }
+   ],
+   "source": "sheitc",
+   "sourceName": "上海市经济和信息化委员会",
+   "sourceShort": "市经信委",
+   "channel": "cyfz",
+   "summary": "60805934 Fax:60801429",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-16",
+    "2017-12-25"
+   ],
+   "moneyHints": [],
+   "keywords": [],
+   "textChars": 1228,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "9fc48ceaba45cedc",
+   "title": "关于上海市首次升规达标科技服务业企业名单的公示",
+   "docNo": "",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-11-18",
+   "year": "2026",
+   "category": "其他科技政策",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261118/121c3b1f19784b63896614412f2eac37.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/db/dbca2c7e84b14fd09893e6b1dd2cc5d2/fb4039afb873d6f5a99f394c6c1d7467.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于上海市首次升规达标科技服务业企业名单的公示",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-18",
+    "2026-11-24"
+   ],
+   "moneyHints": [],
+   "keywords": [],
+   "textChars": 513,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "c21df93f6a310081",
+   "title": "上海市经济信息化委关于组织开展2026年创新型中小企业、专精特新中小企业培育工作（第四批）的通知",
+   "docNo": "",
+   "issuer": "上海市经济和信息化委员会",
+   "publishDate": "2026-11-18",
+   "year": "2026",
+   "category": "专精特新中小企业",
+   "noticeType": "申报通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://www.sheitc.sh.gov.cn/cyfz/20261118/a9fc4838290345fbaa2b48cfe1f34b7b.html",
+   "pdfUrls": [
+    "https://www.sheitc.sh.gov.cn/cmsres/e1/e11c96908e914351863cae0eb8948c81/4807181ec5511502d9efbddde4eab12b.pdf"
+   ],
+   "attachments": [
+    {
+     "name": "附件：沪经信企〔2026〕727号附件.doc",
+     "url": "https://www.sheitc.sh.gov.cn/cmsres/72/726f74c352734dfe96a32b7c6db876aa/8401b6a3d9b4a460f12a06a178eb249b.doc"
+    }
+   ],
+   "source": "sheitc",
+   "sourceName": "上海市经济和信息化委员会",
+   "sourceShort": "市经信委",
+   "channel": "cyfz",
+   "summary": "60805934 Fax:60801429",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-17",
+    "2017-12-25"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "专精特新",
+    "专精特新中小企业",
+    "创新型中小企业"
+   ],
+   "textChars": 2650,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "c6dfa77154c7713e",
+   "title": "关于上海市2026年第八批入库科技型中小企业的公告",
+   "docNo": "",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-11-17",
+   "year": "2026",
+   "category": "科技型中小企业",
+   "noticeType": "名单公布",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261117/c9cf131458ca4871817aabf138bd5dc7.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/7b/7b78ccaece2d4e67a95cdf38c07fd54b/524d3211d1c0808a671ab6efdcce0ac8.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于上海市2026年第八批入库科技型中小企业的公告",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-11"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "科技型中小企业"
+   ],
+   "textChars": 330,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "2de13ee7377cc3aa",
+   "title": "2026年度上海市中小企业发展专项资金（专精特新中小企业贷款贴息）拟支持项目公示",
+   "docNo": "",
+   "issuer": "上海市经济和信息化委员会",
+   "publishDate": "2026-11-16",
+   "year": "2026",
+   "category": "专精特新中小企业",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://www.sheitc.sh.gov.cn/gg/20261116/38de071c15a245c382872ed1c0a24f3e.html",
+   "pdfUrls": [],
+   "attachments": [
+    {
+     "name": "附件：专精特新中小企业信用贷款贴息拟支持项目汇总表.wps",
+     "url": "https://www.sheitc.sh.gov.cn/cmsres/de/ded6101f55b843dc8848cfefd0dd1f11/c19e6503002b55be2a3a51506a1cc7e5.wps"
+    }
+   ],
+   "source": "sheitc",
+   "sourceName": "上海市经济和信息化委员会",
+   "sourceShort": "市经信委",
+   "channel": "cyfz",
+   "summary": "60805934 Fax:60801429",
+   "conditions": [],
+   "benefits": [
+    "涉及金额：本次拟支持金额合计为13374.21万元"
+   ],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-16",
+    "2026-11-20",
+    "2017-12-25"
+   ],
+   "moneyHints": [
+    "本次拟支持金额合计为13374.21万元"
+   ],
+   "keywords": [
+    "专精特新",
+    "专精特新中小企业",
+    "专项资金",
+    "贴息"
+   ],
+   "textChars": 858,
+   "depth": "full",
+   "isFunding": true,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "3009ee8dc840b879",
+   "title": "2026年度上海市专利代理机构高质量发展项目专项资金拨付名单公示",
+   "docNo": "",
+   "issuer": "上海市知识产权局",
+   "publishDate": "2026-11-16",
+   "year": "2026",
+   "category": "知识产权",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://sipa.sh.gov.cn/tzgg/20261116/109785712a35496da9438922c50e3576.html",
+   "pdfUrls": [],
+   "attachments": [],
+   "source": "sipa",
+   "sourceName": "上海市知识产权局",
+   "sourceShort": "市知识产权局",
+   "channel": "通知公告",
+   "summary": "2026年度上海市专利代理机构高质量发展项目专项资金拨付名单公示",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-16"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "专项资金",
+    "知识产权"
+   ],
+   "textChars": 471,
+   "depth": "basic",
+   "isFunding": true,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "f21d82b1e2e190de",
+   "title": "2026年上海市知识产权集中托管项目公示",
+   "docNo": "",
+   "issuer": "上海市知识产权局",
+   "publishDate": "2026-11-16",
+   "year": "2026",
+   "category": "知识产权",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://sipa.sh.gov.cn/tzgg/20261116/711bba5f84334c7581048f5ee5a59053.html",
+   "pdfUrls": [],
+   "attachments": [
+    {
+     "name": "附件-2026年上海市知识产权集中托管项目拟认定名单.docx",
+     "url": "https://sipa.sh.gov.cn/cmsres/71/71ffe5f966b543b8a437b6c8e832a1e6/b23289bb71fa33f2126968063232a4ef.docx"
+    }
+   ],
+   "source": "sipa",
+   "sourceName": "上海市知识产权局",
+   "sourceShort": "市知识产权局",
+   "channel": "通知公告",
+   "summary": "2026年上海市知识产权集中托管项目公示",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-16"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "知识产权"
+   ],
+   "textChars": 341,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "049145b94416c633",
+   "title": "关于上海市2026年第十批拟入库科技型中小企业名单的公示",
+   "docNo": "",
+   "issuer": "上海市科技创业中心",
+   "publishDate": "2026-11-13",
+   "year": "2026",
+   "category": "科技型中小企业",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261113/c3d3645cdef441deb34f4692579e7415.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/d7/d70d934fca704eb19395a4ebecf333bc/c7e494891e3b50cfb94dafba9724af43.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于上海市2026年第十批拟入库科技型中小企业名单的公示",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-13"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "科技型中小企业"
+   ],
+   "textChars": 523,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "a3905fa691617b35",
+   "title": "关于上海市2026年度关键技术研发计划“超导”项目立项的通知",
+   "docNo": "沪科〔2026〕324号",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-11-12",
+   "year": "2026",
+   "category": "其他科技政策",
+   "noticeType": "立项与评价通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/bsgsgg/kjjhxmjggb/20261112/c1436dbbce1e44bca38402d8a88de4d7.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/08/08a7845e20ed4040be04b50266249ddf/cff3616623816a430202aee4af36f47d.pdf",
+    "https://stcsm.sh.gov.cn/cmsres/93/9372d685b8d6464dac577319de622b0d/60e62cc3e2a986b7b7434a05e8a9d66a.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于上海市2026年度关键技术研发计划“超导”项目立项的通知",
+   "conditions": [],
+   "benefits": [
+    "涉及金额：市科委资助4591万元；其中2026年拨款2654.6万元"
+   ],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-09"
+   ],
+   "moneyHints": [
+    "市科委资助4591万元",
+    "其中2026年拨款2654.6万元"
+   ],
+   "keywords": [],
+   "textChars": 400,
+   "depth": "full",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "71bbe11801567d06",
+   "title": "上海市工业通信业用能设备更新专项扶持计划公示（2025年度第三批）",
+   "docNo": "",
+   "issuer": "上海市经济和信息化委员会",
+   "publishDate": "2026-11-12",
+   "year": "2026",
+   "category": "技术改造",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://www.sheitc.sh.gov.cn/gg/20261114/2e33754519024d98b7b6f5330f49baa3.html",
+   "pdfUrls": [],
+   "attachments": [
+    {
+     "name": "附件：上海市工业通信业用能设备更新专项扶持计划（2025年度第三批）.docx",
+     "url": "https://www.sheitc.sh.gov.cn/cmsres/5e/5ed52b878c1d40ebbd1e20be63a109f7/d00ee9c06d6224543105b86c31b5112e.docx"
+    }
+   ],
+   "source": "sheitc",
+   "sourceName": "上海市经济和信息化委员会",
+   "sourceShort": "市经信委",
+   "channel": "cyfz",
+   "summary": "60805934 Fax:60801429",
+   "conditions": [],
+   "benefits": [
+    "涉及金额：本次拟支持金额合计2484.94万元"
+   ],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-12",
+    "2026-11-18",
+    "2026-11-11",
+    "2017-12-25"
+   ],
+   "moneyHints": [
+    "本次拟支持金额合计2484.94万元"
+   ],
+   "keywords": [
+    "技术改造"
+   ],
+   "textChars": 949,
+   "depth": "full",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "c727dca29645b6c0",
+   "title": "关于公示上海市2026年第四批拟更名高新技术企业名单的通知",
+   "docNo": "沪高企认办〔2026〕10号",
+   "issuer": "上海市高新技术企业认定办公室",
+   "publishDate": "2026-11-10",
+   "year": "2026",
+   "category": "高新技术企业",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261110/ca95ef085b6047e8af5b6fecdc5b9063.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/09/09a41672d123485ab29869a6ffe56bb2/189cce12dc00839c2407fae68d099578.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于公示上海市2026年第四批拟更名高新技术企业名单的通知",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-09"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "高新技术企业"
+   ],
+   "textChars": 533,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "7dc1dd6ddceb344e",
+   "title": "关于2026年度上海市科技服务业重大投资项目拟支持项目的公示",
+   "docNo": "",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-11-06",
+   "year": "2026",
+   "category": "其他科技政策",
+   "noticeType": "公示通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261106/6e08f64037f642d4898ba0b6ea46ae6b.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/0b/0b4b6105232a4a958aace21d38ee80fe/bef3ac2eae7f351204406354b8904bb1.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "关于2026年度上海市科技服务业重大投资项目拟支持项目的公示",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-11-06",
+    "2026-11-12"
+   ],
+   "moneyHints": [],
+   "keywords": [],
+   "textChars": 489,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
   {
    "id": "a67abe1ff5f2e0f1",
    "title": "关于上海市2026年第六批入库科技型中小企业的公告",
@@ -131,44 +1993,7 @@
    "depth": "basic",
    "isFunding": false,
    "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "7d5e2178c5b14f68",
-   "title": "2026年上海市文创资金互联网优质内容创作类拟支持项目公示",
-   "docNo": "",
-   "issuer": "上海市文化创意产业推进领导小组办公室",
-   "publishDate": "2026-11-03",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "公示通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/e6d1d4a2-6ff4-408d-a521-44bc0b994896.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "为全面贯彻落实《上海市关于支持互联网优质内容创作的若干举措》，进一步繁荣发展互联网优质内容创作，根据《上海市促进文化创意产业发展专项资金管理办法》《2026年度上海市促进文化创意产业发展专项资金项目（互联网优质内容创作类…",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2026-11-03"
-   ],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 381,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
+   "linkNote": "unverified",
    "pdfOk": true
   },
   {
@@ -250,36 +2075,39 @@
    "pdfOk": true
   },
   {
-   "id": "f94f6a99477dc505",
-   "title": "2026年上海市文创资金文化创意产业园区和文创产业集聚带拟支持项目公示",
+   "id": "aea75997c5d17cd9",
+   "title": "2026年度上海市经济系列知识产权专业高级职称评审委员会评审通过人员名单公示",
    "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-10-29",
+   "issuer": "上海市经济系列知识产权专业高级职称评审委员会",
+   "publishDate": "2026-11-02",
    "year": "2026",
-   "category": "文化创意资金",
+   "category": "知识产权",
    "noticeType": "公示通知",
    "level": "市级",
    "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/3a467a5e-de80-4d88-b792-718f39c4bb45.html",
+   "url": "https://sipa.sh.gov.cn/tzgg/20261105/ae12355fda1645ff9bf567d07cc3f704.html",
    "pdfUrls": [],
    "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "2026年上海市文创资金文化创意产业园区和文创产业集聚带拟支持项目公示",
+   "source": "sipa",
+   "sourceName": "上海市知识产权局",
+   "sourceShort": "市知识产权局",
+   "channel": "通知公告",
+   "summary": "2026年度上海市经济系列知识产权专业高级职称评审委员会评审通过人员名单公示",
    "conditions": [],
    "benefits": [],
    "materials": [],
    "timeline": [],
-   "timeHints": [],
+   "timeHints": [
+    "2026-11-02",
+    "2026-11-06"
+   ],
    "moneyHints": [],
    "keywords": [
-    "文化创意资金"
+    "知识产权"
    ],
-   "textChars": 0,
+   "textChars": 1043,
    "depth": "basic",
-   "isFunding": true,
+   "isFunding": false,
    "linkOk": true,
    "linkNote": "",
    "pdfOk": true
@@ -330,44 +2158,6 @@
    "pdfOk": true
   },
   {
-   "id": "369fc9b4b8aec567",
-   "title": "2026年上海市促进文化创意产业发展专项资金成果资助类（文创领域城市礼物产品）拟支持项目公示",
-   "docNo": "",
-   "issuer": "上海市文化创意产业推进领导小组办公室",
-   "publishDate": "2026-10-28",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "公示通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/0c8f4b4b-51af-4391-aa35-cea0fbe53bae.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "为推进本市文化创意产业发展，根据《上海市促进文化创意产业发展专项资金管理办法》，我办会同相关部门开展了2026年上海市促进文化创意产业发展专项资金成果资助类（文创领域城市礼物产品）项目评审工作。现将2026年拟支持项目予…",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2026-10-28"
-   ],
-   "moneyHints": [],
-   "keywords": [
-    "专项资金",
-    "文化创意资金"
-   ],
-   "textChars": 243,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
    "id": "6ebdb320405e6d77",
    "title": "关于开展上海市重点实验室（信息领域）评估工作的通知",
    "docNo": "沪科〔2026〕300号",
@@ -404,43 +2194,6 @@
    "textChars": 491,
    "depth": "basic",
    "isFunding": false,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "65c118d6cac6e6cb",
-   "title": "关于2026年上海市文创资金成果资助类第二批文体娱乐业项目的公示",
-   "docNo": "",
-   "issuer": "上海市文化创意产业推进领导小组办公室",
-   "publishDate": "2026-10-27",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "公示通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/28083e20-a9e4-4ec6-8be8-224b41ef89e2.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "为推进本市文化创意产业发展，根据《上海市促进文化创意产业发展专项资金管理办法》，我办会同相关部门开展了2026年文创资金成果资助类第二批文体娱乐业项目评审工作。现将拟支持项目予以公示，公示时间为2026年10月27日至1…",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2026-10-27"
-   ],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 221,
-   "depth": "basic",
-   "isFunding": true,
    "linkOk": true,
    "linkNote": "",
    "pdfOk": true
@@ -526,8 +2279,8 @@
    "textChars": 407,
    "depth": "basic",
    "isFunding": false,
-   "linkOk": false,
-   "linkNote": "",
+   "linkOk": true,
+   "linkNote": "unverified",
    "pdfOk": true
   },
   {
@@ -750,41 +2503,6 @@
    "pdfOk": true
   },
   {
-   "id": "e25a4e95243e98ab",
-   "title": "关于认定2026-2030年度上海市文化创意产业园区的公示",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-10-20",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "公示通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/5340f557-9346-4910-8340-187c603084cc.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "经市文化创意产业推进领导小组办公室认定，下列园区为2026一2030年度上海市文化创意产业园区：",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 1577,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
    "id": "13a86d49c1cada51",
    "title": "关于上海市2026年第八批拟入库科技型中小企业名单的公示",
    "docNo": "",
@@ -871,62 +2589,6 @@
    "pdfOk": true
   },
   {
-   "id": "d22208eba85478c1",
-   "title": "2026年上海市文创资金第二批成果资助类 （文化创意产业园区）项目申报细则",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-10-16",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "申报通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/4188b0c1-b80e-4d46-9c7f-334f0016a1ee.html",
-   "pdfUrls": [],
-   "attachments": [
-    {
-     "name": "2026年上海市文创资金第二批成果资助类（文化创意产业园区）项目申请表",
-     "url": "http://zwzx.odb.sh.cn/eastdayedu/qq/2026年上海市文创资金第二批成果资助类（文化创意产业园区）项目申请表.docx"
-    }
-   ],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "项目申报主体为本市注册登记，具有独立法人资格和独立承担民事责任能力、财务管理规范、信用记录良好的文化创意产业园区运营管理机构。",
-   "conditions": [
-    "项目申报主体为本市注册登记，具有独立法人资格和独立承担民事责任能力、财务管理规范、信用记录良好的文化创意产业园区运营管理机构"
-   ],
-   "benefits": [],
-   "materials": [
-    "填写《2026年上海市文创资金第二批成果资助类（文化创意产业园区）项目申请表》",
-    "2.附件材料",
-    "《申请表》PDF格式盖章扫描件及Word格式电子版",
-    "(2)法定代表人身份证明、企业营业执照、统一社会信用代码证等官方注册文件复印件",
-    "(3)申报主体2025全年和2026年1-9月税控财务报表PDF格式盖章扫描件",
-    "(4)2025年和2026年1-9月为入驻的文创企业或OPC提供服务的内容证明材料和相关财务凭证复印件（加盖公章）",
-    "(5)其他能够反映情况的辅助材料",
-    "3.格式要求",
-    "《2026年上海市文创资金第二批成果资助类（文化创意产业园区）项目申请表》封面盖公章、申报单位意见栏盖公章并由法定代表人签名，连同全部附件，采用A4纸双面打印，于左侧装订成册，并加盖骑缝章（书面材料不退还）"
-   ],
-   "timeline": [],
-   "timeHints": [
-    "2026-10-19",
-    "2026-10-20",
-    "2026-10-21"
-   ],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 1030,
-   "depth": "full",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
    "id": "5cffcfa689c68e9d",
    "title": "关于上海市2026年度中央引导地方科技发展资金拟立项项目的公示",
    "docNo": "",
@@ -962,9 +2624,9 @@
    "textChars": 521,
    "depth": "basic",
    "isFunding": true,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
-   "pdfOk": false
+   "pdfOk": true
   },
   {
    "id": "5554f0c8e72f2a32",
@@ -1042,7 +2704,7 @@
    "textChars": 992,
    "depth": "basic",
    "isFunding": false,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
    "pdfOk": true
   },
@@ -1121,54 +2783,6 @@
    "textChars": 4819,
    "depth": "basic",
    "isFunding": false,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "9e0dcca35117851a",
-   "title": "2026年上海市文创资金第二批成果资助类 （文创领域城市礼物产品）项目申报细则",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-10-10",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "申报通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/cf1eff59-4ad5-4dbe-b723-afc8faba97c3.html",
-   "pdfUrls": [],
-   "attachments": [
-    {
-     "name": "专项资金申请表-文创领域城市礼物产品",
-     "url": "http://zwzx.odb.sh.cn/eastdayedu/qq/专项资金申请表-文创领域城市礼物产品.docx"
-    }
-   ],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "申报单位为在本市注册登记，从事文创产业设计研发、生产、服务的企事业单位或社会组织，具备独立法人资格和独立承担民事责任的能力。",
-   "conditions": [
-    "申报单位为在本市注册登记，从事文创产业设计研发、生产、服务的企事业单位或社会组织，具备独立法人资格和独立承担民事责任的能力"
-   ],
-   "benefits": [],
-   "materials": [],
-   "timeline": [
-    "2026年10月19日9:30-11:30、13:30-16:30",
-    "上海市静安区常德路800号秀场二楼",
-    "申报材料现场递交，过期不予受理，不接受快递、邮寄等方式"
-   ],
-   "timeHints": [
-    "2026-10-19"
-   ],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 1251,
-   "depth": "full",
-   "isFunding": true,
    "linkOk": true,
    "linkNote": "",
    "pdfOk": true
@@ -1373,7 +2987,7 @@
    "textChars": 363,
    "depth": "basic",
    "isFunding": false,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
    "pdfOk": true
   },
@@ -1593,7 +3207,7 @@
    "textChars": 305,
    "depth": "basic",
    "isFunding": false,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
    "pdfOk": true
   },
@@ -1684,42 +3298,7 @@
    "textChars": 531,
    "depth": "basic",
    "isFunding": false,
-   "linkOk": false,
-   "linkNote": "",
-   "pdfOk": false
-  },
-  {
-   "id": "cfd9fb4371a2276b",
-   "title": "404 Not Found",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-09-20",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "申报通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/5d3d36c5-e344-4997-b3dd-2f7c58eba947.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "404 Not Found",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 12,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
    "pdfOk": true
   },
@@ -1758,41 +3337,6 @@
    "textChars": 329,
    "depth": "basic",
    "isFunding": false,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "93a8a7ffeef4e275",
-   "title": "上海市虹口区文化创意产业发展促进会2026年会员大会举行，新一届理事会选举产生",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-09-16",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/gqwcgz/content/755358e4-0905-4330-9040-999df0b6283a.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "公告通知",
-   "summary": "8月13日下午，上海市虹口区文化创意产业发展促进会（以下简称“虹口区文促会”）2026年会员大会在北外滩举行。",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 2002,
-   "depth": "basic",
-   "isFunding": true,
    "linkOk": true,
    "linkNote": "",
    "pdfOk": true
@@ -2001,94 +3545,6 @@
    "textChars": 522,
    "depth": "basic",
    "isFunding": false,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "d78d7494655fb812",
-   "title": "2026年度上海市促进文化创意产业发展专项资金项目（互联网优质内容创作类）申报指南",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-09-14",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "申报通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/965d2c2b-032b-46f2-9ef7-7f87c4bcad2b.html",
-   "pdfUrls": [
-    "http://zwzx.odb.sh.cn/eastdayedu/qq/1.公共服务平台项目申报细则.pdf",
-    "http://zwzx.odb.sh.cn/eastdayedu/qq/2.产业空间载体项目申报细则.pdf",
-    "http://zwzx.odb.sh.cn/eastdayedu/qq/3.高规格品牌活动项目申报细则.pdf",
-    "http://zwzx.odb.sh.cn/eastdayedu/qq/4.优质内容创作项目申报细则.pdf",
-    "http://zwzx.odb.sh.cn/eastdayedu/qq/5.优质内容出海项目申报细则.pdf"
-   ],
-   "attachments": [
-    {
-     "name": "公共服务平台项目申请表.doc",
-     "url": "http://zwzx.odb.sh.cn/eastdayedu/qq/1.公共服务平台项目申请表.doc"
-    },
-    {
-     "name": "产业空间载体项目申请表.doc",
-     "url": "http://zwzx.odb.sh.cn/eastdayedu/qq/2.产业空间载体项目申请表.doc"
-    },
-    {
-     "name": "高规格品牌活动项目申请表.doc",
-     "url": "http://zwzx.odb.sh.cn/eastdayedu/qq/3.高规格品牌活动项目申报表.doc"
-    },
-    {
-     "name": "优质内容创作项目申请表.doc",
-     "url": "http://zwzx.odb.sh.cn/eastdayedu/qq/4.优质内容创作项目申请表.doc"
-    },
-    {
-     "name": "优质内容出海项目申请表.doc",
-     "url": "http://zwzx.odb.sh.cn/eastdayedu/qq/5.优质内容出海项目申请表.doc"
-    }
-   ],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "为全面贯彻落实《上海市关于支持互联网优质内容创作的若干举措》，进一步繁荣发展互联网优质内容创作。根据《上海市促进文化创意产业发展专项资金管理办法》，制定本《申报指南》，对2026年互联网优质内容创作类项目有关申报事项说明…",
-   "conditions": [],
-   "benefits": [
-    "采取无偿资助方式",
-    "单个项目按照不超过项目总投资30%的比例，市级层面最高给予200万元资金支持",
-    "采取奖励方式",
-    "单项内容市级层面最高给予10万元奖励，并优先推荐“中国正能量网络精品”等国家级、市级和行业荣誉奖项申报",
-    "单项内容市级层面最高给予10万元奖励，并给予创作资源、传播渠道和服务保障等支持"
-   ],
-   "materials": [
-    "申报主体须提交的材料及提交流程详见各类项目申报细则",
-    "2.不予支持事项",
-    "申报主体承担的其他文创资金扶持项目按文创资金相关管理办法被取消申报资格的、三年内有重大违法违规记录的，不予支持",
-    "同一项目已获得市级其他专项资金支持的，不再重复支持",
-    "同一项目不得同时申报文创资金不同类型支持",
-    "3.市文创办从未授权任何机构或个人代理专项资金申报事宜，请项目主体自主申报项目",
-    "市文创办将严格按照有关标准和程序受理申请",
-    "如有任何机构或个人假借市文创办或市文创办工作人员名义向申报主体收取费用，请知情者向市文创办举报"
-   ],
-   "timeline": [
-    "2026年9月15日—2026年10月9日"
-   ],
-   "timeHints": [
-    "2026-09-15",
-    "2026-10-09"
-   ],
-   "moneyHints": [
-    "单个项目市级层面最高给予1000万元",
-    "单个项目市级层面最高给予100万元",
-    "市级层面最高给予200万元",
-    "单项内容市级层面最高给予10万元"
-   ],
-   "keywords": [
-    "专项资金",
-    "文化创意资金"
-   ],
-   "textChars": 1992,
-   "depth": "full",
-   "isFunding": true,
    "linkOk": true,
    "linkNote": "",
    "pdfOk": true
@@ -2451,44 +3907,6 @@
    "pdfOk": true
   },
   {
-   "id": "800c9a6658fd398e",
-   "title": "权威发布 | 2026年上海市促进文化创意产业发展专项资金拟支持项目（第二批）公示",
-   "docNo": "",
-   "issuer": "上海市文化创意产业推进领导小组办公室",
-   "publishDate": "2026-08-26",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "公示通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/b009ac68-8a6d-4a3c-999b-6c2f0ca106b2.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "为推进本市文化创意产业发展，根据《上海市促进文化创意产业发展专项资金管理办法》和《2026年度上海市促进文化创意产业发展专项资金项目申报指南》，我办会同相关部门开展了2026年上海市促进文化创意产业发展专项资金项目评审工…",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2026-08-26"
-   ],
-   "moneyHints": [],
-   "keywords": [
-    "专项资金",
-    "文化创意资金"
-   ],
-   "textChars": 598,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
    "id": "8a6df2e375791c68",
    "title": "关于公布2026年度上海市科技创新券服务机构综合评价结果的通知",
    "docNo": "沪科〔2026〕234号",
@@ -2533,46 +3951,6 @@
    "textChars": 791,
    "depth": "full",
    "isFunding": false,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "1d9f0a74208f83c9",
-   "title": "权威发布 | 2026年上海市促进文化创意产业发展专项资金拟支持项目（第一批）公示",
-   "docNo": "",
-   "issuer": "上海市文化创意产业推进领导小组办公室",
-   "publishDate": "2026-08-21",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "公示通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/b6320477-8c62-44a9-b9ee-9e4f5d216b96.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "艺术品：23118166",
-   "conditions": [],
-   "benefits": [
-    "2026年市文创资金拟支持项目（第一批）"
-   ],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2026-08-21"
-   ],
-   "moneyHints": [],
-   "keywords": [
-    "专项资金",
-    "文化创意资金"
-   ],
-   "textChars": 681,
-   "depth": "full",
-   "isFunding": true,
    "linkOk": true,
    "linkNote": "",
    "pdfOk": true
@@ -2892,42 +4270,6 @@
    "textChars": 2291,
    "depth": "basic",
    "isFunding": false,
-   "linkOk": false,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "fbbef9da6104fd72",
-   "title": "“科普进园区”实践区AI体验活动欢乐举行",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-08-13",
-   "year": "2026",
-   "category": "科普与科学传播",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/wcyqdt/content/89bbb4e9-c0ba-4ca7-911f-8fd2354dd477.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "文创园区动态",
-   "summary": "值此上海科技节之际，5月29日，实践区公司联合半淞园路街道共同开展“科普进园区”AI体验活动，吸引了众多园区白领走进活动现场，在动手组装AI机器人过程中解锁人工智能知识，感受科创的独特魅力。",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "科普",
-    "科普与科学传播"
-   ],
-   "textChars": 505,
-   "depth": "basic",
-   "isFunding": false,
    "linkOk": true,
    "linkNote": "",
    "pdfOk": true
@@ -3226,81 +4568,6 @@
    ],
    "textChars": 1016,
    "depth": "basic",
-   "isFunding": false,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "9a699d74da8b5bdb",
-   "title": "产业动态｜百日落地！金桥交出AI文创产业基地“优异答卷”",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-08-04",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/wcyqdt/content/67f9015a-f039-4ab5-9b69-0b0b62ba02f3.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "文创园区动态",
-   "summary": "7月15日，人工智能文创产业基地在金桥Office Park金科园正式揭牌启用。从项目启动选址到正式揭牌，金桥用不到百日的时间，交出了一份基地“满租”运营的亮眼成绩单，彰显了重大项目落地的“浦东速度”。",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 1127,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "7855b3ce8e056d96",
-   "title": "43.89万参观人次再创新高，带动消费超7亿元，第23届ChinaJoy闭幕",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-08-04",
-   "year": "2026",
-   "category": "其他科技政策",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/gqwcgz/content/fd13b855-b0bd-4193-a313-68f3dac0d9da.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "公告通知",
-   "summary": "8月3日，第二十三届中国国际数码互动娱乐展览会（ChinaJoy）在上海新国际博览中心落下帷幕。4天展期，这场以“与AI同游”为主题的数字娱乐盛宴，以创纪录的43.89万参观人次圆满收官。数据显示，本届展会4天整体参观人…",
-   "conditions": [],
-   "benefits": [
-    "涉及金额：与人群带动餐饮、零售、住宿、交通及其他服务消费约7.09亿元；外滩商圈和五角场商圈四大联动商圈线下零售餐饮消费3.06亿元；其中零售消费2.73亿元"
-   ],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [
-    "与人群带动餐饮、零售、住宿、交通及其他服务消费约7.09亿元",
-    "外滩商圈和五角场商圈四大联动商圈线下零售餐饮消费3.06亿元",
-    "其中零售消费2.73亿元",
-    "餐饮消费0.33亿元"
-   ],
-   "keywords": [],
-   "textChars": 663,
-   "depth": "full",
    "isFunding": false,
    "linkOk": true,
    "linkNote": "",
@@ -3703,43 +4970,6 @@
    "pdfOk": true
   },
   {
-   "id": "6179cc6dd6f76dc0",
-   "title": "奉贤区文化创意企业联合会召开第三届换届选举大会",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-07-21",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/wcyqdt/content/879bca3d-0d11-4525-83eb-375da035508e.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "文创园区动态",
-   "summary": "5月28日下午，上海市奉贤区文化创意企业联合会第三届会员大会第一次会议、第三届监事会第一次会议和第三届理事会第一次会议在南上海科创中心举行。中共奉贤区委宣传部副部长李建华，奉贤区文旅局党组成员、副局长傅俊成出席此次大会。",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2015-12"
-   ],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 597,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
    "id": "4fc87dea6fca558a",
    "title": "上海市服务业发展引导资金2026年第一批拟支持项目公示",
    "docNo": "",
@@ -3936,7 +5166,7 @@
    "textChars": 367,
    "depth": "basic",
    "isFunding": false,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
    "pdfOk": true
   },
@@ -4009,7 +5239,7 @@
    "textChars": 455,
    "depth": "basic",
    "isFunding": true,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
    "pdfOk": true
   },
@@ -4188,41 +5418,6 @@
    "pdfOk": true
   },
   {
-   "id": "79b46a84c4fe0f0e",
-   "title": "以艺栖城，向新共生｜2026HIKO海阔艺术季：重构城市 文创诗意生态",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-07-10",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/wcyqdt/content/84e5402a-2777-4787-98ec-27a629d5a9aa.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "文创园区动态",
-   "summary": "城市的烟火，因艺术而温柔；日常的平庸，因创意而闪光。当艺术走出展馆、融入街巷，当文创打破边界、链接生活，一座城市的人文底蕴与新生活力，便有了最生动的表达。以艺术为媒，以生活为介，扎根城市人文一隅，构筑全民可感、可触、可参…",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 1530,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
    "id": "5b0a26e38722316c",
    "title": "上海市经济信息化委关于组织实施2026年首台（套）重大技术装备保险补偿政策的通知",
    "docNo": "",
@@ -4348,78 +5543,6 @@
     "科技成果转化"
    ],
    "textChars": 1097,
-   "depth": "basic",
-   "isFunding": false,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "562fcd3eac366d55",
-   "title": "激活夏日文创消费新势能：嘉定发布暑期旅游多元文创场景",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-06-30",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/gqwcgz/content/f3de6ada-b5b6-494c-9ed1-4a0d493bc6a2.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "公告通知",
-   "summary": "6月25日晚，“爱赏嘉定·活力一夏”2026嘉定暑期旅游季、“上海之夏”国际消费季嘉定系列活动暨第四届西云楼啤啤微醺季启动仪式在西云楼举行。启动仪式上正式发布了“爱赏嘉定·活力一夏”2026嘉定暑期旅游季系列活动、“十大…",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2026-06-25"
-   ],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 2979,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "a9648faabc385add",
-   "title": "从赛场到市场：第四届上海国际AIGC创新大赛构建AI内容产业转化新链路",
-   "docNo": "",
-   "issuer": "上海市文化和旅游局",
-   "publishDate": "2026-06-30",
-   "year": "2026",
-   "category": "创新创业大赛",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/wcyqdt/content/73f68a60-c3ac-4271-a292-46e435a275a0.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "文创园区动态",
-   "summary": "6月18日，“2026腾讯AI特别呈现——影像进化论｜第四届上海国际AIGC创新大赛”在上海嘉定启动。本届大赛以“新国潮·新叙事·新体验”为主题，围绕AI漫剧、AI影视、AI短剧、AI游戏、AI营销内容五大赛道，构建全国…",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "创新创业大赛"
-   ],
-   "textChars": 2044,
    "depth": "basic",
    "isFunding": false,
    "linkOk": true,
@@ -4589,7 +5712,7 @@
    "textChars": 347,
    "depth": "basic",
    "isFunding": false,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
    "pdfOk": true
   },
@@ -4724,7 +5847,7 @@
    "textChars": 484,
    "depth": "full",
    "isFunding": false,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
    "pdfOk": true
   },
@@ -5053,44 +6176,6 @@
    ],
    "textChars": 257,
    "depth": "basic",
-   "isFunding": false,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "4642e2d2694b6479",
-   "title": "两场重磅活动接连落地北外滩 虹口创新文商旅体展融合发展新模式",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-06-03",
-   "year": "2026",
-   "category": "其他科技政策",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/gqwcgz/content/b7d0fcab-8b5c-4cf0-bd9f-96497e2c4299.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "公告通知",
-   "summary": "近期，虹口区依托北外滩世界级滨水资源，先后落地2026上海国际咖啡文化节、2026互联网优质内容创作盛典（TCG）两大标杆活动，紧扣文商旅体展深度融合发展主线，以节庆消费激活商圈活力、以内容创作赋能城市文化，将滨江空间从…",
-   "conditions": [],
-   "benefits": [
-    "涉及金额：云南普洱咖啡商户单展位日均销售额突破2万元；巴拿马瑰夏、198元"
-   ],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [
-    "云南普洱咖啡商户单展位日均销售额突破2万元",
-    "巴拿马瑰夏、198元"
-   ],
-   "keywords": [],
-   "textChars": 1498,
-   "depth": "full",
    "isFunding": false,
    "linkOk": true,
    "linkNote": "",
@@ -5457,78 +6542,6 @@
    "pdfOk": true
   },
   {
-   "id": "8646395226998164",
-   "title": "“上海市文创产业工作AI应用技能培训”顺利召开",
-   "docNo": "",
-   "issuer": "上海市文化创意产业推进领导小组办公室",
-   "publishDate": "2026-05-22",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/281c95e2-9cfa-48d2-b4fe-de324e1b58d3.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "当前，我国正处在全面建设社会主义现代化国家、向第二个百年奋斗目标进军的关键时期。“十五五”纲要将“人工智能+”行动上升为国家战略，并强调要加强人工智能同科技创新、产业发展、文化建设、民生保障、社会治理相结合，抢占人工智能…",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2026-05-12"
-   ],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 551,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "4cc8ba1babe0a753",
-   "title": "静安区文化创意产业推进工作联席会议举行",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-05-19",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/gqwcgz/content/90b2b5fb-bf9f-4845-b77a-d24cb6cb03dc.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "公告通知",
-   "summary": "5月12日，静安区文化创意产业推进工作联席会议举行，进一步加强协同联动，深化商业文化创意科技融合创新，加快推动静安文化创意产业高质量发展，全面提升文创产业发展能级和核心竞争力。区委常委、宣传部部长萧烨璎出席会议并讲话。副…",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 973,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
    "id": "32acadd7520a1a16",
    "title": "上海市知识产权局关于第二十六届中国专利奖拟正式推荐项目的公示",
    "docNo": "",
@@ -5569,43 +6582,6 @@
    "textChars": 500,
    "depth": "basic",
    "isFunding": false,
-   "linkOk": false,
-   "linkNote": "",
-   "pdfOk": false
-  },
-  {
-   "id": "dbd3184cbdd59e84",
-   "title": "德必集团：双向开放，打造国际文创、科创园区新标杆",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-05-11",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/wcyqdt/content/225880c4-a4a3-4b58-a5e8-3ac4fe1aa42b.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "文创园区动态",
-   "summary": "推进全球化战略布局，是构建国际竞争新优势的关键举措之一。近年来，长宁聚力打造企业出海总部集聚区，通过打造跨境服务平台、构建出海“朋友圈”等举措，为企业提供“请进来”“走出去”的保障支持。为展现长宁企业全球化发展的创新实践…",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2024-09"
-   ],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 1771,
-   "depth": "basic",
-   "isFunding": true,
    "linkOk": true,
    "linkNote": "",
    "pdfOk": true
@@ -5740,7 +6716,7 @@
    "textChars": 457,
    "depth": "basic",
    "isFunding": false,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
    "pdfOk": true
   },
@@ -5777,7 +6753,7 @@
    "textChars": 414,
    "depth": "basic",
    "isFunding": false,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
    "pdfOk": true
   },
@@ -5957,41 +6933,6 @@
    "textChars": 304,
    "depth": "basic",
    "isFunding": false,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "382a48e881aef081",
-   "title": "智汇文创谋发展 精准赋能启新程——八号桥集团两场专题活动圆满举办",
-   "docNo": "",
-   "issuer": "上海市人民政府机关事务管理局原局",
-   "publishDate": "2026-04-23",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/wcyqdt/content/25d06f75-8266-4f9b-bd9d-786e82641ebe.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "文创园区动态",
-   "summary": "当天上午召开的“当前文创园区企业的挑战及机遇”专家学者交流会，来自高校、政府及企业界的多位专家、学者及行业代表齐聚一堂，围绕文创园区企业在新时代背景下的生存现状、发展瓶颈与未来路径展开深入探讨与交流。",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 1175,
-   "depth": "basic",
-   "isFunding": true,
    "linkOk": true,
    "linkNote": "",
    "pdfOk": true
@@ -6254,7 +7195,7 @@
    "textChars": 424,
    "depth": "basic",
    "isFunding": false,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
    "pdfOk": true
   },
@@ -6378,41 +7319,6 @@
    "pdfOk": true
   },
   {
-   "id": "062747573f7a4045",
-   "title": "第二届“数龙杯”全球AI创新大赛正式启动，诚邀问鼎未来",
-   "docNo": "",
-   "issuer": "上海市浦东新区区委宣传部（区文体旅游局",
-   "publishDate": "2026-04-16",
-   "year": "2026",
-   "category": "创新创业大赛",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/wcyqdt/content/6cac24b9-c104-45fb-8a43-89413faef535.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "文创园区动态",
-   "summary": "位于上海浦东新区张江科学城的张江文化创意产业园区，是全国首家国家级数字出版基地、国家文化产业示范基地和首批国家级“文化和科技融合示范基地”，园区集聚了世纪华通、阅文、完美世界等知名数字文创企业，形成了涵盖数字出版、网络游…",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "创新创业大赛"
-   ],
-   "textChars": 1927,
-   "depth": "basic",
-   "isFunding": false,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
    "id": "7ed1518f0876143b",
    "title": "上海市经济信息化委关于组织申报2026年度上半年（第36批）市级企业技术中心的通知",
    "docNo": "",
@@ -6486,47 +7392,6 @@
    "textChars": 2976,
    "depth": "full",
    "isFunding": false,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "56a858df279ab893",
-   "title": "2025年浦东文创产业营收约1570亿元",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-04-16",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/gqwcgz/content/9d27269a-3e4d-45ac-a1bf-868647775931.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "公告通知",
-   "summary": "浦东文创交出年度答卷，政企学研携手“向新”而行",
-   "conditions": [],
-   "benefits": [
-    "涉及金额：文创产业年营收约1570亿元"
-   ],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2026-04-16"
-   ],
-   "moneyHints": [
-    "文创产业年营收约1570亿元"
-   ],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 1111,
-   "depth": "full",
-   "isFunding": true,
    "linkOk": true,
    "linkNote": "",
    "pdfOk": true
@@ -6818,365 +7683,6 @@
    ],
    "textChars": 2009,
    "depth": "full",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "b5a77b6db454b518",
-   "title": "上海市银行业文化创意特色支行名单",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-04-07",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "名单公布",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/131178d2-d867-4e91-99af-f2997c1103a3.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "上海市银行业文化创意特色支行名单",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 0,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "2672e10f1bb72710",
-   "title": "上海市各区文创主管部门联系方式",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-04-07",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/685373af-9aeb-4581-8716-891174e9b81f.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "上海市各区文创主管部门联系方式",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 0,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "770f3860aadda771",
-   "title": "上海市促进文化创意产业发展专项资金在建扶持类项目总投资明细用途说明",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-04-07",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/9d982e4c-6155-408b-864a-bd48c5fef9c8.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "1.项目总投资指项目承担单位在项目实施期限内发生的与项目实施内容相关的费用。",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "专项资金",
-    "文化创意资金"
-   ],
-   "textChars": 605,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "ee448fde8c6553b7",
-   "title": "2026年度上海市促进文化创意产业发展专项资金项目申报指南（附件2-成果资助类项目申报细则）",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-04-07",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "申报通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/9812f6e2-80be-48af-ad09-2b157982b0d6.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "项目申报单位须在本市注册登记，具备独立法人资格，财务管理规范，信用记录良好。其他申报条件详见各类别具体要求及申请表。",
-   "conditions": [
-    "（3）演艺消费发展资助：以演艺为核心，整合文化、旅游、商业、体育等优质资源，对提振消费、促进旅游、宣传城市具有积极作用的融合发展项目",
-    "（4）民营院团发展资助：积极践行习近平文化思想，专注创作与演出，2025年演出场次突出（含营业性演出）、票房收入较高，有重大主题创作和优秀新创剧目上演，积极参与市级展演、长三角巡演等活动，国内外市场反响良好的民营文艺表演团体",
-    "（1）艺术博览会发展项目：具有一定覆盖面和影响力，有固定举办届次",
-    "参展画廊、艺术机构等在国内外具有一定知名度，展品艺术水准较高",
-    "（2）画廊发展项目：以经纪代理制为主要经营模式，2025年1月-12月期间，为代理或合作艺术家举办不少于5场具有一定商业价值和艺术价值的专题展览（或参加至少1场境外知名艺博会）",
-    "（3）艺术品拍卖行发展项目：每年定期举办艺术品拍卖活动，2025年1月-12月期间在上海举办不少于1场单场实际成交额超过1亿元的高水准艺术品拍卖会",
-    "（1）申报单位须从事漫画、动画内容制作、分发和运营服务",
-    "从事电视动画（含网络电视动画）制作的企业，须持有《广播电视节目制作经营许可证》"
-   ],
-   "benefits": [
-    "涉及金额：12月期间在上海举办不少于1场单场实际成交额超过1亿元；网络漫画年度收入不低于400万元；网络动画2025年首次在网络发布且年度收入不低于500万元"
-   ],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2025-01-01",
-    "2025-12-31",
-    "2027-12-31",
-    "2026-05-06",
-    "2025-01",
-    "2024-06",
-    "2025 全年"
-   ],
-   "moneyHints": [
-    "12月期间在上海举办不少于1场单场实际成交额超过1亿元",
-    "网络漫画年度收入不低于400万元",
-    "网络动画2025年首次在网络发布且年度收入不低于500万元",
-    "主要资助总投资200万元",
-    "对单笔不超过1000万元",
-    "（含1000万元"
-   ],
-   "keywords": [
-    "专项资金",
-    "文化创意资金"
-   ],
-   "textChars": 6658,
-   "depth": "full",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "0f8886e19c7fc540",
-   "title": "2026年度上海市促进文化创意产业发展专项资金项目申报指南（附件1-在建扶持类与产业研究类项目申报细则）",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-04-07",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "申报通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/5a2d7674-cd7e-40f5-8bcc-fafd1374b8b4.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "申报文创资金扶持项目须同时符合以下条件：",
-   "conditions": [
-    "申报文创资金扶持项目须同时符合以下条件："
-   ],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2025-01-01",
-    "2027-12-31",
-    "2026-12-31"
-   ],
-   "moneyHints": [],
-   "keywords": [
-    "专项资金",
-    "文化创意资金"
-   ],
-   "textChars": 663,
-   "depth": "full",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "a281c83dd611e344",
-   "title": "2026年度上海市促进文化创意产业发展专项资金项目申报指南",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-04-07",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "申报通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/c31629b1-903f-4b8c-8705-a6ff949f4b70.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "对文旅产业、新闻出版、游戏电竞、文体娱乐业、互联网优质内容、设计创新与时尚消费、文创园区、文创金融服务等具有良好社会效益和经济效益的项目，给予成果资助，具体包括：",
-   "conditions": [],
-   "benefits": [
-    "在建扶持类项目重点聚焦新质生产力培育发展，支持兼具社会效益与经济效益、发展前景良好、具备行业引领与创新能力、竞争优势显著的文化创意产业项目，具体包括：",
-    "1．文商旅体展联动类项目：支持文化、商业、旅游、体育和节展赛事深度融合，创新文商旅体展服务平台建设，实现资源共享、优势互补",
-    "2．时尚创意类项目：支持企业加大时尚设计、核心技术、生产及市场投入，打造创新产品和体验场景，强化供需适配",
-    "3．文化创意赋能产业类项目：支持企业提升设计创新能力，在产品和经营模式中加强文化创意应用，提升竞争力和附加值",
-    "4．新技术应用类项目：强化数字赋能，支持通过人工智能、云计算、大数据等先进技术助力文创企业数字化转型升级，实现新模式、新业态，提升创造力和创新力的项目",
-    "5．文化创意平台类项目：鼓励文化创意产业投资，支持文创产业重大项目及创新创业类比赛获奖项目在上海落地",
-    "支持为文创企业发展提供各类信息咨询、产业对接、展览展示、新品推广等公共服务的平台和活动",
-    "支持文创产业海内外推介与交流合作，助力文创企业开拓海内外市场、提升国际国内影响力，推动自由贸易试验区提质增效"
-   ],
-   "materials": [
-    "1.所有材料必须进行网上申报，附件须为PDF格式，图文清晰可辨，单个文件不超过5M，可提交多个文件",
-    "2.在建扶持类和产业研究类项目无需提交书面材料",
-    "成果资助类项目须提交书面材料两份，封面需加盖申报单位公章，申请单位意见栏需加盖公章并由法定代表人签名，且须加盖骑缝章",
-    "采用A4纸双面打印，以普通纸质材料作为封面，左侧装订成册（书面材料不退还）",
-    "书面材料内容须与网上申报材料内容一致，且包含全部附件",
-    "2.不予支持事项：申报单位承担的文创资金扶持项目尚未验收或验收未通过的、按文创资金相关管理办法被取消申报资格的、三年内有重大违法违规记录的，不予支持",
-    "同一项目已获得市级其他专项资金支持的，不再重复支持",
-    "涉及电影选题孵化、剧本创作、重点拍摄、佳作奖励、后期制作、技术改造、发行放映、人才培育等方向的项目，已纳入上海文化发展基金会支持范围，不在本资金申报范围内",
-    "3.市文创办从未授权任何机构或个人代理专项资金申报事宜，请项目单位自主申报",
-    "市文创办将严格按照相关标准和程序受理申请"
-   ],
-   "timeline": [
-    "成果资助类的互联网优质内容、文创园区项目申报入口及申报时间另行发布"
-   ],
-   "timeHints": [
-    "2026-04-07",
-    "2026-05-06",
-    "2026-05-07",
-    "2025-01-01"
-   ],
-   "moneyHints": [
-    "单个项目市级资金扶持金额不超过300万元",
-    "投资额5000万元"
-   ],
-   "keywords": [
-    "专项资金",
-    "文化创意资金"
-   ],
-   "textChars": 5715,
-   "depth": "full",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "c817572812430688",
-   "title": "2026年上海市促进文化创意产业发展专项资金成果资助类项目申报常见问题解答",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-04-07",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "申报通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/cddc8201-9de6-4aa3-99d2-5518cf4743c5.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "答：成果资助类项目今年面向文旅产业（演艺、艺术品、文化消费与文创产品开发、动漫、网络视听、文化服务出口贸易）、新闻出版、游戏电竞、文体娱乐业稳增长、互联网优质内容、设计创新和时尚消费、文创园区、文创金融服务等方向，申报单…",
-   "conditions": [],
-   "benefits": [
-    "涉及金额：企业申请贴息的单笔贷款不超过1000万元；（含1000万元"
-   ],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2025-01-01"
-   ],
-   "moneyHints": [
-    "企业申请贴息的单笔贷款不超过1000万元",
-    "（含1000万元"
-   ],
-   "keywords": [
-    "专项资金",
-    "文化创意资金"
-   ],
-   "textChars": 3861,
-   "depth": "full",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "c5874f6360bb0509",
-   "title": "2026年上海市促进文化创意产业发展专项资金在建扶持类项目申报常见问题解答",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2026-04-07",
-   "year": "2026",
-   "category": "文化创意资金",
-   "noticeType": "申报通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/3188cfb6-4432-4f0b-8158-e1b79dd464aa.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "问1：如何申报2026年上海市促进文化创意产业发展专项资金在建扶持类项目？",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2025-01-01",
-    "2027-12-31",
-    "2025-12"
-   ],
-   "moneyHints": [],
-   "keywords": [
-    "专项资金",
-    "文化创意资金"
-   ],
-   "textChars": 2321,
-   "depth": "basic",
    "isFunding": true,
    "linkOk": true,
    "linkNote": "",
@@ -8061,7 +8567,7 @@
    "textChars": 469,
    "depth": "full",
    "isFunding": true,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
    "pdfOk": true
   },
@@ -8410,7 +8916,7 @@
    "textChars": 641,
    "depth": "full",
    "isFunding": false,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
    "pdfOk": true
   },
@@ -11648,7 +12154,7 @@
    "textChars": 458,
    "depth": "full",
    "isFunding": true,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
    "pdfOk": true
   },
@@ -12237,43 +12743,6 @@
    "pdfOk": true
   },
   {
-   "id": "2d2a7fb0051ce132",
-   "title": "2025年文创资金互联网优质内容创作类拟支持项目公示",
-   "docNo": "",
-   "issuer": "上海市文化创意产业推进领导小组办公室",
-   "publishDate": "2025-11-21",
-   "year": "2025",
-   "category": "文化创意资金",
-   "noticeType": "公示通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/c8b44111-000d-4ea4-a763-886bb6e3be91.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "为全面贯彻落实《上海市关于支持互联网优质内容创作的若干举措》，进一步繁荣发展互联网优质内容创作，根据《上海市促进文化创意产业发展专项资金管理办法》《2025年度上海市促进文化创意产业发展专项资金项目（互联网优质内容创作类…",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2025-11-21"
-   ],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 359,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
    "id": "4aac679e2f124fc8",
    "title": "关于支持2025年度上海市科技服务业重大投资项目的通知",
    "docNo": "沪科〔2025〕478号",
@@ -12769,43 +13238,6 @@
     "服务业引导资金"
    ],
    "textChars": 3046,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "c865e81a591e1ffc",
-   "title": "2025年上海市文创资金第二批拟支持项目公示",
-   "docNo": "",
-   "issuer": "上海市文化创意产业推进领导小组办公室",
-   "publishDate": "2025-11-14",
-   "year": "2025",
-   "category": "文化创意资金",
-   "noticeType": "公示通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/5377ff36-300a-48c8-bc31-e4768c4c1b6a.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "为推进本市文化创意产业发展，根据《上海市促进文化创意产业发展专项资金管理办法》（沪文创办〔2024〕11号)、《2025年度上海市促进文化创意产业发展专项资金项目申报指南》（沪文创办〔2025〕1号）和《2025年上海市…",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2025-11-14"
-   ],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 356,
    "depth": "basic",
    "isFunding": true,
    "linkOk": true,
@@ -14568,51 +15000,6 @@
    "pdfOk": true
   },
   {
-   "id": "9fd9afe1c820b7b9",
-   "title": "2025年上海市文创资金第二批项目申报细则",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2025-10-16",
-   "year": "2025",
-   "category": "文化创意资金",
-   "noticeType": "申报通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/602cb441-a3d5-47da-846b-5aa2a506286e.html",
-   "pdfUrls": [],
-   "attachments": [
-    {
-     "name": "2025年上海市文创资金第二批项目申请表.doc",
-     "url": "https://dev.odb.sh.cn/UploadFiles/2025%E5%B9%B4%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%96%87%E5%88%9B%E8%B5%84%E9%87%91%E7%AC%AC%E4%BA%8C%E6%89%B9%E9%A1%B9%E7%9B%AE%E7%94%B3%E8%AF%B7%E8%A1%A8.doc"
-    }
-   ],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "项目申报主体为本市注册登记，具有独立法人资格和独立承担民事责任的能力、财务管理规范、信用记录良好的文创类园区、文创企业和行业组织。",
-   "conditions": [
-    "项目申报主体为本市注册登记，具有独立法人资格和独立承担民事责任的能力、财务管理规范、信用记录良好的文创类园区、文创企业和行业组织"
-   ],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2025-10-27",
-    "2025-10-29"
-   ],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 888,
-   "depth": "full",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
    "id": "fa735ee40766f271",
    "title": "关于组织开展2023年上海市专利导航服务基地验收工作的通知",
    "docNo": "",
@@ -15597,46 +15984,6 @@
    "pdfOk": true
   },
   {
-   "id": "e934da9fe8e08b54",
-   "title": "2025年上海市促进文化创意产业发展专项资金拟支持项目（第一批）公示",
-   "docNo": "",
-   "issuer": "上海市文化创意产业推进领导小组办公室",
-   "publishDate": "2025-09-19",
-   "year": "2025",
-   "category": "文化创意资金",
-   "noticeType": "公示通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/dddc5dde-80e0-49e7-ade5-ab70f007f829.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "艺术品：23118166",
-   "conditions": [],
-   "benefits": [
-    "2025年市文创资金拟支持项目（第一批）"
-   ],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2025-09-19"
-   ],
-   "moneyHints": [],
-   "keywords": [
-    "专项资金",
-    "文化创意资金"
-   ],
-   "textChars": 634,
-   "depth": "full",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
    "id": "a9f219418e70b838",
    "title": "关于上海市2025年第三批入库科技型中小企业的公告",
    "docNo": "",
@@ -15802,82 +16149,6 @@
    "textChars": 408,
    "depth": "full",
    "isFunding": false,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "08ad35bbe352d2fe",
-   "title": "2025年度上海市促进文化创意产业发展专项资金项目（互联网优质内容创作类）申报指南",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2025-09-15",
-   "year": "2025",
-   "category": "文化创意资金",
-   "noticeType": "申报通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/d48a5247-45dd-489d-8f78-2963b26f9cf3.html",
-   "pdfUrls": [
-    "https://hocc.shccio.com/doc/%E9%AB%98%E8%A7%84%E6%A0%BC%E5%93%81%E7%89%8C%E6%B4%BB%E5%8A%A8%E9%A1%B9%E7%9B%AE%E7%94%B3%E6%8A%A5%E7%BB%86%E5%88%99.pdf",
-    "https://hocc.shccio.com/doc/%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%88%9B%E4%BD%9C%E9%A1%B9%E7%9B%AE%E7%94%B3%E6%8A%A5%E7%BB%86%E5%88%99.pdf",
-    "https://hocc.shccio.com/doc/%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%87%BA%E6%B5%B7%E9%A1%B9%E7%9B%AE%E7%94%B3%E6%8A%A5%E7%BB%86%E5%88%99.pdf"
-   ],
-   "attachments": [
-    {
-     "name": "高规格品牌活动项目申请表.doc",
-     "url": "https://hocc.shccio.com/doc/%E9%AB%98%E8%A7%84%E6%A0%BC%E5%93%81%E7%89%8C%E6%B4%BB%E5%8A%A8%E9%A1%B9%E7%9B%AE%E7%94%B3%E8%AF%B7%E8%A1%A8.doc"
-    },
-    {
-     "name": "优质内容创作项目申请表.doc",
-     "url": "https://hocc.shccio.com/doc/%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%88%9B%E4%BD%9C%E9%A1%B9%E7%9B%AE%E7%94%B3%E8%AF%B7%E8%A1%A8.doc"
-    },
-    {
-     "name": "优质内容出海项目申请表.doc",
-     "url": "https://hocc.shccio.com/doc/%E4%BC%98%E8%B4%A8%E5%86%85%E5%AE%B9%E5%87%BA%E6%B5%B7%E9%A1%B9%E7%9B%AE%E7%94%B3%E8%AF%B7%E8%A1%A8.doc"
-    }
-   ],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "单个项目按照不超过项目总投资30%的比例，市级层面最高给予200万元资金支持",
-   "conditions": [],
-   "benefits": [
-    "采取无偿资助方式",
-    "单个项目按照不超过项目总投资30%的比例，市级层面最高给予200万元资金支持",
-    "采取奖励方式",
-    "单项内容市级层面最高给予10万元奖励，并优先推荐“中国正能量网络精品”等国家级、市级和行业荣誉奖项申报",
-    "单项内容市级层面最高给予10万元奖励，并给予创作资源、传播渠道和服务保障等支持"
-   ],
-   "materials": [
-    "申报主体须提交的材料及提交流程详见各类项目申报细则",
-    "2.不予支持事项",
-    "申报主体承担的其他文创资金扶持项目按文创资金相关管理办法被取消申报资格的、三年内有重大违法违规记录的，不予支持",
-    "同一项目已获得市级其他专项资金支持的，不再重复支持",
-    "同一项目不得同时申报文创资金不同类型支持",
-    "3.市文创办从未授权任何机构或个人代理专项资金申报事宜，请项目主体自主申报项目",
-    "市文创办将严格按照有关标准和程序受理申请",
-    "如有任何机构或个人假借市文创办或市文创办工作人员名义向申报主体收取费用，请知情者向市文创办举报"
-   ],
-   "timeline": [
-    "2025年9月15日—2025年10月15日"
-   ],
-   "timeHints": [
-    "2025-09-15",
-    "2025-10-15"
-   ],
-   "moneyHints": [
-    "市级层面最高给予200万元",
-    "单项内容市级层面最高给予10万元"
-   ],
-   "keywords": [
-    "专项资金",
-    "文化创意资金"
-   ],
-   "textChars": 1677,
-   "depth": "full",
-   "isFunding": true,
    "linkOk": true,
    "linkNote": "",
    "pdfOk": true
@@ -16780,6 +17051,50 @@
    "keywords": [],
    "textChars": 408,
    "depth": "full",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "a49b3e8e3b4c1808",
+   "title": "上海市知识产权局关于确定2025年度上海市展会市场知识产权保护规范化建设项目实施单位的通知",
+   "docNo": "",
+   "issuer": "上海市知识产权局",
+   "publishDate": "2025-09-02",
+   "year": "2025",
+   "category": "知识产权",
+   "noticeType": "申报通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://sipa.sh.gov.cn/tzgg/20250902/b513cc120e4046c2ab3850889d752f15.html",
+   "pdfUrls": [
+    "https://sipa.sh.gov.cn/cmsres/78/78fc9426b0c14927834ab1a5732ebc20/92eadeff8577832dc2105c507195f061.pdf"
+   ],
+   "attachments": [
+    {
+     "name": "附件-2025年上海市展会市场知识产权保护规范化建设项目实施单位名单.doc",
+     "url": "https://sipa.sh.gov.cn/cmsres/2d/2d4a36b9ea2d4bf28ae81ca8ac343724/df05371893ed2a1670668bbe094cce84.doc"
+    }
+   ],
+   "source": "sipa",
+   "sourceName": "上海市知识产权局",
+   "sourceShort": "市知识产权局",
+   "channel": "通知公告",
+   "summary": "上海市知识产权局关于确定2025年度上海市展会市场知识产权保护规范化建设项目实施单位的通知",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2025-09-01"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "知识产权"
+   ],
+   "textChars": 459,
+   "depth": "basic",
    "isFunding": false,
    "linkOk": true,
    "linkNote": "",
@@ -25711,262 +26026,6 @@
    "pdfOk": true
   },
   {
-   "id": "3273f30ee7de6817",
-   "title": "文创资金在建扶持类项目总投资明细用途说明",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2025-02-27",
-   "year": "2025",
-   "category": "文化创意资金",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/7bf0457f-2ca3-4fcf-91ad-468ac05a51ed.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "1.项目总投资指项目承担单位在项目实施期限内发生的与项目实施内容相关的费用。",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 639,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "99ecda279a5e6b90",
-   "title": "上海市银行业文化创意特色支行名单",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2025-02-27",
-   "year": "2025",
-   "category": "文化创意资金",
-   "noticeType": "名单公布",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/c8d67aa7-89bb-405a-9315-6e35393e071f.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "hswhcycy/js/lib/swiper.js\">",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 27,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "a6b5a01a24778fb5",
-   "title": "2025文创资金申报指南（附件2-成果资助类项目申报细则）",
-   "docNo": "",
-   "issuer": "上海市演出行业协会",
-   "publishDate": "2025-02-27",
-   "year": "2025",
-   "category": "文化创意资金",
-   "noticeType": "申报通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/19a0f470-7d19-4059-baf2-ca5e35b37f25.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "积极举办营业性演出，推动演出市场高质量发展，持有《演出场所经营单位备案证明》的专业剧场",
-   "conditions": [
-    "1.艺术博览会发展项目：申请艺博会应具有一定覆盖面和影响力、有固定举办届次",
-    "参展画廊、艺术机构等在国内外具有一定知名度，展品具有较高艺术水准",
-    "2.画廊发展项目：申请画廊的经营模式以经纪代理制为主，在2024年1月-12月期间，对代理或合作艺术家举办过不少于5场具有一定商业价值及艺术价值的专题展览（或参加至少1场境外知名艺博会）",
-    "3.艺术品拍卖行发展项目：申请拍卖行应在每年定期举办艺术品拍卖活动，且在2024年1月-12月期间在上海举办过不少于1场的单场实际成交额超过1亿元的高水准艺术品拍卖会",
-    "1.在本市登记注册从事漫画、动画内容制作、分发和运营服务的企事业单位和社会组织，并具有独立法人资格",
-    "从事电视动画（含网络电视动画）制作企业应持有《广播电视节目制作经营许可证》",
-    "申报纸质漫画和网络漫画的须为2024年首印或首发，单个项目纸质漫画年度累计印数不低于50万册",
-    "网络漫画作品年度收入不低于400万元"
-   ],
-   "benefits": [
-    "（1）创作和演出资助",
-    "（2）展演活动资助",
-    "（3）宣传推广资助",
-    "（4）演艺人才培训资助"
-   ],
-   "materials": [
-    "1.《上海市促进文化创意产业发展专项资金申请表（成果资助类项目-文化消费与文创产品开发）》"
-   ],
-   "timeline": [],
-   "timeHints": [
-    "2024-01-01",
-    "2024-12-31",
-    "2026-12-31",
-    "2024-01",
-    "2024 全年"
-   ],
-   "moneyHints": [
-    "月期间在上海举办过不少于1场的单场实际成交额超过1亿元",
-    "电竞赛事或活动运营收入不少于300万元",
-    "电竞赛事或活动运营收入不少于200万元",
-    "电竞赛事或活动运营收入不少于100万元",
-    "网络漫画作品年度收入不低于400万元",
-    "作品年度收入不低于500万元",
-    "主要资助项目总投资在200万元",
-    "对单笔不超过1000万元"
-   ],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 8574,
-   "depth": "full",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "f1d71ece52d41e44",
-   "title": "2025文创资金申报指南（附件1-在建扶持类与产业研究类项目申报细则）",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2025-02-27",
-   "year": "2025",
-   "category": "文化创意资金",
-   "noticeType": "申报通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/416156cc-3328-46ad-87ad-1e1816aaeb48.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "在建扶持类与产业研究类项目申报条件及应提交的申报材料如下：",
-   "conditions": [
-    "申报文创资金扶持项目应当同时符合以下条件："
-   ],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2024-01-01"
-   ],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 589,
-   "depth": "full",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "48659d6648afe1bd",
-   "title": "2025文创资金常见问题解答（成果类）",
-   "docNo": "",
-   "issuer": "上海市演出行业协会",
-   "publishDate": "2025-02-27",
-   "year": "2025",
-   "category": "文化创意资金",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/0c31c7bc-576c-403e-8607-395095b36243.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "2025年上海市促进文化创意产业发展专项资金",
-   "conditions": [],
-   "benefits": [
-    "涉及金额：企业申请贴息的单笔贷款不超过1000万元；（含1000万元"
-   ],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2024-01-01"
-   ],
-   "moneyHints": [
-    "企业申请贴息的单笔贷款不超过1000万元",
-    "（含1000万元"
-   ],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 4162,
-   "depth": "full",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "09f176760db77138",
-   "title": "2025文创资金常见问题解答（在建类）",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2025-02-27",
-   "year": "2025",
-   "category": "文化创意资金",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/1985161b-e555-489c-8eca-e2a0d8bb33f7.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "2025年上海市促进文化创意产业发展专项资金",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2024-01-01",
-    "2026-12-31",
-    "2024-12"
-   ],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 2916,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
    "id": "3eda6db69560295b",
    "title": "2025年度上海市促进文化创意产业发展专项资金项目申报指南",
    "docNo": "",
@@ -26027,323 +26086,6 @@
     "文化创意资金"
    ],
    "textChars": 3341,
-   "depth": "full",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "5bf26038a1583e77",
-   "title": "2025年各区文创主管部门联系方式",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2025-02-27",
-   "year": "2025",
-   "category": "文化创意资金",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/6ffeffc4-0cae-4bdf-b236-d57bf43a651f.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "2025年各区文创主管部门联系方式",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 15,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "fdc27f509479cbeb",
-   "title": "2025市文创资金成果资助类项目-新闻出版申请表样表",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2025-02-27",
-   "year": "2025",
-   "category": "文化创意资金",
-   "noticeType": "申报通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/7bbde5ee-531f-4481-802a-280b990751ca.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "2025市文创资金成果资助类项目-新闻出版申请表样表",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 0,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "6cac35b923c7ab8c",
-   "title": "2025市文创资金成果资助类项目-文创金融服务申请表样表",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2025-02-27",
-   "year": "2025",
-   "category": "文化创意资金",
-   "noticeType": "申报通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/fbdf6dce-0d56-435a-888a-f10d60fc3d25.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "2025市文创资金成果资助类项目-文创金融服务申请表样表",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 0,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "587bd95d9f15ed02",
-   "title": "2025市文创资金成果资助类项目--设计创新申请表样表",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2025-02-27",
-   "year": "2025",
-   "category": "文化创意资金",
-   "noticeType": "申报通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/f4e899da-dbff-4c5f-a575-7896886532dd.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "2025市文创资金成果资助类项目--设计创新申请表样表",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 0,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "deb18a80bf041691",
-   "title": "2025市文创资金成果资助类项目--园区楼宇空间申请表样表",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2025-02-27",
-   "year": "2025",
-   "category": "文化创意资金",
-   "noticeType": "申报通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/00ba88da-4290-44ea-84f8-c6f2b6f5bb74.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "2025市文创资金成果资助类项目--园区楼宇空间申请表样表",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 0,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "2e2b367b0d3640bf",
-   "title": "2025市文创资金在建扶持类项目申请表样表",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2025-02-27",
-   "year": "2025",
-   "category": "文化创意资金",
-   "noticeType": "申报通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/56ee5dc7-799e-4363-b2c7-36f791b859af.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "2025市文创资金在建扶持类项目申请表样表",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 0,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "7a0df9dcefeb1c12",
-   "title": "2025市文创资金产业研究类项目申请表样表",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2025-02-27",
-   "year": "2025",
-   "category": "文化创意资金",
-   "noticeType": "申报通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/2e4a57f2-5e00-46ca-a8e6-aa5c60678732.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "2025市文创资金产业研究类项目申请表样表",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 0,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "d607506755ab3593",
-   "title": "2024年度上海市促进文化创意产业发展财政扶持资金项目申报指南.",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2025-02-27",
-   "year": "2025",
-   "category": "文化创意资金",
-   "noticeType": "申报通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/645e3754-3c21-4df8-8fa6-ca1f162f2930.html",
-   "pdfUrls": [
-    "https://cms.odb.sh.cn/shswhcycy/upload/af3922e3-fb26-44d8-ae3d-b63ba6f7a553.pdf",
-    "https://cms.odb.sh.cn/shswhcycy/upload/587543c4-2755-4329-8af5-6852af00b958.pdf"
-   ],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "对演艺、艺术品、电竞、文化消费与文创产品开发、动漫、网络视听、文化服务出口贸易、新闻出版、设计创新、市级文创园区和文创金融服务等具有良好社会效益和经济效益的项目进行成果资助",
-   "conditions": [],
-   "benefits": [
-    "在建扶持类项目重点支持兼具社会效益与经济效益、具有良好发展前景、行业引领、导向意义、自主创新能力、显著竞争优势的文化创意产业项目",
-    "1．支持以要素市场为核心的平台建设类项目",
-    "支持为文化创意产业发展提供信息服务、产业化服务、众创服务等公共服务平台的建设和推广应用",
-    "2．支持以新技术应用为手段，文化创意与相关行业跨界融合、文体旅商统筹联动的各类项目",
-    "坚持改革创新，强化数字赋能，大力发展数字经济，支持融合新模式、新业态、新技术，提升创造力、创新力的数字化项目",
-    "支持文化、体育、旅游和商业领域深度融合项目，创新文体旅商服务平台建设，实现资源共享、优势互补",
-    "支持利用文化创意改善优化消费环境，促进消费产业增品种、提品质、创品牌的项目",
-    "3．支持文化创意领域知识产权开发、保护和利用"
-   ],
-   "materials": [
-    "1.所有材料必须进行网上申报，网上申报提交的附件须为PDF格式，图文清晰可辨，单个文件不超过5M，可提交多个文件",
-    "3.成果资助类项目须提交书面材料两份，封面应有申报单位公章、申请单位意见栏盖公章并由法定代表人签名、须加盖骑缝章",
-    "采用A4纸双面打印，以普通纸质材料作为封面，于左侧胶装成册（书面材料不退还）",
-    "书面材料内容须与网上申报材料内容一致，包含全部附件",
-    "2.市文创办从未授权任何机构或个人代理专项资金申报事宜，请项目单位自主申报项目",
-    "市文创办将严格按照有关标准和程序受理申请",
-    "如有任何机构或个人假借市文创办或市文创办工作人员名义向申报单位收取费用，请知情者向市文创办举报"
-   ],
-   "timeline": [
-    "（1）演艺、艺术品、电竞、文化消费与文创产品开发、动漫、网络视听、文化服务出口贸易项目：2024年3月27日—2024年3月30日上午9:00-11:30、下午13:00-16:30",
-    "徐汇区中山南二路2419号，上海市文化和旅游局（上海市广播电视局、上海市文物局）政务服务中心",
-    "（2）新闻出版、设计创新、文创园区、示范楼宇和空间、文创金融服务项目：2024年3月27日—2024年3月29日上午9:00-11:30、下午13:00-16:30",
-    "静安区常德路800号14号楼",
-    "书面材料须现场递交，过期不予受理，不接受快递、邮寄等方式"
-   ],
-   "timeHints": [
-    "2023-01-01",
-    "2025-12-31",
-    "2024-12-31",
-    "2024-02-06",
-    "2024-03-26",
-    "2024-03-27",
-    "2024-03-30",
-    "2024-03-29"
-   ],
-   "moneyHints": [
-    "单个项目市级资金扶持金额不超过300万元"
-   ],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 5946,
    "depth": "full",
    "isFunding": true,
    "linkOk": true,
@@ -29715,7 +29457,7 @@
    "isFunding": false,
    "linkOk": true,
    "linkNote": "",
-   "pdfOk": false
+   "pdfOk": true
   },
   {
    "id": "8f323f252d196305",
@@ -31779,50 +31521,6 @@
    ],
    "textChars": 485,
    "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "9980743507aa9408",
-   "title": "2024年上海市文化创意产业推进工作会议",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2024-11-15",
-   "year": "2024",
-   "category": "文化创意资金",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/gqwcgz/content/78d6840c-7bfd-468f-aa98-468b5aba5842.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "公告通知",
-   "summary": "5月30日，2024年上海市文化创意产业推进工作会议召开。",
-   "conditions": [],
-   "benefits": [
-    "涉及金额：票房收入超33亿元；上海全市网络游戏产业实现销售收入1450亿元；网络文学产业销售收入逾100亿元"
-   ],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [
-    "票房收入超33亿元",
-    "上海全市网络游戏产业实现销售收入1450亿元",
-    "网络文学产业销售收入逾100亿元",
-    "网络视听相关产业销售收入逾2200亿元",
-    "上海市级文创资金投入近3.3亿元",
-    "成功为360家文创企业放款15.2亿元"
-   ],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 645,
-   "depth": "full",
    "isFunding": true,
    "linkOk": true,
    "linkNote": "",
@@ -36683,7 +36381,7 @@
    "textChars": 448,
    "depth": "basic",
    "isFunding": false,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
    "pdfOk": true
   },
@@ -37651,82 +37349,6 @@
    "pdfOk": true
   },
   {
-   "id": "c34b63d289a2f197",
-   "title": "2024年上海市促进文化创意产业发展财政扶持资金拟支持项目（第二批）公示",
-   "docNo": "",
-   "issuer": "上海市文化和旅游局",
-   "publishDate": "2024-07-10",
-   "year": "2024",
-   "category": "文化创意资金",
-   "noticeType": "公示通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/026f2ab7-772f-4648-85e4-48935eb92ffc.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "为推进本市文化创意产业发展，根据上海市促进文化创意产业发展相关财政扶持资金管理办法和《2024年度上海市促进文化创意产业发展财政扶持资金项目申报指南》，组织开展了2024年上海市促进文化创意产业发展财政扶持资金成果类项目…",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2024-07-10",
-    "2024-07-16"
-   ],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 487,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "f19ebb61fdb1cc60",
-   "title": "2024年上海市促进文化创意产业发展财政扶持资金拟支持项目（第二批）公示",
-   "docNo": "",
-   "issuer": "上海市文化和旅游局",
-   "publishDate": "2024-07-10",
-   "year": "2024",
-   "category": "文化创意资金",
-   "noticeType": "公示通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/xxgk/content/8ee3a19d-bb5e-4d21-bda3-e48442e8ceb3.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "信息公开",
-   "summary": "为推进本市文化创意产业发展，根据上海市促进文化创意产业发展相关财政扶持资金管理办法和《2024年度上海市促进文化创意产业发展财政扶持资金项目申报指南》，组织开展了2024年上海市促进文化创意产业发展财政扶持资金成果类项目…",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2024-07-10",
-    "2024-07-16"
-   ],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 487,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
    "id": "7cff2a99ee221793",
    "title": "上海市知识产权局口头审理公告",
    "docNo": "",
@@ -38148,115 +37770,6 @@
    "pdfOk": true
   },
   {
-   "id": "54d969820883f589",
-   "title": "2024年上海市促进文化创意产业发展财政扶持资金拟支持项目（第一批）公示",
-   "docNo": "",
-   "issuer": "上海市文化创意产业推进领导小组办公室",
-   "publishDate": "2024-06-28",
-   "year": "2024",
-   "category": "文化创意资金",
-   "noticeType": "公示通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/3d1c41b2-a7f0-4a12-86de-bb19d5cd9bd7.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "为推进本市文化创意产业发展，根据上海市促进文化创意产业发展相关财政扶持资金管理办法和《2024年度上海市促进文化创意产业发展财政扶持资金项目申报指南》，我办会同相关部门开展了2024年上海市促进文化创意产业发展财政扶持资…",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2024-06-28"
-   ],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 322,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "6a55ed7f6dd2fa23",
-   "title": "2024年上海市促进文化创意产业发展财政扶持资金拟支持项目（第一批）公示",
-   "docNo": "",
-   "issuer": "上海市文化创意产业推进领导小组办公室",
-   "publishDate": "2024-06-28",
-   "year": "2024",
-   "category": "文化创意资金",
-   "noticeType": "公示通知",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/xxgk/content/84754d9a-a137-4813-9a9c-d861654aad2d.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "信息公开",
-   "summary": "为推进本市文化创意产业发展，根据上海市促进文化创意产业发展相关财政扶持资金管理办法和《2024年度上海市促进文化创意产业发展财政扶持资金项目申报指南》，我办会同相关部门开展了2024年上海市促进文化创意产业发展财政扶持资…",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [
-    "2024-06-28"
-   ],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 322,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "cc0c5cd07e71d839",
-   "title": "“文金惠”文创金融服务方案（2024版）全新上线",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2024-06-27",
-   "year": "2024",
-   "category": "文化创意资金",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/1753215f-f3b2-42e8-99e6-9ace60ad2251.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "全面贯彻落实《国务院关于推进普惠金融高质量发展的实施意见》（国发〔2023〕15号）、《上海市坚持对标改革持续打造国际一流营商环境行动方案》（沪府办发〔2024〕1号）等文件精神，“文金惠”文创金融服务方案（2024版）…",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 802,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
    "id": "6c5eccccc1495f10",
    "title": "关于开展国家《绿色技术推广目录》征集推荐的通知",
    "docNo": "",
@@ -38392,76 +37905,6 @@
    "pdfOk": true
   },
   {
-   "id": "49382409da989375",
-   "title": "第二届“文创上海”创新创业大赛最具价值奖及最具潜力奖名单公布",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2024-06-20",
-   "year": "2024",
-   "category": "文化创意资金",
-   "noticeType": "名单公布",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/4067e79b-6ba2-4f1b-9407-84322915d07a.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "为挖掘和培育更多优质文创企业、项目和人才，有效提升上海文创产业影响力、辐射力和吸引力，由市委宣传部、市经信委、市科委、市人社局共同指导，市文创办主办，市文促会、德必集团、华为云、海通创意联合承办，上海银行战略合作的第二届…",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 357,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "d15560d443a6422d",
-   "title": "第二届“文创上海”创新创业大赛最具价值奖及最具潜力奖名单公布",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2024-06-20",
-   "year": "2024",
-   "category": "文化创意资金",
-   "noticeType": "名单公布",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/xxgk/content/e8eabca2-7af4-478f-a342-eab05edc3c48.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "信息公开",
-   "summary": "为挖掘和培育更多优质文创企业、项目和人才，有效提升上海文创产业影响力、辐射力和吸引力，由市委宣传部、市经信委、市科委、市人社局共同指导，市文创办主办，市文促会、德必集团、华为云、海通创意联合承办，上海银行战略合作的第二届…",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 357,
-   "depth": "basic",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
    "id": "39be9a1b812f5465",
    "title": "关于延长《上海市技术先进型服务企业认定管理办法》有效期的通知",
    "docNo": "沪科规〔2024〕5号",
@@ -38496,80 +37939,6 @@
    "textChars": 415,
    "depth": "basic",
    "isFunding": false,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "444cdeb34b6a93fb",
-   "title": "关于加快本市文化创意产业创新发展的若干意见",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2024-06-20",
-   "year": "2024",
-   "category": "文化创意资金",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/5e29e4b2-b4fd-4d07-902c-d9c40b2ef2f3.html",
-   "pdfUrls": [],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "文化是城市建设的灵魂和根基，是提升城市吸引力、竞争力、影响力和软实力的核心要素。文化创意产业是国民经济和社会发展的重要支柱产业，是推动上海创新驱动发展、经济转型升级的重要动力。为深入贯彻落实党的十九大精神，落实《国家“十…",
-   "conditions": [],
-   "benefits": [
-    "税收优惠相关表述：免征、减按15%、加计扣除、按175%、税率"
-   ],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 13385,
-   "depth": "full",
-   "isFunding": true,
-   "linkOk": true,
-   "linkNote": "",
-   "pdfOk": true
-  },
-  {
-   "id": "776cb109a573dd35",
-   "title": "上海市文化创意产业园区提升发展行动方案（2024-2026）",
-   "docNo": "",
-   "issuer": "",
-   "publishDate": "2024-06-20",
-   "year": "2024",
-   "category": "文化创意资金",
-   "noticeType": "其他",
-   "level": "市级",
-   "district": "",
-   "url": "https://cms.odb.sh.cn/shswhcycy/sjwczx/content/e666e177-5a3a-4c40-9059-bab0057d6be0.html",
-   "pdfUrls": [
-    "https://cms.odb.sh.cn/shswhcycy/upload/ad0f9e45-d8d1-49b2-b972-609537fead29.pdf"
-   ],
-   "attachments": [],
-   "source": "wenchuang",
-   "sourceName": "上海市文化创意产业推进领导小组办公室",
-   "sourceShort": "市文创办",
-   "channel": "市级文创资讯",
-   "summary": "2024-2026文创园区提升方案.pdf",
-   "conditions": [],
-   "benefits": [],
-   "materials": [],
-   "timeline": [],
-   "timeHints": [],
-   "moneyHints": [],
-   "keywords": [
-    "文化创意资金"
-   ],
-   "textChars": 32,
-   "depth": "basic",
-   "isFunding": true,
    "linkOk": true,
    "linkNote": "",
    "pdfOk": true
@@ -83292,7 +82661,7 @@
    "isFunding": false,
    "linkOk": true,
    "linkNote": "",
-   "pdfOk": true
+   "pdfOk": false
   },
   {
    "id": "bbe011eb1ce587dc",
@@ -100454,7 +99823,7 @@
    "isFunding": false,
    "linkOk": true,
    "linkNote": "",
-   "pdfOk": false
+   "pdfOk": true
   },
   {
    "id": "760487d5611a5180",
@@ -111083,7 +110452,7 @@
    "depth": "basic",
    "isFunding": false,
    "linkOk": true,
-   "linkNote": "",
+   "linkNote": "unverified",
    "pdfOk": true
   },
   {
@@ -111118,7 +110487,7 @@
    "depth": "basic",
    "isFunding": false,
    "linkOk": true,
-   "linkNote": "",
+   "linkNote": "unverified",
    "pdfOk": true
   },
   {
@@ -111153,7 +110522,7 @@
    "depth": "basic",
    "isFunding": false,
    "linkOk": true,
-   "linkNote": "",
+   "linkNote": "unverified",
    "pdfOk": true
   },
   {
@@ -111188,7 +110557,7 @@
    "depth": "basic",
    "isFunding": false,
    "linkOk": true,
-   "linkNote": "",
+   "linkNote": "unverified",
    "pdfOk": true
   },
   {
@@ -111223,7 +110592,7 @@
    "depth": "basic",
    "isFunding": false,
    "linkOk": true,
-   "linkNote": "",
+   "linkNote": "unverified",
    "pdfOk": true
   },
   {
@@ -111258,7 +110627,7 @@
    "depth": "basic",
    "isFunding": false,
    "linkOk": true,
-   "linkNote": "",
+   "linkNote": "unverified",
    "pdfOk": true
   },
   {
@@ -111293,7 +110662,7 @@
    "depth": "basic",
    "isFunding": false,
    "linkOk": true,
-   "linkNote": "",
+   "linkNote": "unverified",
    "pdfOk": true
   },
   {
@@ -111329,7 +110698,7 @@
    "depth": "basic",
    "isFunding": true,
    "linkOk": true,
-   "linkNote": "",
+   "linkNote": "unverified",
    "pdfOk": true
   },
   {
@@ -111399,7 +110768,7 @@
    "depth": "basic",
    "isFunding": true,
    "linkOk": true,
-   "linkNote": "",
+   "linkNote": "unverified",
    "pdfOk": true
   },
   {
@@ -111435,7 +110804,7 @@
    "depth": "basic",
    "isFunding": true,
    "linkOk": true,
-   "linkNote": "",
+   "linkNote": "unverified",
    "pdfOk": true
   },
   {
@@ -111470,7 +110839,7 @@
    "depth": "basic",
    "isFunding": false,
    "linkOk": true,
-   "linkNote": "",
+   "linkNote": "unverified",
    "pdfOk": true
   },
   {
@@ -112343,9 +111712,9 @@
    "textChars": 5639,
    "depth": "full",
    "isFunding": false,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
-   "pdfOk": false
+   "pdfOk": true
   },
   {
    "id": "fad70e68e171354d",
@@ -115616,7 +114985,7 @@
    "depth": "basic",
    "isFunding": false,
    "linkOk": true,
-   "linkNote": "",
+   "linkNote": "unverified",
    "pdfOk": true
   },
   {
@@ -115676,7 +115045,7 @@
    "depth": "full",
    "isFunding": false,
    "linkOk": true,
-   "linkNote": "",
+   "linkNote": "unverified",
    "pdfOk": true
   },
   {
@@ -115711,7 +115080,7 @@
    "depth": "basic",
    "isFunding": false,
    "linkOk": true,
-   "linkNote": "",
+   "linkNote": "unverified",
    "pdfOk": true
   },
   {
@@ -115746,7 +115115,7 @@
    "depth": "basic",
    "isFunding": false,
    "linkOk": true,
-   "linkNote": "",
+   "linkNote": "unverified",
    "pdfOk": true
   },
   {
@@ -115781,7 +115150,7 @@
    "depth": "basic",
    "isFunding": false,
    "linkOk": true,
-   "linkNote": "",
+   "linkNote": "unverified",
    "pdfOk": true
   },
   {
@@ -115816,7 +115185,7 @@
    "depth": "basic",
    "isFunding": false,
    "linkOk": true,
-   "linkNote": "",
+   "linkNote": "unverified",
    "pdfOk": true
   },
   {
@@ -115851,7 +115220,7 @@
    "depth": "basic",
    "isFunding": false,
    "linkOk": true,
-   "linkNote": "",
+   "linkNote": "unverified",
    "pdfOk": true
   },
   {
@@ -115895,7 +115264,7 @@
    "depth": "full",
    "isFunding": true,
    "linkOk": true,
-   "linkNote": "",
+   "linkNote": "unverified",
    "pdfOk": true
   },
   {
@@ -115948,7 +115317,7 @@
    "depth": "full",
    "isFunding": true,
    "linkOk": true,
-   "linkNote": "",
+   "linkNote": "unverified",
    "pdfOk": true
   },
   {
@@ -118650,9 +118019,9 @@
    "textChars": 1817,
    "depth": "full",
    "isFunding": false,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
-   "pdfOk": false
+   "pdfOk": true
   },
   {
    "id": "47b8c968bf935461",
@@ -123871,7 +123240,7 @@
    "isFunding": false,
    "linkOk": true,
    "linkNote": "",
-   "pdfOk": false
+   "pdfOk": true
   },
   {
    "id": "a448aeaf4fe1d897",
@@ -123912,7 +123281,7 @@
    "isFunding": true,
    "linkOk": true,
    "linkNote": "",
-   "pdfOk": false
+   "pdfOk": true
   },
   {
    "id": "077c4db546a3ec9c",
@@ -123954,9 +123323,9 @@
    "textChars": 415,
    "depth": "full",
    "isFunding": true,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
-   "pdfOk": false
+   "pdfOk": true
   },
   {
    "id": "45995322210f6d68",
@@ -123998,9 +123367,9 @@
    "textChars": 424,
    "depth": "full",
    "isFunding": true,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
-   "pdfOk": false
+   "pdfOk": true
   },
   {
    "id": "e85eea3dc04b39b3",
@@ -124042,9 +123411,9 @@
    "textChars": 383,
    "depth": "full",
    "isFunding": true,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
-   "pdfOk": false
+   "pdfOk": true
   },
   {
    "id": "622292b9078cc6e0",
@@ -124102,7 +123471,7 @@
    "textChars": 3048,
    "depth": "full",
    "isFunding": false,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
    "pdfOk": true
   },
@@ -124151,7 +123520,7 @@
    "textChars": 861,
    "depth": "full",
    "isFunding": true,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
    "pdfOk": true
   },
@@ -124213,9 +123582,9 @@
    "textChars": 6024,
    "depth": "full",
    "isFunding": false,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
-   "pdfOk": false
+   "pdfOk": true
   },
   {
    "id": "c2f7439e28f05064",
@@ -124258,7 +123627,7 @@
    "textChars": 836,
    "depth": "full",
    "isFunding": true,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
    "pdfOk": true
   },
@@ -124306,7 +123675,7 @@
    "textChars": 639,
    "depth": "full",
    "isFunding": true,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
    "pdfOk": true
   },
@@ -124365,9 +123734,9 @@
    "textChars": 1660,
    "depth": "full",
    "isFunding": false,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
-   "pdfOk": false
+   "pdfOk": true
   },
   {
    "id": "ad09b7f12f497f9d",
@@ -124418,7 +123787,7 @@
    "isFunding": false,
    "linkOk": true,
    "linkNote": "",
-   "pdfOk": false
+   "pdfOk": true
   },
   {
    "id": "ddf8eac4d05b1231",
@@ -124503,9 +123872,9 @@
    "textChars": 542,
    "depth": "full",
    "isFunding": true,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
-   "pdfOk": false
+   "pdfOk": true
   },
   {
    "id": "b2796c35ffdade2b",
@@ -124552,9 +123921,9 @@
    "textChars": 508,
    "depth": "full",
    "isFunding": true,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
-   "pdfOk": false
+   "pdfOk": true
   },
   {
    "id": "445b0558511180e3",
@@ -124604,9 +123973,9 @@
    "textChars": 530,
    "depth": "full",
    "isFunding": true,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
-   "pdfOk": false
+   "pdfOk": true
   },
   {
    "id": "b85c5765d205f8b2",
@@ -135684,7 +135053,7 @@
    "isFunding": false,
    "linkOk": true,
    "linkNote": "",
-   "pdfOk": false
+   "pdfOk": true
   },
   {
    "id": "d0f51545ddcb065f",
@@ -135769,9 +135138,9 @@
    "textChars": 482,
    "depth": "full",
    "isFunding": true,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
-   "pdfOk": false
+   "pdfOk": true
   },
   {
    "id": "562520374243efc2",
@@ -135814,9 +135183,9 @@
    "textChars": 520,
    "depth": "full",
    "isFunding": true,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
-   "pdfOk": false
+   "pdfOk": true
   },
   {
    "id": "82316e44777c3868",
@@ -135864,7 +135233,7 @@
    "isFunding": false,
    "linkOk": true,
    "linkNote": "",
-   "pdfOk": false
+   "pdfOk": true
   },
   {
    "id": "72784ef383a1eb5e",
@@ -135909,9 +135278,9 @@
    "textChars": 573,
    "depth": "full",
    "isFunding": true,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
-   "pdfOk": false
+   "pdfOk": true
   },
   {
    "id": "0e64e9b8a23ac271",
@@ -135972,7 +135341,7 @@
    "isFunding": true,
    "linkOk": true,
    "linkNote": "",
-   "pdfOk": false
+   "pdfOk": true
   },
   {
    "id": "52a1335d5b863771",
@@ -136021,7 +135390,7 @@
    "isFunding": false,
    "linkOk": true,
    "linkNote": "",
-   "pdfOk": false
+   "pdfOk": true
   },
   {
    "id": "3fd084b3e9f209a5",
@@ -136061,7 +135430,7 @@
    "isFunding": true,
    "linkOk": true,
    "linkNote": "",
-   "pdfOk": false
+   "pdfOk": true
   },
   {
    "id": "2a1cac7ab40209cb",
@@ -136692,7 +136061,7 @@
    "textChars": 0,
    "depth": "basic",
    "isFunding": false,
-   "linkOk": false,
+   "linkOk": true,
    "linkNote": "",
    "pdfOk": true
   },
@@ -136798,7 +136167,7 @@
    "depth": "basic",
    "isFunding": false,
    "linkOk": true,
-   "linkNote": "",
+   "linkNote": "unverified",
    "pdfOk": true
   },
   {
