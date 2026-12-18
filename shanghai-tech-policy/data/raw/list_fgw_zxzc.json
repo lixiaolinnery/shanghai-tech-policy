@@ -1,8 +1,29 @@
 {
  "source": "shgov",
  "channel": "发改委最新政策",
- "count": 3088,
+ "count": 3091,
  "items": [
+  {
+   "title": "关于下达本市2026年节能降碳减排专项资金和超长期特别国债资金安排计划（第二十二批）的通知",
+   "date": "2026-12-18",
+   "url": "https://fgw.sh.gov.cn/fgw_zyjyhhjbh/20261218/5470e2f4bfdf4601bda5c619cbebfafb.html",
+   "source": "shgov",
+   "channel": "发改委最新政策"
+  },
+  {
+   "title": "关于印发《上海市零碳园区建设名单（第一批）》的通知",
+   "date": "2026-12-18",
+   "url": "https://fgw.sh.gov.cn/fgw_zyjyhhjbh/20261218/2489f2f42c7b4692b7db46ce15936201.html",
+   "source": "shgov",
+   "channel": "发改委最新政策"
+  },
+  {
+   "title": "12月上旬，我市主副食品价格平稳",
+   "date": "2026-12-11",
+   "url": "https://fgw.sh.gov.cn/fgw_gzdt/20261211/c752caf7b4f64b559bd92e46b4b535b9.html",
+   "source": "shgov",
+   "channel": "发改委最新政策"
+  },
   {
    "title": "关于下达本市2026年节能降碳减排专项资金和超长期特别国债资金安排计划（第二十一批）的通知",
    "date": "2026-12-08",
