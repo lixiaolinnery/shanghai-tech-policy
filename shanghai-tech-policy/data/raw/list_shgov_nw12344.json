@@ -1,8 +1,29 @@
 {
  "source": "shgov",
  "channel": "市政府文件",
- "count": 4227,
+ "count": 4230,
  "items": [
+  {
+   "title": "上海市人民政府关于修改和废止部分市政府规章的决定",
+   "date": "2026-12-18",
+   "url": "https://www.shanghai.gov.cn/nw12344/20261218/a31ccf4778db4b8e8186679a0c4a9190.html",
+   "source": "shgov",
+   "channel": "市政府文件"
+  },
+  {
+   "title": "上海市化学工业区管理办法",
+   "date": "2026-12-18",
+   "url": "https://www.shanghai.gov.cn/nw12344/20261218/3b6ae1af7bfc43c893458c3e93d0b2bb.html",
+   "source": "shgov",
+   "channel": "市政府文件"
+  },
+  {
+   "title": "上海市人民政府关于由上海化学工业区管理委员会接受委托实施一批行政权力事项的决定",
+   "date": "2026-12-18",
+   "url": "https://www.shanghai.gov.cn/nw12344/20261218/1eecdb49a0d9402c928005c237f56a03.html",
+   "source": "shgov",
+   "channel": "市政府文件"
+  },
   {
    "title": "上海市人民政府外聘法律顾问及法律专家库成员选聘公告",
    "date": "2026-12-16",
