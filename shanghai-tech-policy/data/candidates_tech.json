@@ -847,6 +847,28 @@
   "techRelevant": true
  },
  {
+  "title": "2026年上海市专精特新中小企业名单（第三批）公示",
+  "publishDate": "2026-12-14",
+  "year": "2026",
+  "url": "https://www.sheitc.sh.gov.cn/gg/20261214/c7e61bfcd77a43d5a4ce813ce0ccfd5f.html",
+  "source": "sheitc",
+  "channel": "cyfz",
+  "category": "专精特新中小企业",
+  "noticeType": "公示通知",
+  "techRelevant": true
+ },
+ {
+  "title": "2026年上海市制造业单项冠军企业名单公示",
+  "publishDate": "2026-12-11",
+  "year": "2026",
+  "url": "https://www.sheitc.sh.gov.cn/gg/20261211/f1889f69ec7c4a5d894d83079ebabc6f.html",
+  "source": "sheitc",
+  "channel": "cyfz",
+  "category": "制造业单项冠军",
+  "noticeType": "公示通知",
+  "techRelevant": true
+ },
+ {
   "title": "上海市经济和信息化委员会关于发布《2026年上海市网络安全产业创新攻关成果目录》的通知",
   "publishDate": "2026-12-04",
   "year": "2026",
@@ -1812,28 +1834,6 @@
   "channel": "cyfz",
   "category": "科普与科学传播",
   "noticeType": "其他",
-  "techRelevant": true
- },
- {
-  "title": "2026年上海市专精特新中小企业名单（第三批）公示",
-  "publishDate": "2026-12-14",
-  "year": "2026",
-  "url": "https://www.sheitc.sh.gov.cn/gg/20261214/c7e61bfcd77a43d5a4ce813ce0ccfd5f.html",
-  "source": "sheitc",
-  "channel": "gg",
-  "category": "专精特新中小企业",
-  "noticeType": "公示通知",
-  "techRelevant": true
- },
- {
-  "title": "2026年上海市制造业单项冠军企业名单公示",
-  "publishDate": "2026-12-11",
-  "year": "2026",
-  "url": "https://www.sheitc.sh.gov.cn/gg/20261211/f1889f69ec7c4a5d894d83079ebabc6f.html",
-  "source": "sheitc",
-  "channel": "gg",
-  "category": "制造业单项冠军",
-  "noticeType": "公示通知",
   "techRelevant": true
  },
  {
