@@ -11,6 +11,7 @@ window.scrollTo = () => {};
 
 // 手动注入脚本（模拟浏览器按顺序加载）
 window.eval(fs.readFileSync(path.join(ROOT, 'data', 'policies.js'), 'utf8'));
+window.eval(fs.readFileSync(path.join(ROOT, 'data', 'incentives.js'), 'utf8'));
 window.eval(fs.readFileSync(path.join(ROOT, 'assets', 'app.js'), 'utf8'));
 
 let pass = 0, fail = 0;
@@ -44,9 +45,10 @@ $$('#resultbar .lvbtn').find(function (b) { return b.textContent.indexOf('仅区
 const distCards = $$('#list .card');
 ok('仅区级后仍有卡片', distCards.length > 0, distCards.length);
 ok('仅区级后卡片全部是区级',
-   D.policies.filter(function (p) {
-     return distCards.some(function (c) { return c.querySelector('h3').textContent === p.title; });
-   }).every(function (p) { return p.level === '区级'; }));
+   distCards.every(function (c) {
+     var t = c.querySelector('h3').textContent;
+     return D.policies.some(function (p) { return p.title === t && p.level === '区级'; });
+   }));
 ok('仅区级时按钮高亮',
    $$('#resultbar .lvbtn.on').length === 1 &&
    $$('#resultbar .lvbtn.on')[0].textContent.indexOf('仅区级') >= 0);
@@ -220,8 +222,7 @@ ok('区级筛选出记录', qjCards.length > 0, qjCards.length);
 ok('区级筛选结果确实都是区级',
    qjCards.every(c => {
      const t = c.querySelector('h3').textContent;
-     const p = D.policies.find(x => x.title === t);
-     return p && p.level === '区级';
+     return D.policies.some(x => x.title === t && x.level === '区级');
    }),
    qjCards.length + ' 张卡片');
 lv.value = '市级';
@@ -230,6 +231,28 @@ await tick(60);
 ok('市级筛选有结果', $$('#list .card').length > 0, $$('#list .card').length);
 $('#reset').dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
 await tick(60);
+
+console.log('\n== 5d. 项目一览 ==');
+const ovTab = $$('#tabs .tab').find(b => b.dataset.tab === 'overview');
+ok('存在项目一览标签', !!ovTab && ovTab.textContent.indexOf('项目一览') >= 0);
+ovTab.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+await tick(80);
+ok('项目一览隐藏政策筛选栏', $('#filters').style.display === 'none' && $('#yearbar').style.display === 'none');
+ok('补贴对照表已渲染', $$('#list .ov-subsidy tbody tr').length >= 19, $$('#list .ov-subsidy tbody tr').length);
+ok('补贴表含张江核心园/分园/临港',
+   ['张江核心园', '张江分园', '临港新片区'].every(d => $('#list .ov-subsidy').textContent.indexOf(d) >= 0));
+ok('企业技术中心表含市级与区级',
+   !!$('#ov-tech .ov-city') && $$('#ov-tech tbody tr').length >= 17, $$('#ov-tech tbody tr').length);
+ok('表格无 undefined 字样', $('#list').innerHTML.indexOf('undefined') < 0);
+const ovSel = $('#ov-dist');
+ok('存在只看区域下拉', !!ovSel);
+ovSel.value = '浦东新区';
+ovSel.dispatchEvent(new window.Event('change', { bubbles: true }));
+await tick(80);
+ok('按区域过滤后补贴表只剩浦东',
+   $$('#list .ov-subsidy tbody tr').length === 1 && $('#list .ov-subsidy tbody').textContent.indexOf('浦东新区') >= 0);
+ok('按区域过滤后技术中心表含市级和浦东',
+   $$('#ov-tech tbody tr').length === 2 && $('#ov-tech').textContent.indexOf('浦东新区') >= 0);
 
 console.log('\n== 6. 数据完整性 ==');
 ok('每条都有标题', D.policies.every(p => p.title));
