@@ -120,7 +120,8 @@ def stage_site():
         if os.path.exists(src):
             shutil.copy2(src, staging)
     for rel in ["assets/style.css", "assets/app.js",
-                "data/policies.js", "data/policies.json"]:
+                "data/policies.js", "data/policies.json",
+                "data/incentives.js"]:
         src = os.path.join(ROOT, rel)
         if os.path.exists(src):
             shutil.copy2(src, os.path.join(staging, rel))
