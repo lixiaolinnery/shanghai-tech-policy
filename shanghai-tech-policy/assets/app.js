@@ -14,10 +14,11 @@
     { k: 'fund', label: '补贴与资金', fund: true },
     { k: 'proj', label: '立项与评价', nt: '立项与评价通知' },
     { k: 'list', label: '名单公布', nt: '名单公布' },
-    { k: 'guide', label: '申报条件与好处', nt: null }
+    { k: 'guide', label: '申报条件与好处', nt: null },
+    { k: 'overview', label: '项目一览', nt: null }
   ];
 
-  var state = { tab: 'all', q: '', cat: '', level: '', year: '', src: '', issuer: '',
+  var state = { tab: 'all', q: '', cat: '', level: '', year: '', src: '', issuer: '', ovd: '',
     shownMain: 0, shownDist: 0,
                 shown: 40, fcollapsed: true };
   var PAGE = 40;
@@ -58,6 +59,9 @@
 
   function buildTabs() {
     $('#tabs').innerHTML = TABS.map(function (t) {
+      if (t.k === 'overview') {
+        return '<button class="tab" data-tab="' + t.k + '">' + esc(t.label) + '</button>';
+      }
       var n = t.k === 'guide' ? GUIDES.length : countOf(t);
       return '<button class="tab" data-tab="' + t.k + '">' + esc(t.label) +
         '<span class="n">' + n + '</span></button>';
@@ -289,6 +293,100 @@
     })[0] || null;
   }
 
+  /* ---------------- 项目一览 ---------------- */
+  function condList(arr) {
+    if (!arr || !arr.length) return '<span class="ov-na">不明</span>';
+    var items = arr.map(function (c) {
+      var t = typeof c === 'string' ? c : (c.text || c.condition || '');
+      var n = (c && !Array.isArray(c) && c.note) ? '<span class="ov-sub">' + esc(c.note) + '</span>' : '';
+      return '<li>' + esc(t) + n + '</li>';
+    }).join('');
+    return '<ul class="ov-conds">' + items + '</ul>';
+  }
+  function ovVal(v) {
+    if (v == null || v === '') return '<span class="ov-na">不明</span>';
+    if (/^(无|—|-)$/.test(String(v).trim())) return '<span class="ov-none">无</span>';
+    return esc(v);
+  }
+  function ovLink(s) {
+    if (!s) return '';
+    if (typeof s === 'string') return esc(s);
+    var out = '';
+    if (s.name) out += esc(s.name);
+    if (s.url) out += (out ? ' · ' : '') + '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">原文 ↗</a>';
+    if (s.note) out += '<span class="ov-sub">' + esc(s.note) + '</span>';
+    return out || '<span class="ov-na">不明</span>';
+  }
+  function renderOverview() {
+    var O = window.__INCENTIVES_DATA__ || {};
+    var bar = $('#resultbar');
+    if (!O.subsidy && !O.techcenter && !O.jiigai) {
+      bar.innerHTML = '';
+      $('#list').innerHTML = '<div class="empty"><b>项目一览数据未加载</b>请先生成 data/incentives.js。</div>';
+      return;
+    }
+    function tcond(row) {
+      var cond = row.conditions || row.cond || [];
+      var sub = row.subsidy != null ? row.subsidy : (row.reward != null ? row.reward : '');
+      var note = row.note ? '<div class="ov-sub">' + esc(row.note) + '</div>' : '';
+      return '<td>' + condList(cond) + note + '</td><td>' + ovVal(sub) +
+        (row.subsidyNote ? '<span class="ov-sub">' + esc(row.subsidyNote) + '</span>' : '') + '</td><td>' + ovLink(row.source) + '</td>';
+    }
+    function tblTech(T, title, id) {
+      if (!T) return '<section class="ov-sec"><h3>' + title + '</h3><p class="ov-muted">该项数据暂未整理。</p></section>';
+      var city = T.city || T['市级'] || null;
+      var ds = T.districts || [];
+      var head = '<div class="ov-scroll"><table class="ov-table" id="' + id + '"><thead><tr>' +
+        '<th>区域</th><th>申报条件</th><th>补贴 / 奖励（万元）</th><th>依据</th></tr></thead><tbody>';
+      if (city) head += '<tr class="ov-city"><td>上海市级</td>' + tcond(city) + '</tr>';
+      ds.forEach(function (r) {
+        var nm = r.d || r.name;
+        if (state.ovd && nm !== state.ovd) return;
+        head += '<tr' + (state.ovd === nm ? ' class="ov-hit"' : '') + '><td>' + esc(nm) + '</td>' + tcond(r) + '</tr>';
+      });
+      head += '</tbody></table></div>';
+      return '<section class="ov-sec"><h3>' + title + '</h3>' + head +
+        (T.note ? '<p class="ov-muted">' + esc(T.note) + '</p>' : '') + '</section>';
+    }
+    var S = O.subsidy;
+    var dists = [];
+    function addD(x) { if (x && dists.indexOf(x) < 0) dists.push(x); }
+    (S ? S.rows || [] : []).forEach(function (r) { addD(r.d); });
+    [O.techcenter, O.jiigai].forEach(function (T) {
+      if (!T) return;
+      (T.districts || []).forEach(function (r) { addD(r.d || r.name); });
+    });
+    var h = '<div class="ov">';
+    h += '<div class="ov-top"><div><h2>项目一览</h2><p class="ov-muted">整理时间 ' + esc(O.updatedAt || '—') +
+      '。表中金额为第三方机构依据公开政策整理的参考值（口径可能为最高、一次性或分年拨付）；有效期、申报条件以官方原文为准，查不到的写「不明」。</p></div>' +
+      '<label class="ov-filter">只看区域：<select id="ov-dist"><option value="">全部区域</option>' +
+      dists.map(function (d) { return '<option value="' + esc(d) + '"' + (state.ovd === d ? ' selected' : '') + '>' + esc(d) + '</option>'; }).join('') +
+      '</select></label></div>';
+    if (S) {
+      var cols = S.columns || ['区域', '高新技术企业（首次 / 复审）', '创新型中小企业', '专精特新中小企业（首次 / 复核）', '专精特新小巨人（首次 / 复核）'];
+      h += '<section class="ov-sec"><h3>一、梯度培育认定奖励一览（' + esc(S.unit || '万元') + '）</h3><div class="ov-scroll"><table class="ov-table ov-subsidy"><thead><tr>' +
+        cols.map(function (c) { return '<th>' + esc(c) + '</th>'; }).join('') + '</tr></thead><tbody>';
+      (S.rows || []).forEach(function (r) {
+        if (state.ovd && r.d !== state.ovd) return;
+        h += '<tr' + (state.ovd === r.d ? ' class="ov-hit"' : '') + '><td><b>' + esc(r.d) + '</b></td><td>' + ovVal(r.g) +
+          '</td><td>' + ovVal(r.c) + '</td><td>' + ovVal(r.z) + '</td><td>' + ovVal(r.x) +
+          (r.note ? '<div class="ov-sub">' + esc(r.note) + '</div>' : '') + '</td></tr>';
+      });
+      h += '</tbody></table></div><p class="ov-muted">注：高企「复审」即重新认定；张江核心园/张江分园为园区专项，临港新片区为特殊区域，按注册地对应口径享受，与普适区级政策是否叠加以最新文件为准。</p></section>';
+    }
+    h += tblTech(O.techcenter, '二、企业技术中心（市级 / 各区条件与补贴）', 'ov-tech');
+    h += tblTech(O.jiigai, '三、技术改造（市级 / 各区条件与补贴）', 'ov-jiigai');
+    if (O.sources && O.sources.length) {
+      h += '<section class="ov-sec"><h3>数据来源（第三方整理，供参考）</h3><ul class="ov-src">' + O.sources.map(function (s) {
+        return '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + '</a>' +
+          (s.date ? ' <span class="ov-muted">（' + esc(s.date) + '）</span>' : '') + '</li>';
+      }).join('') + '</ul></section>';
+    }
+    h += '</div>';
+    bar.innerHTML = '<div class="cnt">各区补贴与条件速查，覆盖 <b>' + dists.length + '</b> 个区域。</div>';
+    $('#list').innerHTML = h;
+  }
+
   /* ---------------- 详情抽屉 ---------------- */
   function openDetail(x) {
     var h = [];
@@ -420,11 +518,12 @@
 
   function render() {
     var isGuide = state.tab === 'guide';
+    var isSpecial = isGuide || state.tab === 'overview';
     // 窄屏收起时把整个筛选控件区藏起来，只留折叠条
     var collapsed = isMobile() && state.fcollapsed;
-    $('#filters').style.display = (isGuide || collapsed) ? 'none' : 'flex';
-    $('#yearbar').style.display = (isGuide || collapsed) ? 'none' : 'flex';
-    $('#filterBar').style.display = isGuide ? 'none' : '';
+    $('#filters').style.display = (isSpecial || collapsed) ? 'none' : 'flex';
+    $('#yearbar').style.display = (isSpecial || collapsed) ? 'none' : 'flex';
+    $('#filterBar').style.display = isSpecial ? 'none' : '';
     var tg = $('#filterToggle');
     if (tg) {
       tg.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
@@ -434,6 +533,7 @@
     buildYearBar();
     $$('.tab').forEach(function (b) { b.classList.toggle('on', b.dataset.tab === state.tab); });
     if (isGuide) { renderGuides(); return; }
+    if (state.tab === 'overview') { renderOverview(); return; }
     renderList();
   }
 
@@ -475,6 +575,12 @@
       var list = currentList();
       var x = list[+c.dataset.i];
       if (x) openDetail(x);
+    });
+    $('#list').addEventListener('change', function (e) {
+      if (e.target && e.target.id === 'ov-dist') {
+        state.ovd = e.target.value;
+        renderOverview();
+      }
     });
     $('#resultbar').addEventListener('click', function (e) {
       var lv = e.target.closest('.lvbtn');
