@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-23 09:31",
-  "total": 3199,
+  "generatedAt": "2026-12-23 12:08",
+  "total": 3203,
   "years": [
    "2015",
    "2016",
@@ -88,12 +88,185 @@
    "静安区人民政府/科委",
    "黄浦区人民政府/科委"
   ],
-  "deepCount": 1019,
-  "pdfCount": 1875,
-  "docNoCount": 1170,
+  "deepCount": 1020,
+  "pdfCount": 1879,
+  "docNoCount": 1172,
   "missingDetail": 0
  },
  "policies": [
+  {
+   "id": "af8231023b45f95c",
+   "title": "关于上海市2026年第十批入库科技型中小企业的公告",
+   "docNo": "",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-12-23",
+   "year": "2026",
+   "category": "科技型中小企业",
+   "noticeType": "名单公布",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261223/e3b423aaef5d457da0729b02d96bb8d4.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/70/70d056c534cc48b4ba5e03698342d12f/9e115b0f8df736b4fb085aadc1082124.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "通知告示",
+   "summary": "依据《科技型中小企业评价办法》（国科发政〔2017〕115号）和《科技型中小企业评价服务工作指引》（国科火字〔2022〕67号）要求，上海市2026年第十批5528家拟入库企业已在“全国科技型中小企业信息服务平台”及“上…",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-22"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "科技型中小企业"
+   ],
+   "textChars": 317,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "b2da77051306a881",
+   "title": "上海市经济和信息化委员会关于印发《上海市关于加快人工智能驱动创新创业生态建设的若干措施》的通知",
+   "docNo": "沪经信企〔2026〕770号",
+   "issuer": "上海市经济和信息化委员会",
+   "publishDate": "2026-12-23",
+   "year": "2026",
+   "category": "其他科技政策",
+   "noticeType": "政策红头文件",
+   "level": "市级",
+   "district": "",
+   "url": "https://www.sheitc.sh.gov.cn/cyfz/20261223/f35d9aaa7f674dc784cce4730cb74d3a.html",
+   "pdfUrls": [
+    "https://www.sheitc.sh.gov.cn/cmsres/8b/8b514511e5c448d6bb2004361b6da7cd/8a8c5fa491159bac9b2bbc6183256fbf.pdf"
+   ],
+   "attachments": [
+    {
+     "name": "附件：上海市关于加快人工智能驱动创新创业生态建设的若干措施.doc",
+     "url": "https://www.sheitc.sh.gov.cn/cmsres/77/771d8ccfd02a4c17bc953d75426e930a/4161f5ed8e57d6a6c11919ca23cf55ee.doc"
+    }
+   ],
+   "source": "sheitc",
+   "sourceName": "上海市经济和信息化委员会",
+   "sourceShort": "市经信委",
+   "channel": "cyfz",
+   "summary": "经市政府常务会议同意，现将《上海市关于加快人工智能驱动创新创业生态建设的若干措施》印发给你们，请认真按照执行。",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-03",
+    "2017-12-25"
+   ],
+   "moneyHints": [],
+   "keywords": [],
+   "textChars": 401,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "d7ab6dd597452788",
+   "title": "上海市经济信息化委关于开展2026年国家级制造业单项冠军企业遴选认定和复核评价工作的通知",
+   "docNo": "沪经信企〔2026〕824号",
+   "issuer": "",
+   "publishDate": "2026-12-23",
+   "year": "2026",
+   "category": "制造业单项冠军",
+   "noticeType": "申报通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://www.sheitc.sh.gov.cn/cyfz/20261223/ceca56b9c4f14858aaa0871440018e91.html",
+   "pdfUrls": [
+    "https://www.sheitc.sh.gov.cn/cmsres/12/12ce4a68ac9740b0a86104d1c781a033/2e11004b9cace373cb9d4c146cca82e1.pdf"
+   ],
+   "attachments": [
+    {
+     "name": "附件：沪经信企〔2026〕824号附件.doc",
+     "url": "https://www.sheitc.sh.gov.cn/cmsres/3e/3ed066958ce44250a55581637843ac02/54d40fe91ea6cf2e89cb31c968bbf676.doc"
+    }
+   ],
+   "source": "sheitc",
+   "sourceName": "上海市经济和信息化委员会",
+   "sourceShort": "市经信委",
+   "channel": "cyfz",
+   "summary": "各区经委（商务委）、科经委、新型工业化推进办公室，临港管委会、化工区管委会、长兴岛管委会：",
+   "conditions": [
+    "2.2022年认定的第七批及通过复核的第一批和第四批制造业单项冠军企业、2024年认定的第八批及通过复核的第二批和第五批制造业单项冠军企业，须参加复核评价工作，对于未提交复核申请的企业将依据《管理办法》撤销认定",
+    "3.为完善优质企业梯度培育体系，支持专精特新“小巨人”企业成长为制造业单项冠军企业，对于近3年平均主营业务收入未达到4亿元但属于有效期内的专精特新“小巨人”企业，可以申请制造业单项冠军企业"
+   ],
+   "benefits": [
+    "涉及金额：对于近3年平均主营业务收入未达到4亿元"
+   ],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2027-01-29",
+    "2027-02-17",
+    "2026-12-21",
+    "2017-12-25"
+   ],
+   "moneyHints": [
+    "对于近3年平均主营业务收入未达到4亿元"
+   ],
+   "keywords": [
+    "制造业单项冠军"
+   ],
+   "textChars": 1806,
+   "depth": "full",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "2d5604ff117a66f0",
+   "title": "上海市人民政府办公厅印发《上海市关于加快人工智能驱动创新创业生态建设的实施意见》的通知",
+   "docNo": "",
+   "issuer": "上海市人民政府办公厅",
+   "publishDate": "2026-12-23",
+   "year": "2026",
+   "category": "其他科技政策",
+   "noticeType": "政策红头文件",
+   "level": "市级",
+   "district": "",
+   "url": "https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html",
+   "pdfUrls": [
+    "https://www.shanghai.gov.cn/cmsres/4f/4ff4182737eb4e07877cfc28a4abddbe/f500aa5ab5889c506300a2fe75fb96a7.pdf"
+   ],
+   "attachments": [],
+   "source": "shgov",
+   "sourceName": "上海市人民政府",
+   "sourceShort": "市政府",
+   "channel": "市政府文件",
+   "summary": "印发日期：2026-12-21 发布日期：2026-12-23 沪府办〔2026〕26号",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-18"
+   ],
+   "moneyHints": [],
+   "keywords": [],
+   "textChars": 3362,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
   {
    "id": "db37b50d66c97aad",
    "title": "关于下达2026年度第二批科技金融保费补贴经费的通知",

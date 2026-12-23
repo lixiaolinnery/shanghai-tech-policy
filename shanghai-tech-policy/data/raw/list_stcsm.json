@@ -1,8 +1,15 @@
 {
  "source": "stcsm",
  "channel": "通知告示",
- "count": 3473,
+ "count": 3474,
  "items": [
+  {
+   "title": "关于上海市2026年第十批入库科技型中小企业的公告",
+   "date": "2026-12-23",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261223/e3b423aaef5d457da0729b02d96bb8d4.html",
+   "source": "stcsm",
+   "channel": "通知告示"
+  },
   {
    "title": "关于印发《上海市生物医药产业“十五五”急需紧缺人才目录》的通知",
    "date": "2026-12-16",

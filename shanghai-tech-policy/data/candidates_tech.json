@@ -847,6 +847,28 @@
   "techRelevant": true
  },
  {
+  "title": "上海市经济信息化委关于开展2026年国家级制造业单项冠军企业遴选认定和复核评价工作的通知",
+  "publishDate": "2026-12-23",
+  "year": "2026",
+  "url": "https://www.sheitc.sh.gov.cn/cyfz/20261223/ceca56b9c4f14858aaa0871440018e91.html",
+  "source": "sheitc",
+  "channel": "cyfz",
+  "category": "制造业单项冠军",
+  "noticeType": "申报通知",
+  "techRelevant": true
+ },
+ {
+  "title": "上海市经济和信息化委员会关于印发《上海市关于加快人工智能驱动创新创业生态建设的若干措施》的通知",
+  "publishDate": "2026-12-23",
+  "year": "2026",
+  "url": "https://www.sheitc.sh.gov.cn/cyfz/20261223/f35d9aaa7f674dc784cce4730cb74d3a.html",
+  "source": "sheitc",
+  "channel": "cyfz",
+  "category": "其他科技政策",
+  "noticeType": "政策红头文件",
+  "techRelevant": true
+ },
+ {
   "title": "2026年上海市专精特新中小企业名单（第三批）公示",
   "publishDate": "2026-12-14",
   "year": "2026",
@@ -3946,6 +3968,17 @@
   "channel": "zxxx",
   "category": "企业技术中心",
   "noticeType": "其他",
+  "techRelevant": true
+ },
+ {
+  "title": "上海市人民政府办公厅印发《上海市关于加快人工智能驱动创新创业生态建设的实施意见》的通知",
+  "publishDate": "2026-12-23",
+  "year": "2026",
+  "url": "https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html",
+  "source": "shgov",
+  "channel": "市政府文件",
+  "category": "其他科技政策",
+  "noticeType": "政策红头文件",
   "techRelevant": true
  },
  {
@@ -13241,6 +13274,17 @@
   "channel": "通知公告",
   "category": "知识产权",
   "noticeType": "政策红头文件",
+  "techRelevant": true
+ },
+ {
+  "title": "关于上海市2026年第十批入库科技型中小企业的公告",
+  "publishDate": "2026-12-23",
+  "year": "2026",
+  "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20261223/e3b423aaef5d457da0729b02d96bb8d4.html",
+  "source": "stcsm",
+  "channel": "通知告示",
+  "category": "科技型中小企业",
+  "noticeType": "名单公布",
   "techRelevant": true
  },
  {
