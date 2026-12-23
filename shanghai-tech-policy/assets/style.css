@@ -309,3 +309,34 @@ select{font-family:inherit;line-height:1.5;height:38px;padding:0 11px}
   .lvbtn{padding:6px 10px}
   #reset{margin-top:2px}
 }
+
+/* ============ 项目一览 ============ */
+.ov{max-width:1400px;margin:0 auto}
+.ov-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.ov-top h2{margin:0 0 6px;font-size:19px}
+.ov-muted{color:var(--ink-3);font-size:12px;line-height:1.65;margin:6px 0}
+.ov-filter{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--ink-2);white-space:nowrap}
+.ov-filter select{height:34px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:#fff;font-family:inherit;font-size:13px}
+.ov-sec{margin-bottom:18px}
+.ov-sec h3{margin:0 0 8px;font-size:15px;color:var(--ink)}
+.ov-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:10px;background:#fff;box-shadow:var(--shadow)}
+.ov-table{border-collapse:collapse;width:100%;min-width:900px;font-size:12.5px;line-height:1.55}
+.ov-table th,.ov-table td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.ov-table th{background:#f7f8fa;color:var(--ink-2);font-weight:600;white-space:nowrap;position:sticky;top:0}
+.ov-table tbody tr:last-child td{border-bottom:0}
+.ov-table tbody tr:nth-child(even){background:#fcfcfd}
+.ov-table td:first-child{white-space:nowrap;color:var(--ink);font-weight:600;background:#fff;position:sticky;left:0;border-right:1px solid var(--line);z-index:1}
+.ov-table tr.ov-city td{background:#fdf7ee}
+.ov-table tr.ov-hit td{background:#fdf2f2}
+.ov-table a{word-break:break-all}
+.ov-conds{margin:0;padding-left:16px}
+.ov-conds li{margin:0 0 3px}
+.ov-conds li:last-child{margin-bottom:0}
+.ov-sub{display:block;color:var(--ink-3);font-size:11.5px;line-height:1.5;margin-top:3px}
+.ov-na{color:var(--purple);font-weight:600}
+.ov-none{color:var(--ink-3)}
+.ov-src{margin:0;padding-left:18px;font-size:12.5px;line-height:1.8}
+@media(max-width:640px){
+  .ov-table{min-width:820px;font-size:12px}
+  .ov-top h2{font-size:17px}
+}
