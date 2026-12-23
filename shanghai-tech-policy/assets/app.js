@@ -6,6 +6,7 @@
   var GUIDES = D.guides || [];
 
   var TABS = [
+    { k: 'overview', label: '项目补贴及申报条件一览', nt: null },
     { k: 'all', label: '全部政策', nt: null },
     { k: 'doc', label: '政策红头文件', nt: '政策红头文件' },
     { k: 'apply', label: '申报通知', nt: '申报通知' },
@@ -14,8 +15,7 @@
     { k: 'fund', label: '补贴与资金', fund: true },
     { k: 'proj', label: '立项与评价', nt: '立项与评价通知' },
     { k: 'list', label: '名单公布', nt: '名单公布' },
-    { k: 'guide', label: '申报条件与好处', nt: null },
-    { k: 'overview', label: '项目一览', nt: null }
+    { k: 'guide', label: '申报条件与好处', nt: null }
   ];
 
   var state = { tab: 'all', q: '', cat: '', level: '', year: '', src: '', issuer: '', ovd: '',
@@ -357,7 +357,7 @@
       (T.districts || []).forEach(function (r) { addD(r.d || r.name); });
     });
     var h = '<div class="ov">';
-    h += '<div class="ov-top"><div><h2>项目一览</h2><p class="ov-muted">整理时间 ' + esc(O.updatedAt || '—') +
+    h += '<div class="ov-top"><div><h2>项目补贴及申报条件一览</h2><p class="ov-muted">整理时间 ' + esc(O.updatedAt || '—') +
       '。表中金额为第三方机构依据公开政策整理的参考值（口径可能为最高、一次性或分年拨付）；有效期、申报条件以官方原文为准，查不到的写「不明」。</p></div>' +
       '<label class="ov-filter">只看区域：<select id="ov-dist"><option value="">全部区域</option>' +
       dists.map(function (d) { return '<option value="' + esc(d) + '"' + (state.ovd === d ? ' selected' : '') + '>' + esc(d) + '</option>'; }).join('') +
@@ -538,6 +538,11 @@
   }
 
   function bind() {
+    var bo = $('#btnOverview');
+    if (bo) bo.addEventListener('click', function () {
+      state.tab = 'overview'; state.shown = PAGE; render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
     $('#tabs').addEventListener('click', function (e) {
       var b = e.target.closest('.tab');
       if (!b) return;
