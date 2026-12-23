@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-23 15:48",
-  "total": 3203,
+  "generatedAt": "2026-12-23 23:18",
+  "total": 3204,
   "years": [
    "2015",
    "2016",
@@ -89,8 +89,8 @@
    "黄浦区人民政府/科委"
   ],
   "deepCount": 1020,
-  "pdfCount": 1879,
-  "docNoCount": 1172,
+  "pdfCount": 1880,
+  "docNoCount": 1173,
   "missingDetail": 0
  },
  "policies": [
@@ -225,6 +225,51 @@
    ],
    "textChars": 1806,
    "depth": "full",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "6339f81807e02d12",
+   "title": "上海市经济信息化委关于公布2026年上海市制造业单项冠军企业名单的通知",
+   "docNo": "沪经信企〔2026〕823号",
+   "issuer": "上海市经济和信息化委员会",
+   "publishDate": "2026-12-23",
+   "year": "2026",
+   "category": "制造业单项冠军",
+   "noticeType": "名单公布",
+   "level": "市级",
+   "district": "",
+   "url": "https://www.sheitc.sh.gov.cn/cyfz/20261223/6c6e4d99e1734c3e871b2065c252a5dd.html",
+   "pdfUrls": [
+    "https://www.sheitc.sh.gov.cn/cmsres/16/16d96e7c88c4496bb16387bf97dd4bd9/4371659e2461487c40ca68738feb3301.pdf"
+   ],
+   "attachments": [
+    {
+     "name": "附件：2026年上海市制造业单项冠军企业名单.doc",
+     "url": "https://www.sheitc.sh.gov.cn/cmsres/01/019c90c5d9bc46b8a5c8fbae2458a2ab/2ed21421f0997d86787b971fadfd0598.doc"
+    }
+   ],
+   "source": "sheitc",
+   "sourceName": "上海市经济和信息化委员会",
+   "sourceShort": "市经信委",
+   "channel": "cyfz",
+   "summary": "各区经委（商务委、科经委）、新型工业化推进办公室、临港管委会、化工区管委会、长兴岛管委会：",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-21",
+    "2017-12-25"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "制造业单项冠军"
+   ],
+   "textChars": 683,
+   "depth": "basic",
    "isFunding": false,
    "linkOk": true,
    "linkNote": "",
