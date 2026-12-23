@@ -234,10 +234,14 @@ await tick(60);
 
 console.log('\n== 5d. 项目一览 ==');
 const ovTab = $$('#tabs .tab').find(b => b.dataset.tab === 'overview');
-ok('存在项目一览标签', !!ovTab && ovTab.textContent.indexOf('项目一览') >= 0);
-ovTab.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+ok('存在项目补贴及申报条件一览标签', !!ovTab && ovTab.textContent.indexOf('项目补贴及申报条件一览') >= 0);
+ok('项目补贴及申报条件一览在标签栏第一位', $$('#tabs .tab')[0].dataset.tab === 'overview');
+const topBtn = $('#btnOverview');
+ok('红色头部区域有项目补贴及申报条件一览入口', !!topBtn && topBtn.textContent.indexOf('项目补贴及申报条件一览') >= 0);
+topBtn.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
 await tick(80);
-ok('项目一览隐藏政策筛选栏', $('#filters').style.display === 'none' && $('#yearbar').style.display === 'none');
+ok('顶部入口可切换到项目补贴及申报条件一览', !!$('#tabs .tab.on') && $('#tabs .tab.on').dataset.tab === 'overview' && $('#list').textContent.indexOf('项目补贴及申报条件一览') >= 0);
+ok('项目补贴及申报条件一览隐藏政策筛选栏', $('#filters').style.display === 'none' && $('#yearbar').style.display === 'none');
 ok('补贴对照表已渲染', $$('#list .ov-subsidy tbody tr').length >= 19, $$('#list .ov-subsidy tbody tr').length);
 ok('补贴表含张江核心园/分园/临港',
    ['张江核心园', '张江分园', '临港新片区'].every(d => $('#list .ov-subsidy').textContent.indexOf(d) >= 0));
