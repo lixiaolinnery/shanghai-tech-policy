@@ -44,6 +44,13 @@ button{font-family:inherit}
   padding:2px 9px;border-radius:20px;font-weight:400;
 }
 .top .sub{margin:8px 0 0;font-size:13px;opacity:.9;max-width:820px}
+.top-ov{
+  display:inline-flex;align-items:center;gap:6px;margin-top:12px;
+  background:#fff;color:var(--red);border:0;border-radius:20px;
+  padding:8px 16px;font-size:14px;font-weight:700;cursor:pointer;
+  box-shadow:0 2px 8px rgba(0,0,0,.18);
+}
+.top-ov:hover{background:#fff7f7}
 .stats{display:flex;gap:26px;margin-top:16px;flex-wrap:wrap}
 .stat b{font-size:20px;font-weight:700;display:block;line-height:1.2}
 .stat span{font-size:12px;opacity:.85}
@@ -53,8 +60,10 @@ button{font-family:inherit}
   background:#fff;border-bottom:1px solid var(--line);
   position:sticky;top:0;z-index:50;box-shadow:0 2px 8px rgba(16,24,40,.04);
 }
-.tabs-inner{max-width:1180px;margin:0 auto;padding:0 20px;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
-.tabs-inner::-webkit-scrollbar{display:none}
+.tabs-inner{max-width:1180px;margin:0 auto;padding:0 20px 5px;display:flex;gap:2px;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#c9ccd1 transparent}
+.tabs-inner::-webkit-scrollbar{height:4px}
+.tabs-inner::-webkit-scrollbar-thumb{background:#c9ccd1;border-radius:2px}
+.tabs-inner::-webkit-scrollbar-track{background:transparent}
 .tab{
   border:0;background:none;padding:14px 16px;font-size:14px;color:var(--ink-2);
   cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent;font-weight:500;
