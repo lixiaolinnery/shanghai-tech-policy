@@ -1,8 +1,15 @@
 {
  "source": "shgov",
  "channel": "市政府文件",
- "count": 4231,
+ "count": 4232,
  "items": [
+  {
+   "title": "上海市人民政府办公厅关于印发《上海市林木采伐管理办法（试行）》的通知",
+   "date": "2026-12-24",
+   "url": "https://www.shanghai.gov.cn/nw12344/20261224/2da4137ae6c94fcb8ffc568b6771ac3a.html",
+   "source": "shgov",
+   "channel": "市政府文件"
+  },
   {
    "title": "上海市人民政府办公厅印发《上海市关于加快人工智能驱动创新创业生态建设的实施意见》的通知",
    "date": "2026-12-23",
