@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-24 08:58",
-  "total": 3204,
+  "generatedAt": "2026-12-24 15:19",
+  "total": 3205,
   "years": [
    "2015",
    "2016",
@@ -94,6 +94,39 @@
   "missingDetail": 0
  },
  "policies": [
+  {
+   "id": "88a3de56d3ec7e7f",
+   "title": "一图读懂｜上海市关于加快人工智能驱动创新创业生态建设的实施意见",
+   "docNo": "",
+   "issuer": "上海市经济和信息化委员会",
+   "publishDate": "2026-12-24",
+   "year": "2026",
+   "category": "其他科技政策",
+   "noticeType": "政策红头文件",
+   "level": "市级",
+   "district": "",
+   "url": "https://www.sheitc.sh.gov.cn/sjxwxgzcjd/20261224/4c6b3c630a63403dbf8f0d70f99cc2da.html",
+   "pdfUrls": [],
+   "attachments": [],
+   "source": "sheitc",
+   "sourceName": "上海市经济和信息化委员会",
+   "sourceShort": "市经信委",
+   "channel": "cyfz",
+   "summary": "60805934 Fax:60801429",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [],
+   "moneyHints": [],
+   "keywords": [],
+   "textChars": 424,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
   {
    "id": "af8231023b45f95c",
    "title": "关于上海市2026年第十批入库科技型中小企业的公告",

@@ -1,13 +1,13 @@
 {
- "checked": 5730,
- "total": 5744,
+ "checked": 5731,
+ "total": 5745,
  "byCode": {
-  "200": 5700,
+  "200": 5701,
   "000": 6,
   "404": 2,
   "403": 22
  },
- "okPages": 3179,
+ "okPages": 3180,
  "okPdf": 1876,
  "pdfPolicies": 1880,
  "sslUnverified": [
@@ -40412,6 +40412,13 @@
    "verdict": "ok"
   },
   "http://sh-gaoxin.com/detail.php?id=4618&district=%E9%87%91%E5%B1%B1%E5%8C%BA": {
+   "code": "200",
+   "err": "",
+   "kind": "page",
+   "sslUnverified": false,
+   "verdict": "ok"
+  },
+  "https://www.sheitc.sh.gov.cn/sjxwxgzcjd/20261224/4c6b3c630a63403dbf8f0d70f99cc2da.html": {
    "code": "200",
    "err": "",
    "kind": "page",
