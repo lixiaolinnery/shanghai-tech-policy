@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-25 15:07",
-  "total": 3205,
+  "generatedAt": "2026-12-25 22:46",
+  "total": 3206,
   "years": [
    "2015",
    "2016",
@@ -94,6 +94,42 @@
   "missingDetail": 0
  },
  "policies": [
+  {
+   "id": "cb265ebae1b6b931",
+   "title": "2027年元旦期间上海市科技政务服务中心受理窗口对外接待服务时间调整通知",
+   "docNo": "",
+   "issuer": "上海市科技政务服务中心",
+   "publishDate": "2026-12-25",
+   "year": "2026",
+   "category": "其他科技政策",
+   "noticeType": "申报通知",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/qttzgs/20261225/350a7fa9822244d28f7c39b23c11c035.html",
+   "pdfUrls": [],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "其他通知告示",
+   "summary": "根据《国务院办公厅关于2027年部分节假日安排的通知》（国办发明电〔2026〕10号）规定，上海市科技政务服务中心（徐汇区中山西路1525号技贸大厦一楼）元旦期间2027年1月1日（周五）至3日（周日）放假，共3天，不对…",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2027-01-01",
+    "2026-12-25"
+   ],
+   "moneyHints": [],
+   "keywords": [],
+   "textChars": 247,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
   {
    "id": "88a3de56d3ec7e7f",
    "title": "一图读懂｜上海市关于加快人工智能驱动创新创业生态建设的实施意见",

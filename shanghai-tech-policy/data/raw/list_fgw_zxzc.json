@@ -1,8 +1,22 @@
 {
  "source": "shgov",
  "channel": "发改委最新政策",
- "count": 3096,
+ "count": 3098,
  "items": [
+  {
+   "title": "关于做好上海市2027年可再生能源和新能源专项资金奖励项目申报和资金拨付工作的通知",
+   "date": "2026-12-25",
+   "url": "https://fgw.sh.gov.cn/fgw_ny/20261225/7aa3848184774c3bbaa06ecd93df9285.html",
+   "source": "shgov",
+   "channel": "发改委最新政策"
+  },
+  {
+   "title": "上海市发展和改革委员会关于车用汽、柴油价格的通知（2026年12月24日）",
+   "date": "2026-12-24",
+   "url": "https://fgw.sh.gov.cn/fgw_jggl/20261224/ce96cd9acc634b3c86e90353bf364e1c.html",
+   "source": "shgov",
+   "channel": "发改委最新政策"
+  },
   {
    "title": "关于公开征求《上海市节能降碳减排专项资金循环经济发展和资源综合利用领域实施细则（征求意见稿）》意见的公告",
    "date": "2026-12-22",
