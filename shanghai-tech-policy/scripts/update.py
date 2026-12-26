@@ -26,6 +26,8 @@ import subprocess
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime
+from zoneinfo import ZoneInfo
 from urllib.parse import urljoin
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -36,6 +38,13 @@ import crawl_list as CL            # noqa: E402
 import crawl_sheitc as SC          # noqa: E402
 
 SRC_CFG = os.path.join(HERE, "sources.json")
+
+
+def candidate_years(now=None):
+    """保留 2020 年起至上海当地当前年份的候选政策。"""
+    shanghai = ZoneInfo("Asia/Shanghai")
+    now = datetime.now(shanghai) if now is None else now.astimezone(shanghai)
+    return ",".join(str(year) for year in range(2020, now.year + 1))
 
 
 def log(msg):
@@ -170,7 +179,7 @@ def main():
     log(f"  本轮共新增 {total_new} 条列表条目")
 
     log("[2/6] 合并去重 + 分类")
-    run("build_candidates.py", "2020,2021,2022,2023,2024,2025,2026")
+    run("build_candidates.py", candidate_years())
 
     log("[3/6] 抓取新增条目的详情页（已抓过的走缓存）")
     run("fetch_details.py", "data/candidates_tech.json", 0, 12)
