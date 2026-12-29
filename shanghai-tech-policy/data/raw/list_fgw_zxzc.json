@@ -1,8 +1,36 @@
 {
  "source": "shgov",
  "channel": "发改委最新政策",
- "count": 3098,
+ "count": 3102,
  "items": [
+  {
+   "title": "关于上海市2026年度新能源增量项目机制电价竞价结果的通知",
+   "date": "2026-12-29",
+   "url": "https://fgw.sh.gov.cn/fgw_jggl/20261229/e88290e3d4df4d25a53a0c90e2e25337.html",
+   "source": "shgov",
+   "channel": "发改委最新政策"
+  },
+  {
+   "title": "关于印发《中国（上海）自由贸易试验区临港新片区企业投资项目承诺制改革实施方案》的通知",
+   "date": "2026-12-29",
+   "url": "https://fgw.sh.gov.cn/fgw_gfxwj/20261229/20dce6b249ff454ab3747a773974da04.html",
+   "source": "shgov",
+   "channel": "发改委最新政策"
+  },
+  {
+   "title": "【文字】《中国（上海）自由贸易试验区临港新片区企业投资项目承诺制改革实施方案》政策解读",
+   "date": "2026-12-29",
+   "url": "https://fgw.sh.gov.cn/fgw_zcjd/20261229/1834a85690fc4f50b06c0a32e7e45d98.html",
+   "source": "shgov",
+   "channel": "发改委最新政策"
+  },
+  {
+   "title": "关于发布本市第五批资源循环利用企业发展名单以及前四批资源循环利用企业调整情况的通知",
+   "date": "2026-12-25",
+   "url": "https://fgw.sh.gov.cn/fgw_zyjyhhjbh/20261225/3bc84143fa364507a296690fb8fb27e1.html",
+   "source": "shgov",
+   "channel": "发改委最新政策"
+  },
   {
    "title": "关于做好上海市2027年可再生能源和新能源专项资金奖励项目申报和资金拨付工作的通知",
    "date": "2026-12-25",
