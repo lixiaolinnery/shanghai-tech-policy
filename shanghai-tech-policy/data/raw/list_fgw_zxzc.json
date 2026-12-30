@@ -1,8 +1,22 @@
 {
  "source": "shgov",
  "channel": "发改委最新政策",
- "count": 3102,
+ "count": 3104,
  "items": [
+  {
+   "title": "关于我市开展气电价格联动调整有关事项的通知",
+   "date": "2026-12-30",
+   "url": "https://fgw.sh.gov.cn/fgw_jggl/20261230/eda591dd5b3e44d2a3b8d469283096ee.html",
+   "source": "shgov",
+   "channel": "发改委最新政策"
+  },
+  {
+   "title": "关于调整本市非居民用户天然气销售基准价格的通知",
+   "date": "2026-12-29",
+   "url": "https://fgw.sh.gov.cn/fgw_jggl/20261229/f78a66a6215c4803b02a373d3e3f5b3f.html",
+   "source": "shgov",
+   "channel": "发改委最新政策"
+  },
   {
    "title": "关于上海市2026年度新能源增量项目机制电价竞价结果的通知",
    "date": "2026-12-29",

@@ -7588,6 +7588,31 @@
   ],
   "hasRichInfo": true
  },
+ "https://stcsm.sh.gov.cn/zwgk/kjzc/zcwj/kwzcxwj/20261230/68a3d3effe99416099b187e9084cfb33.html": {
+  "conditions": [],
+  "benefits": [
+   "涉及金额：3年总计安排50亿元；包括：市级财政安排22亿元；区级财政安排28亿元"
+  ],
+  "materials": [],
+  "timeline": [],
+  "timeHints": [
+   "2026-12-30",
+   "2026-12-31",
+   "2028-12-31",
+   "2026-01-01"
+  ],
+  "moneyHints": [
+   "3年总计安排50亿元",
+   "包括：市级财政安排22亿元",
+   "区级财政安排28亿元",
+   "在50亿元"
+  ],
+  "summary": "为进一步推动上海张江高新技术产业开发区发挥国家自主创新示范区先行先试作用，加快建设世界领先科技园区，实现更高质量发展，支撑服务上海（长三角）国际科技创新中心建设，上海市科学技术委员会、上海市财政局联合制定了《上海张江国家…",
+  "sections": [
+   "市委、市政府明确支持的其他项目。"
+  ],
+  "hasRichInfo": true
+ },
  "https://www.fengxian.gov.cn/kw/tzgg/20260512/106919.html": {
   "conditions": [],
   "benefits": [
@@ -10169,6 +10194,24 @@
    "申报要求和程序"
   ],
   "hasRichInfo": true
+ },
+ "https://www.sheitc.sh.gov.cn/gg/20261230/09f5a986459c43f4bc8664cd0282008f.html": {
+  "conditions": [],
+  "benefits": [],
+  "materials": [],
+  "timeline": [],
+  "timeHints": [
+   "2022-02-11",
+   "2027-02-10",
+   "2026-12-30",
+   "2027-01-06",
+   "2026-12-29",
+   "2017-12-25"
+  ],
+  "moneyHints": [],
+  "summary": "《上海市企业技术中心管理办法》（沪经信规范〔2022〕3号）自2022年2月11日起实施，将于2027年2月10日到期。我委会同有关单位对《上海市企业技术中心管理办法》进行修订形成征求意见稿，现公开征求公众意见。",
+  "sections": [],
+  "hasRichInfo": false
  },
  "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20231019/ed336b77d2c5458ab1cc248ca7564086.html": {
   "conditions": [],
@@ -44500,6 +44543,20 @@
   ],
   "hasRichInfo": true
  },
+ "https://www.sheitc.sh.gov.cn/cyfz/20261230/2b5c8caabc984069bf21f4b75ddd6468.html": {
+  "conditions": [],
+  "benefits": [],
+  "materials": [],
+  "timeline": [],
+  "timeHints": [
+   "2026-12-25",
+   "2017-12-25"
+  ],
+  "moneyHints": [],
+  "summary": "各区经委（商务委、科经委）、新型工业化推进办公室、临港新片区管委会、化工区管委会：",
+  "sections": [],
+  "hasRichInfo": false
+ },
  "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/zhgsgg/20210402/8bd30b646c8848089b658da90c4e36b1.html": {
   "conditions": [],
   "benefits": [],
@@ -58585,6 +58642,20 @@
   ],
   "moneyHints": [],
   "summary": "关于上海市2023年度中央引导地方科技发展资金拟资助项目的公示",
+  "sections": [],
+  "hasRichInfo": false
+ },
+ "https://www.sheitc.sh.gov.cn/cyfz/20261230/c1053884d2aa438eae3c748f72d5e4c5.html": {
+  "conditions": [],
+  "benefits": [],
+  "materials": [],
+  "timeline": [],
+  "timeHints": [
+   "2026-12-25",
+   "2017-12-25"
+  ],
+  "moneyHints": [],
+  "summary": "各区经委（商务委、科经委）、新型工业化推进办公室、临港新片区管委会、化工区管委会：",
   "sections": [],
   "hasRichInfo": false
  },

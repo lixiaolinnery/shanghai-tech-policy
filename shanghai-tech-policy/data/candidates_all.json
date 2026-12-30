@@ -1,5 +1,27 @@
 [
  {
+  "title": "关于我市开展气电价格联动调整有关事项的通知",
+  "publishDate": "2026-12-30",
+  "year": "2026",
+  "url": "https://fgw.sh.gov.cn/fgw_jggl/20261230/eda591dd5b3e44d2a3b8d469283096ee.html",
+  "source": "shgov",
+  "channel": "发改委最新政策",
+  "category": "其他科技政策",
+  "noticeType": "申报通知",
+  "techRelevant": false
+ },
+ {
+  "title": "关于调整本市非居民用户天然气销售基准价格的通知",
+  "publishDate": "2026-12-29",
+  "year": "2026",
+  "url": "https://fgw.sh.gov.cn/fgw_jggl/20261229/f78a66a6215c4803b02a373d3e3f5b3f.html",
+  "source": "shgov",
+  "channel": "发改委最新政策",
+  "category": "其他科技政策",
+  "noticeType": "申报通知",
+  "techRelevant": false
+ },
+ {
   "title": "关于上海市2026年度新能源增量项目机制电价竞价结果的通知",
   "publishDate": "2026-12-29",
   "year": "2026",
@@ -16443,6 +16465,50 @@
   "category": "其他科技政策",
   "noticeType": "其他",
   "techRelevant": false
+ },
+ {
+  "title": "关于《上海市企业技术中心管理办法（征求意见稿）》 公开征询意见的公告",
+  "publishDate": "2026-12-30",
+  "year": "2026",
+  "url": "https://www.sheitc.sh.gov.cn/gg/20261230/09f5a986459c43f4bc8664cd0282008f.html",
+  "source": "sheitc",
+  "channel": "cyfz",
+  "category": "企业技术中心",
+  "noticeType": "政策红头文件",
+  "techRelevant": true
+ },
+ {
+  "title": "上海市经济和信息化委员会 上海市发展和改革委员会 国网上海市电力公司关于印发《上海市电力“安芯”工程实施方案》的通知",
+  "publishDate": "2026-12-30",
+  "year": "2026",
+  "url": "https://www.sheitc.sh.gov.cn/cyfz/20261230/e2fc1331a23e4a6e9c075da8fc88363a.html",
+  "source": "sheitc",
+  "channel": "cyfz",
+  "category": "其他科技政策",
+  "noticeType": "政策红头文件",
+  "techRelevant": false
+ },
+ {
+  "title": "上海市经济信息化委关于公布2026年上海市专精特新中小企业名单（第三批）的通知",
+  "publishDate": "2026-12-30",
+  "year": "2026",
+  "url": "https://www.sheitc.sh.gov.cn/cyfz/20261230/c1053884d2aa438eae3c748f72d5e4c5.html",
+  "source": "sheitc",
+  "channel": "cyfz",
+  "category": "专精特新中小企业",
+  "noticeType": "名单公布",
+  "techRelevant": true
+ },
+ {
+  "title": "上海市经济信息化委关于公布2026年上海市创新型中小企业名单（第三批）的通知",
+  "publishDate": "2026-12-30",
+  "year": "2026",
+  "url": "https://www.sheitc.sh.gov.cn/cyfz/20261230/2b5c8caabc984069bf21f4b75ddd6468.html",
+  "source": "sheitc",
+  "channel": "cyfz",
+  "category": "创新型中小企业",
+  "noticeType": "名单公布",
+  "techRelevant": true
  },
  {
   "title": "上海市经济信息化委关于印发《上海市新型信息基础设施高质量发展行动方案（2027-2030年）》的通知",
@@ -94730,6 +94796,17 @@
   "category": "其他科技政策",
   "noticeType": "申报通知",
   "techRelevant": false
+ },
+ {
+  "title": "关于印发《上海张江国家自主创新示范区专项发展资金管理办法》的通知",
+  "publishDate": "2026-12-30",
+  "year": "2026",
+  "url": "https://stcsm.sh.gov.cn/zwgk/kjzc/zcwj/kwzcxwj/20261230/68a3d3effe99416099b187e9084cfb33.html",
+  "source": "stcsm",
+  "channel": "政策文件",
+  "category": "张江示范区",
+  "noticeType": "政策红头文件",
+  "techRelevant": true
  },
  {
   "title": "【地方性法规】上海市促进科技成果转化条例",

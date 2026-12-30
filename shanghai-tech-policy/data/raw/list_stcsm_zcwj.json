@@ -1,8 +1,15 @@
 {
  "source": "stcsm",
  "channel": "政策文件",
- "count": 106,
+ "count": 107,
  "items": [
+  {
+   "title": "关于印发《上海张江国家自主创新示范区专项发展资金管理办法》的通知",
+   "date": "2026-12-30",
+   "url": "https://stcsm.sh.gov.cn/zwgk/kjzc/zcwj/kwzcxwj/20261230/68a3d3effe99416099b187e9084cfb33.html",
+   "source": "stcsm",
+   "channel": "政策文件"
+  },
   {
    "title": "【地方性法规】上海市促进科技成果转化条例",
    "date": "2026-12-01",

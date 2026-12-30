@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-30 16:25",
-  "total": 3206,
+  "generatedAt": "2026-12-31 00:27",
+  "total": 3210,
   "years": [
    "2015",
    "2016",
@@ -88,12 +88,200 @@
    "静安区人民政府/科委",
    "黄浦区人民政府/科委"
   ],
-  "deepCount": 1020,
-  "pdfCount": 1880,
-  "docNoCount": 1173,
+  "deepCount": 1021,
+  "pdfCount": 1883,
+  "docNoCount": 1176,
   "missingDetail": 0
  },
  "policies": [
+  {
+   "id": "1ef47cd453461eed",
+   "title": "关于印发《上海张江国家自主创新示范区专项发展资金管理办法》的通知",
+   "docNo": "沪科规〔2026〕15号",
+   "issuer": "上海市科学技术委员会",
+   "publishDate": "2026-12-30",
+   "year": "2026",
+   "category": "张江示范区",
+   "noticeType": "政策红头文件",
+   "level": "市级",
+   "district": "",
+   "url": "https://stcsm.sh.gov.cn/zwgk/kjzc/zcwj/kwzcxwj/20261230/68a3d3effe99416099b187e9084cfb33.html",
+   "pdfUrls": [
+    "https://stcsm.sh.gov.cn/cmsres/55/55825b18c66d4ce1b4312fda24c09542/c03ded15cd9ddadd93d330ad5dcb5e8c.pdf",
+    "https://stcsm.sh.gov.cn/cmsres/f1/f13f5a5012d24144a5f02a9f6b3a60ac/bbebaadf205239f57de64f13c64534a7.pdf"
+   ],
+   "attachments": [],
+   "source": "stcsm",
+   "sourceName": "上海市科学技术委员会（上海科技）",
+   "sourceShort": "市科委",
+   "channel": "政策文件",
+   "summary": "为进一步推动上海张江高新技术产业开发区发挥国家自主创新示范区先行先试作用，加快建设世界领先科技园区，实现更高质量发展，支撑服务上海（长三角）国际科技创新中心建设，上海市科学技术委员会、上海市财政局联合制定了《上海张江国家…",
+   "conditions": [],
+   "benefits": [
+    "涉及金额：3年总计安排50亿元；包括：市级财政安排22亿元；区级财政安排28亿元"
+   ],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-30",
+    "2026-12-31",
+    "2028-12-31",
+    "2026-01-01"
+   ],
+   "moneyHints": [
+    "3年总计安排50亿元",
+    "包括：市级财政安排22亿元",
+    "区级财政安排28亿元",
+    "在50亿元"
+   ],
+   "keywords": [
+    "张江示范区"
+   ],
+   "textChars": 5262,
+   "depth": "full",
+   "isFunding": true,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "28b83379d6a927c8",
+   "title": "关于《上海市企业技术中心管理办法（征求意见稿）》 公开征询意见的公告",
+   "docNo": "",
+   "issuer": "上海市企业技术中心",
+   "publishDate": "2026-12-30",
+   "year": "2026",
+   "category": "企业技术中心",
+   "noticeType": "政策红头文件",
+   "level": "市级",
+   "district": "",
+   "url": "https://www.sheitc.sh.gov.cn/gg/20261230/09f5a986459c43f4bc8664cd0282008f.html",
+   "pdfUrls": [],
+   "attachments": [
+    {
+     "name": "附件：上海市企业技术中心管理办法（征求意见稿）.docx",
+     "url": "https://www.sheitc.sh.gov.cn/cmsres/c5/c56868ab411d45fc9760c6abab7cef09/5de1dacbf84d4be52519b3b8bd0f6ea8.docx"
+    }
+   ],
+   "source": "sheitc",
+   "sourceName": "上海市经济和信息化委员会",
+   "sourceShort": "市经信委",
+   "channel": "cyfz",
+   "summary": "《上海市企业技术中心管理办法》（沪经信规范〔2022〕3号）自2022年2月11日起实施，将于2027年2月10日到期。我委会同有关单位对《上海市企业技术中心管理办法》进行修订形成征求意见稿，现公开征求公众意见。",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2022-02-11",
+    "2027-02-10",
+    "2026-12-30",
+    "2027-01-06",
+    "2026-12-29",
+    "2017-12-25"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "企业技术中心"
+   ],
+   "textChars": 381,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "a7f3216685369140",
+   "title": "上海市经济信息化委关于公布2026年上海市创新型中小企业名单（第三批）的通知",
+   "docNo": "沪经信企〔2026〕839号",
+   "issuer": "上海市经济和信息化委员会",
+   "publishDate": "2026-12-30",
+   "year": "2026",
+   "category": "创新型中小企业",
+   "noticeType": "名单公布",
+   "level": "市级",
+   "district": "",
+   "url": "https://www.sheitc.sh.gov.cn/cyfz/20261230/2b5c8caabc984069bf21f4b75ddd6468.html",
+   "pdfUrls": [
+    "https://www.sheitc.sh.gov.cn/cmsres/77/77a428e803b341bb9d739e1f5746d68e/b870e01d315e8255928262aaf8694925.pdf"
+   ],
+   "attachments": [
+    {
+     "name": "附件：2026年上海市创新型中小企业（第三批）名单.doc",
+     "url": "https://www.sheitc.sh.gov.cn/cmsres/de/deccfef3084f400da5663bcc4a1215b6/9044a7de660a3786b143306caf6ddcee.doc"
+    }
+   ],
+   "source": "sheitc",
+   "sourceName": "上海市经济和信息化委员会",
+   "sourceShort": "市经信委",
+   "channel": "cyfz",
+   "summary": "各区经委（商务委、科经委）、新型工业化推进办公室、临港新片区管委会、化工区管委会：",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-25",
+    "2017-12-25"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "创新型中小企业"
+   ],
+   "textChars": 613,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
+  {
+   "id": "dd1a543db98e30d4",
+   "title": "上海市经济信息化委关于公布2026年上海市专精特新中小企业名单（第三批）的通知",
+   "docNo": "沪经信企〔2026〕840号",
+   "issuer": "上海市经济和信息化委员会",
+   "publishDate": "2026-12-30",
+   "year": "2026",
+   "category": "专精特新中小企业",
+   "noticeType": "名单公布",
+   "level": "市级",
+   "district": "",
+   "url": "https://www.sheitc.sh.gov.cn/cyfz/20261230/c1053884d2aa438eae3c748f72d5e4c5.html",
+   "pdfUrls": [
+    "https://www.sheitc.sh.gov.cn/cmsres/9c/9c4a2cdbb62949b18eeda1979f404029/50624591366c7b1fbf8eda6aac1d2a31.pdf"
+   ],
+   "attachments": [
+    {
+     "name": "附件：2026年上海市专精特新中小企业（第三批）名单.doc",
+     "url": "https://www.sheitc.sh.gov.cn/cmsres/a6/a68d78b4eb5a4127b8d9be809d36e29a/a6d757d602de3792e0bf0d39d482a1ea.doc"
+    }
+   ],
+   "source": "sheitc",
+   "sourceName": "上海市经济和信息化委员会",
+   "sourceShort": "市经信委",
+   "channel": "cyfz",
+   "summary": "各区经委（商务委、科经委）、新型工业化推进办公室、临港新片区管委会、化工区管委会：",
+   "conditions": [],
+   "benefits": [],
+   "materials": [],
+   "timeline": [],
+   "timeHints": [
+    "2026-12-25",
+    "2017-12-25"
+   ],
+   "moneyHints": [],
+   "keywords": [
+    "专精特新",
+    "专精特新中小企业"
+   ],
+   "textChars": 617,
+   "depth": "basic",
+   "isFunding": false,
+   "linkOk": true,
+   "linkNote": "",
+   "pdfOk": true
+  },
   {
    "id": "cb265ebae1b6b931",
    "title": "2027年元旦期间上海市科技政务服务中心受理窗口对外接待服务时间调整通知",
