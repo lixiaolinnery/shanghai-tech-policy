@@ -308,6 +308,62 @@
   }
  ],
  "results": {
+  "https://stcsm.sh.gov.cn/zwgk/kjzc/zcwj/kwzcxwj/20261230/68a3d3effe99416099b187e9084cfb33.html": {
+   "code": "200",
+   "err": "",
+   "kind": "page",
+   "sslUnverified": false,
+   "verdict": "ok"
+  },
+  "https://stcsm.sh.gov.cn/cmsres/55/55825b18c66d4ce1b4312fda24c09542/c03ded15cd9ddadd93d330ad5dcb5e8c.pdf": {
+   "code": "200",
+   "err": "",
+   "kind": "pdf",
+   "sslUnverified": false,
+   "verdict": "ok"
+  },
+  "https://stcsm.sh.gov.cn/cmsres/f1/f13f5a5012d24144a5f02a9f6b3a60ac/bbebaadf205239f57de64f13c64534a7.pdf": {
+   "code": "200",
+   "err": "",
+   "kind": "pdf",
+   "sslUnverified": false,
+   "verdict": "ok"
+  },
+  "https://www.sheitc.sh.gov.cn/gg/20261230/09f5a986459c43f4bc8664cd0282008f.html": {
+   "code": "200",
+   "err": "",
+   "kind": "page",
+   "sslUnverified": false,
+   "verdict": "ok"
+  },
+  "https://www.sheitc.sh.gov.cn/cyfz/20261230/2b5c8caabc984069bf21f4b75ddd6468.html": {
+   "code": "200",
+   "err": "",
+   "kind": "page",
+   "sslUnverified": false,
+   "verdict": "ok"
+  },
+  "https://www.sheitc.sh.gov.cn/cmsres/77/77a428e803b341bb9d739e1f5746d68e/b870e01d315e8255928262aaf8694925.pdf": {
+   "code": "200",
+   "err": "",
+   "kind": "pdf",
+   "sslUnverified": false,
+   "verdict": "ok"
+  },
+  "https://www.sheitc.sh.gov.cn/cyfz/20261230/c1053884d2aa438eae3c748f72d5e4c5.html": {
+   "code": "200",
+   "err": "",
+   "kind": "page",
+   "sslUnverified": false,
+   "verdict": "ok"
+  },
+  "https://www.sheitc.sh.gov.cn/cmsres/9c/9c4a2cdbb62949b18eeda1979f404029/50624591366c7b1fbf8eda6aac1d2a31.pdf": {
+   "code": "200",
+   "err": "",
+   "kind": "pdf",
+   "sslUnverified": false,
+   "verdict": "ok"
+  },
   "https://stcsm.sh.gov.cn/zwgk/tzgs/qttzgs/20261225/350a7fa9822244d28f7c39b23c11c035.html": {
    "code": "200",
    "err": "",
@@ -40426,62 +40482,6 @@
    "verdict": "ok"
   },
   "http://sh-gaoxin.com/detail.php?id=4618&district=%E9%87%91%E5%B1%B1%E5%8C%BA": {
-   "code": "200",
-   "err": "",
-   "kind": "page",
-   "sslUnverified": false,
-   "verdict": "ok"
-  },
-  "https://www.sheitc.sh.gov.cn/cyfz/20261230/2b5c8caabc984069bf21f4b75ddd6468.html": {
-   "code": "200",
-   "err": "",
-   "kind": "page",
-   "sslUnverified": false,
-   "verdict": "ok"
-  },
-  "https://stcsm.sh.gov.cn/zwgk/kjzc/zcwj/kwzcxwj/20261230/68a3d3effe99416099b187e9084cfb33.html": {
-   "code": "200",
-   "err": "",
-   "kind": "page",
-   "sslUnverified": false,
-   "verdict": "ok"
-  },
-  "https://stcsm.sh.gov.cn/cmsres/55/55825b18c66d4ce1b4312fda24c09542/c03ded15cd9ddadd93d330ad5dcb5e8c.pdf": {
-   "code": "200",
-   "err": "",
-   "kind": "pdf",
-   "sslUnverified": false,
-   "verdict": "ok"
-  },
-  "https://stcsm.sh.gov.cn/cmsres/f1/f13f5a5012d24144a5f02a9f6b3a60ac/bbebaadf205239f57de64f13c64534a7.pdf": {
-   "code": "200",
-   "err": "",
-   "kind": "pdf",
-   "sslUnverified": false,
-   "verdict": "ok"
-  },
-  "https://www.sheitc.sh.gov.cn/cyfz/20261230/c1053884d2aa438eae3c748f72d5e4c5.html": {
-   "code": "200",
-   "err": "",
-   "kind": "page",
-   "sslUnverified": false,
-   "verdict": "ok"
-  },
-  "https://www.sheitc.sh.gov.cn/cmsres/77/77a428e803b341bb9d739e1f5746d68e/b870e01d315e8255928262aaf8694925.pdf": {
-   "code": "200",
-   "err": "",
-   "kind": "pdf",
-   "sslUnverified": false,
-   "verdict": "ok"
-  },
-  "https://www.sheitc.sh.gov.cn/cmsres/9c/9c4a2cdbb62949b18eeda1979f404029/50624591366c7b1fbf8eda6aac1d2a31.pdf": {
-   "code": "200",
-   "err": "",
-   "kind": "pdf",
-   "sslUnverified": false,
-   "verdict": "ok"
-  },
-  "https://www.sheitc.sh.gov.cn/gg/20261230/09f5a986459c43f4bc8664cd0282008f.html": {
    "code": "200",
    "err": "",
    "kind": "page",
