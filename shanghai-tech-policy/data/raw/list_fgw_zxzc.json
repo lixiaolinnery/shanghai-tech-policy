@@ -1,8 +1,15 @@
 {
  "source": "shgov",
  "channel": "发改委最新政策",
- "count": 3104,
+ "count": 3105,
  "items": [
+  {
+   "title": "关于废止《上海市公共资源场内交易信用记分管理办法》的通知",
+   "date": "2026-12-30",
+   "url": "https://fgw.sh.gov.cn/fgw_zhglqt/20261230/ef2c16356309444a835e5fbeb98ed4cc.html",
+   "source": "shgov",
+   "channel": "发改委最新政策"
+  },
   {
    "title": "关于我市开展气电价格联动调整有关事项的通知",
    "date": "2026-12-30",
