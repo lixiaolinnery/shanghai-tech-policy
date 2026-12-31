@@ -1,8 +1,22 @@
 {
  "source": "shgov",
  "channel": "发改委最新政策",
- "count": 3105,
+ "count": 3107,
  "items": [
+  {
+   "title": "关于印发《上海市基本公共服务实施标准（2026年版）》的通知",
+   "date": "2026-12-31",
+   "url": "https://fgw.sh.gov.cn/fgw_shfz/20261231/7ad1c4476c664d92931e08db14dc12e2.html",
+   "source": "shgov",
+   "channel": "发改委最新政策"
+  },
+  {
+   "title": "上海市发展改革委关于印发《上海市新型电力系统建设“十五五”规划》的通知",
+   "date": "2026-12-30",
+   "url": "https://fgw.sh.gov.cn/fgw_ny/20261230/3b1d7bb2bea04acaa81d79e972baecb7.html",
+   "source": "shgov",
+   "channel": "发改委最新政策"
+  },
   {
    "title": "关于废止《上海市公共资源场内交易信用记分管理办法》的通知",
    "date": "2026-12-30",
